@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T05:21+00:00",
- "count": 287,
+ "generated": "2026-12-01T06:26+00:00",
+ "count": 289,
  "items": [
   {
    "title": "Google halts construction of Belgian data center on authorities' order",
@@ -226,6 +226,85 @@
     "tech": [
      "robot",
      "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.41005v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "5e4e7703aa82039e",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 7,
+   "hits": {
+    "event": [
+     "demonstrat"
+    ],
+    "tech": [
+     "robot",
+     "digital twin"
+    ],
+    "industry": [
+     "construction"
+    ],
+    "novelty": [
+     "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "Toward Robust, Contact-aware, and Autonomous Humanoid Loco-manipulation",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40646v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "89d4591045c34b74",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 7,
+   "hits": {
+    "tech": [
+     "humanoid",
+     "autonomous"
+    ],
+    "industry": [
+     "bus"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "TRAIL: Expert-Aligned and Terrain-Robust Imitation Learning for Humanoid Robots",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40277v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "61e37be4f3b70c98",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 7,
+   "hits": {
+    "tech": [
+     "robot",
+     "humanoid"
+    ],
+    "industry": [
+     "bus",
+     "rail"
     ],
     "companies": [
      "Humanoid"
@@ -733,55 +812,207 @@
    }
   },
   {
-   "title": "High resolution sediment-specific surface soil moisture retrieval using Sentinel-1 time series and auxiliary data",
-   "summary": "In this study, we examine the potential of continuous ground moisture monitoring over a mining site using a combination of in-situ soil moisture sensors and multi-sensor SAR images. We focus on assessing and improving methodologies for retrieval of surface soil moisture, i.e. ground moisture, from SAR measurements focusing on detailed in situ reference observations for several key geomaterials, i.e. sediments, typical in the study site. The mining site represents a limestone quarry located in the southeastern Finland. Our hypothesis is that sediment-specific well-calibrated models can be instr",
-   "url": "https://doi.org/10.1016/j.jag.2026.105665",
-   "date": "2026-11-13",
-   "source": "International Journal of Applied Earth Observation and Geoinformation",
-   "institutions": [
-    "Geological Survey of Finland",
-    "VTT Technical Research Centre of Finland"
-   ],
-   "id": "0ee067da8b2a85e5",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 7,
-   "hits": {
-    "event": [
-     "series a"
-    ],
-    "tech": [
-     "sensor"
-    ],
-    "industry": [
-     "mining"
-    ]
-   }
-  },
-  {
-   "title": "X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot",
+   "title": "X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots",
    "summary": "",
-   "url": "https://arxiv.org/abs/2611.17598v1",
-   "date": "2026-11-12",
+   "url": "https://arxiv.org/abs/2611.40488v1",
+   "date": "2026-11-30",
    "source": "",
-   "id": "c570c7b96f05e391",
+   "id": "279ae0832c1719b1",
    "feed": "arXiv Robotics",
    "kind": "research",
    "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 7,
+   "collected": "2026-12-01",
+   "score": 6,
    "hits": {
     "tech": [
      "robot",
      "humanoid"
     ],
-    "industry": [
-     "port"
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40406v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "e886db3ce3222b92",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 6,
+   "hits": {
+    "event": [
+     "demonstrat"
+    ],
+    "tech": [
+     "robot"
+    ],
+    "novelty": [
+     "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "WorldAug: Augmenting Robot Demonstrations through Physical-World Randomization and Controlled Perturbations",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40282v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "53777a382e1124de",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 6,
+   "hits": {
+    "event": [
+     "demonstrat"
+    ],
+    "tech": [
+     "robot"
+    ],
+    "novelty": [
+     "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40248v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "ea62c6d0c887dbbb",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid"
     ],
     "companies": [
      "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40860v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "7d718c923347fd3e",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 6,
+   "hits": {
+    "event": [
+     "pilot"
+    ],
+    "tech": [
+     "llm"
+    ],
+    "novelty": [
+     "pilot"
+    ]
+   }
+  },
+  {
+   "title": "SpaceX and Tesla near merger deal: WSJ",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-11-spacex-tesla-merger-wsj.html",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "d167c68dfb9f8c48",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-01",
+   "score": 6,
+   "hits": {
+    "event": [
+     "merger"
+    ],
+    "companies": [
+     "Tesla"
+    ]
+   }
+  },
+  {
+   "title": "HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.39976v1",
+   "date": "2026-11-29",
+   "source": "",
+   "id": "4d7c6691ba32814f",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid",
+     "gpu"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "UAV-CinePilot: Can Embodied Foundation Models Master Autonomous Aerial Cinematography?",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.39384v1",
+   "date": "2026-11-29",
+   "source": "",
+   "id": "37253b90f2352370",
+   "feed": "arXiv Computer Vision",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 6,
+   "hits": {
+    "event": [
+     "pilot"
+    ],
+    "tech": [
+     "foundation model",
+     "autonomous",
+     "uav"
+    ],
+    "novelty": [
+     "pilot"
+    ]
+   }
+  },
+  {
+   "title": "Structural Spectral Determinants for Coupled Quantum Systems",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.39379v1",
+   "date": "2026-11-29",
+   "source": "",
+   "id": "58f877fe0db004ed",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-01",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "quantum"
+    ],
+    "companies": [
+     "Quantum Systems"
     ]
    }
   },
@@ -1279,73 +1510,6 @@
    }
   },
   {
-   "title": "DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.32665v1",
-   "date": "2026-11-24",
-   "source": "",
-   "id": "a2ab0375025a088a",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-25",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.32642v1",
-   "date": "2026-11-24",
-   "source": "",
-   "id": "6c61e9ac75ffb3c8",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-25",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "robot",
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.32353v1",
-   "date": "2026-11-24",
-   "source": "",
-   "id": "a7db17dac819ce62",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-25",
-   "score": 6,
-   "hits": {
-    "event": [
-     "demonstrat"
-    ],
-    "tech": [
-     "robot"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
    "title": "Polynomial Master Equations of Open Quantum Systems and an Analysis on the Critical Solutions",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.33027v1",
@@ -1440,70 +1604,6 @@
    }
   },
   {
-   "title": "PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.30077v1",
-   "date": "2026-11-23",
-   "source": "",
-   "id": "e2b1914426d7facd",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-24",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.29897v1",
-   "date": "2026-11-23",
-   "source": "",
-   "id": "80f7fa07c87e54bc",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-24",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid",
-     "fusion"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.29868v1",
-   "date": "2026-11-23",
-   "source": "",
-   "id": "9398d3c661903c8a",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-24",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
    "title": "PathStream: Towards Streaming Diagnostic Copilots for Whole-Slide Pathology",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.30167v1",
@@ -1594,27 +1694,6 @@
     ],
     "tech": [
      "satellite"
-    ]
-   }
-  },
-  {
-   "title": "CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.29749v1",
-   "date": "2026-11-22",
-   "source": "",
-   "id": "3417aff38032d05a",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-24",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
     ]
    }
   },
@@ -2347,27 +2426,6 @@
    }
   },
   {
-   "title": "Could everything be broken? Grounded jets, Microsoft outage, AI chaos make some wonder",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-broken-grounded-jets-microsoft-outage.html",
-   "date": "2026-11-15",
-   "source": "",
-   "id": "f53aa0dfa8c073b6",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-16",
-   "score": 6,
-   "hits": {
-    "event": [
-     "outage"
-    ],
-    "companies": [
-     "Microsoft"
-    ]
-   }
-  },
-  {
    "title": "Cyber-Secure Wearable, Ultra-Low-Power Networked Sensors for Soldier Health Monitoring: Insights from the CAPSARII project",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.20187v1",
@@ -2385,30 +2443,6 @@
     ],
     "companies": [
      "Ultra"
-    ]
-   }
-  },
-  {
-   "title": "Apolipoprotein E4 (ApoE4) causes disruption of glypican-1 recycling and processing in ApoE4/4 fibroblasts and induced neurons.",
-   "summary": "The apolipoprotein E4 (ApoE4) isoform confers increased risk of developing Alzheimer's disease. ApoE2 and ApoE3 can be S-nitrosylated (Cys-SNO), but not ApoE4. The recycling heparan sulfate (HS) proteoglycan glypican-1 (GPC1) can also carry SNO and release HS by a Cu/NO dependent cleavage. ApoE3/3 and ApoE4/4 fibroblasts and the respective induced neurons (-iN) were exposed to inhibitors of NO-synthases (NOS), to NO donor or ascorbate and examined by immunofluorescence microscopy. Exposure to NO donor increased co-localization between ApoE3-SNO and GPC1 in ApoE3/3 fibroblasts. Co-localization ",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43026723",
-   "date": "2026-11-14",
-   "source": "PubMed",
-   "institutions": [
-    "Lund University"
-   ],
-   "id": "cd4d72d4e8bbb197",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-16",
-   "score": 6,
-   "hits": {
-    "event": [
-     "ipo"
-    ],
-    "tech": [
-     "recycling"
     ]
    }
   },
@@ -2455,51 +2489,6 @@
     ],
     "companies": [
      "Systematic"
-    ]
-   }
-  },
-  {
-   "title": "Evaluating Large Language Models for Scientific Paper Search: Retrieval Success and Inference Latency on Mac Studio and NVIDIA A100",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.17929v1",
-   "date": "2026-11-13",
-   "source": "",
-   "id": "770dc6aea38f1d91",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "large language model"
-    ],
-    "companies": [
-     "NVIDIA"
-    ]
-   }
-  },
-  {
-   "title": "Mapping the Phase Space of Cubic Chiral Semiconductors: High-Throughput Search,Stability, and Prototype Families",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.18161v1",
-   "date": "2026-11-13",
-   "source": "",
-   "id": "095192b955a4d78d",
-   "feed": "arXiv Materials (batteries, magnets, catalysts)",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-16",
-   "score": 6,
-   "hits": {
-    "event": [
-     "prototype"
-    ],
-    "tech": [
-     "semiconductor"
-    ],
-    "novelty": [
-     "prototype"
     ]
    }
   },
@@ -2673,6 +2662,49 @@
     ],
     "tech": [
      "artificial intelligence"
+    ]
+   }
+  },
+  {
+   "title": "Driverless cars and digital twins need more than 5G, researchers find",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-11-driverless-cars-digital-twins-5g.html",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "6d3a7db6f51eed72",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-01",
+   "score": 5,
+   "hits": {
+    "event": [
+     "researchers"
+    ],
+    "tech": [
+     "5g",
+     "digital twin"
+    ]
+   }
+  },
+  {
+   "title": "Symmetry-Reduced Optimization of Quantum-Controlled Causal Order for Multiparameter Metrology",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.39899v1",
+   "date": "2026-11-29",
+   "source": "",
+   "id": "d8bce007e4848511",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-01",
+   "score": 5,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "quantum"
     ]
    }
   },
@@ -2928,6 +2960,27 @@
     ],
     "industry": [
      "manufactur"
+    ]
+   }
+  },
+  {
+   "title": "Exact Quantum Search for Standard Quadratic Programming: Explicit Reversible Oracles and Resource Counts",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.37725v1",
+   "date": "2026-11-27",
+   "source": "",
+   "id": "89cfb67b3891c661",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-01",
+   "score": 5,
+   "hits": {
+    "event": [
+     "standard"
+    ],
+    "tech": [
+     "quantum"
     ]
    }
   },
@@ -4553,70 +4606,6 @@
    }
   },
   {
-   "title": "Enhancing Transient Stability of VSG-Controlled Converters Under Grid Frequency Disturbances",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.17975v1",
-   "date": "2026-11-13",
-   "source": "",
-   "id": "b22f2b7421692811",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-16",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "grid"
-    ]
-   }
-  },
-  {
-   "title": "A passive, battery-free flexible metasurface for implantable millimetre-wave radar glucose sensing",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.17760v1",
-   "date": "2026-11-13",
-   "source": "",
-   "id": "7cace89d311d6896",
-   "feed": "arXiv Signal Processing (radar, 6G)",
-   "kind": "research",
-   "domain_hint": "Connectivity",
-   "collected": "2026-11-16",
-   "score": 5,
-   "hits": {
-    "event": [
-     "plant"
-    ],
-    "tech": [
-     "radar",
-     "battery"
-    ]
-   }
-  },
-  {
-   "title": "Quantum Fluctuations drive Emerging Bosonic Quantum Phases in a Moiré Flatband Superconductor",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.17882v1",
-   "date": "2026-11-13",
-   "source": "",
-   "id": "536a1893904905c0",
-   "feed": "arXiv Materials (batteries, magnets, catalysts)",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-16",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "quantum"
-    ]
-   }
-  },
-  {
    "title": "Machine learning assisted multi-level differentiation of blood cells using multi-frequency electro-mechanical impedance cytometry",
    "summary": "We report a multi-frequency microfluidic impedance cytometer with multimodal measurement of electrical and mechanical cell properties. Using the large feature set from the multimodality, we implemented machine learning assisted differentiation of cells. We have demonstrated a constriction-equipped channel to study the mechanical cell properties, and integrated multiple microelectrodes that capture electric field information pertaining to various stages of cell transit. Our system works over a wide frequency range from 800 kHz to 8 MHz. We developed a machine learning workflow to classify cells",
    "url": "https://doi.org/10.64898/2026.11.12.766153",
@@ -4683,31 +4672,6 @@
     ],
     "companies": [
      "Valve"
-    ]
-   }
-  },
-  {
-   "title": "Commercial Space Services for Military Use: Explaining Variation in Availability Across Mission Areas",
-   "summary": "While commercial space capabilities have become essential to military operations, their availability differs markedly across mission areas. Commercial providers offer launch services, satellite communications, and certain aspects of space-based intelligence. In contrast, governments retain control of capabilities such as positioning, navigation and timing, missile warning, and counterspace. These differences are typically described rather than explained. We show that they follow a structural logic: Availability rests on structural conditions that technological progress alone does not remove, s",
-   "url": "https://doi.org/10.31374/sjms.575",
-   "date": "2026-11-09",
-   "source": "Scandinavian Journal of Military Studies",
-   "institutions": [
-    "National Defence University",
-    "VTT Technical Research Centre of Finland"
-   ],
-   "id": "9c9a6f820499cb2d",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-16",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "satellite"
-    ],
-    "industry": [
-     "military"
     ]
    }
   },
@@ -4864,6 +4828,27 @@
    }
   },
   {
+   "title": "Comparative performance of three large language models and expert radiologists in ACR TI-RADS classification of structured thyroid ultrasound reports: a retrospective analysis using cytology as reference.",
+   "summary": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43008426/",
+   "date": "2027-01-01",
+   "source": "European journal of radiology",
+   "id": "b553038452236090",
+   "feed": "PubMed – AI diagnostics and imaging",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "large language model"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
    "title": "SLAM-Based Real-Time Endoscope Localization Via SfM-MVS Reconstruction and Cross-Source Point Cloud Registration for Robotic Spinal Surgery.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43102098/",
@@ -4881,6 +4866,129 @@
     ],
     "industry": [
      "construction"
+    ]
+   }
+  },
+  {
+   "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40962v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "2bcbadf4a4168438",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "autonomous"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "On the Automatic Discovery of Optimal Hybrid First Principles - Machine Learning Model Architecture",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40298v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "d3255b6602bb8c88",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "Prototype and Real-Time Over-The-Air Evaluation of Millimeter Wave Integrated Sensing and Communication Transceiver at Edge",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40974v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "fba5b4387b4f1ac2",
+   "feed": "arXiv Signal Processing (radar, 6G)",
+   "kind": "research",
+   "domain_hint": "Connectivity",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "event": [
+     "prototype"
+    ],
+    "novelty": [
+     "prototype"
+    ]
+   }
+  },
+  {
+   "title": "Measurement-Aligned Neural Quantum Tomography: Phase Identifiability and Structured-State Reconstruction",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.41061v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "2e9a306cc2592b8f",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "quantum"
+    ],
+    "industry": [
+     "construction"
+    ]
+   }
+  },
+  {
+   "title": "Beyond the CrI$_3$ Prototype: Rectangular Networks in Two-Dimensional Transition-Metal Fluorides",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.40602v1",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "baeee348b5477754",
+   "feed": "arXiv Materials (batteries, magnets, catalysts)",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "event": [
+     "prototype"
+    ],
+    "novelty": [
+     "prototype"
+    ]
+   }
+  },
+  {
+   "title": "OpenAI countersues Apple in dispute over trade secrets, suppliers",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html",
+   "date": "2026-11-30",
+   "source": "",
+   "id": "bc0f53e19a8da96a",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "OpenAI"
     ]
    }
   },
@@ -4923,6 +5031,68 @@
     ],
     "industry": [
      "government"
+    ]
+   }
+  },
+  {
+   "title": "Convergence of Hybrid Visual Servoing as a Gradient Flow: Weight Thresholds and Certified Regions of Attraction",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.39273v1",
+   "date": "2026-11-29",
+   "source": "",
+   "id": "baf3b8ad1374c5c2",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "Gradient"
+    ]
+   }
+  },
+  {
+   "title": "Topological Self-Healing Physical Intelligence in Continuous Ginzburg-Landau Fields",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.39269v1",
+   "date": "2026-11-29",
+   "source": "",
+   "id": "979c8a2ef736fb42",
+   "feed": "arXiv Applied Physics",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "Physical Intelligence"
+    ]
+   }
+  },
+  {
+   "title": "A frequency-selective metasurface retaining independent bandstop and reflective cross-polarization conversion functionalities with reduced backscattering",
+   "summary": "A frequency-selective metasurface (FSM) with reduced backscattering is proposed by combining a reflective cross-polarization (RCP) converter with a bandstop frequency-selective surface (BS-FSS). The proposed unit cell geometry consists of three layers. The middle layer incorporates a square loop with a pair of T-stubs that enable polarization-selective bandstop operation, while a diagonally rotated arrow-shaped structure enhances the polarization conversion efficiency. The width, inter-gap, and inter-layer spacing of the metallic strip gratings (SGs), printed on the top and bottom layers, are ",
+   "url": "https://doi.org/10.1038/s41598-026-80096-x",
+   "date": "2026-11-29",
+   "source": "Scientific Reports",
+   "institutions": [
+    "COMSATS University Islamabad",
+    "Gdańsk University of Technology",
+    "Reykjavík University"
+   ],
+   "id": "2ec6330851a116ee",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "novelty": [
+     "efficiency"
     ]
    }
   },
@@ -4978,6 +5148,27 @@
    "hits": {
     "tech": [
      "radar"
+    ]
+   }
+  },
+  {
+   "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.38444v1",
+   "date": "2026-11-28",
+   "source": "",
+   "id": "8db024da6dc7bceb",
+   "feed": "arXiv Computer Vision",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "agentic"
+    ],
+    "industry": [
+     "mining"
     ]
    }
   },
@@ -5111,6 +5302,129 @@
    }
   },
   {
+   "title": "The limits of reconstruction fidelity and evaluation in medical image synthesis with latent diffusion",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.38239v1",
+   "date": "2026-11-27",
+   "source": "",
+   "id": "057793c9436c0c73",
+   "feed": "arXiv Computer Vision",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "fusion"
+    ],
+    "industry": [
+     "construction"
+    ]
+   }
+  },
+  {
+   "title": "Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.37682v1",
+   "date": "2026-11-27",
+   "source": "",
+   "id": "62296367e09c59d5",
+   "feed": "arXiv Computer Vision",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "event": [
+     "prototype"
+    ],
+    "novelty": [
+     "prototype"
+    ]
+   }
+  },
+  {
+   "title": "Manekko: Training Small but Foundational 3D Medical Models by Mimicking Natural Vision Model Features",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.37538v1",
+   "date": "2026-11-27",
+   "source": "",
+   "id": "b49085a7828accda",
+   "feed": "arXiv Computer Vision",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "Foundational"
+    ]
+   }
+  },
+  {
+   "title": "Deep Prototype Learning: A Unified Taxonomy and Survey in Medical Imaging",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.37458v1",
+   "date": "2026-11-27",
+   "source": "",
+   "id": "3a2f07da80fcc649",
+   "feed": "arXiv Computer Vision",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "event": [
+     "prototype"
+    ],
+    "novelty": [
+     "prototype"
+    ]
+   }
+  },
+  {
+   "title": "Zonotents: Densities on Robust Sets Enable Probabilistic Order Reduction",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.38308v1",
+   "date": "2026-11-27",
+   "source": "",
+   "id": "f628f70f3fa7be61",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "industry": [
+     "bus"
+    ]
+   }
+  },
+  {
+   "title": "First-Frame Guided Target Propagation for Vision-Radar Beam Prediction in Crowded V2I",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2611.37802v1",
+   "date": "2026-11-27",
+   "source": "",
+   "id": "7bcb5d7538346677",
+   "feed": "arXiv Signal Processing (radar, 6G)",
+   "kind": "research",
+   "domain_hint": "Connectivity",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "radar"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
    "title": "Robust Output Regulation with Ellipsoidal State and Input Constraints",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.36707v1",
@@ -5146,27 +5460,6 @@
    "hits": {
     "companies": [
      "Gradient"
-    ]
-   }
-  },
-  {
-   "title": "Robust LEO Attitude Determination via Sun-Horizon Fusion Using Factor Graph Optimization",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.36147v1",
-   "date": "2026-11-26",
-   "source": "",
-   "id": "8e6dac0fe51ce24f",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-30",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "fusion"
-    ],
-    "industry": [
-     "bus"
     ]
    }
   },
@@ -5316,27 +5609,6 @@
     ],
     "industry": [
      "bank"
-    ]
-   }
-  },
-  {
-   "title": "Adaptive Reliability Reserves for Residential Battery Fleets",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.34779v1",
-   "date": "2026-11-25",
-   "source": "",
-   "id": "224df7c8f5a1011f",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-26",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "battery"
-    ],
-    "industry": [
-     "fleet"
     ]
    }
   },
@@ -6084,6 +6356,27 @@
    }
   },
   {
+   "title": "A field-potential signature of pre-burst dynamics in human higher-order thalamic neurons",
+   "summary": "The aperiodic (1/f) component of the local field potential (LFP), long dismissed as noise, is increasingly being recognized as physiologically meaningful. Its exponent has been proposed to index excitation:inhibition (E:I) balance, with higher exponents (steeper spectra) corresponding to greater inhibition. Yet this hypothesis remains debated and has seldom been tested against single-neuron activity. Here, we used rare concurrent single-neuron and LFP recordings from the human pulvinar during goal-directed behavior and quiet wakefulness. Pulvinar recordings in both states revealed signatures o",
+   "url": "https://doi.org/10.64898/2026.11.13.766342",
+   "date": "2026-11-17",
+   "source": "biorxiv",
+   "id": "3a407ebff245af59",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-01",
+   "score": 4,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "novelty": [
+     "record"
+    ]
+   }
+  },
+  {
    "title": "Bandwidth-tunable thermal emitter via dynamic resonator coupling and loss",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.21934v1",
@@ -6276,69 +6569,6 @@
    }
   },
   {
-   "title": "Do Verifier Judgments Survive Abstraction? Measuring Verification Transport for LLM Agent Evaluation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.18471v1",
-   "date": "2026-11-13",
-   "source": "",
-   "id": "e2b11c7ca132c0b7",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "llm"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "TelePhysica: Agentic Reconstruction of Physically Interactive Scenes",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.18078v1",
-   "date": "2026-11-13",
-   "source": "",
-   "id": "d9b5aaed8914d69c",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "agentic"
-    ],
-    "industry": [
-     "construction"
-    ]
-   }
-  },
-  {
-   "title": "TotalSegmentator Aorta Report: Automated Aortic Diameter Measurement at 11 Standardized Landmarks on CT Images",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.17968v1",
-   "date": "2026-11-13",
-   "source": "",
-   "id": "0d84fda80ac52251",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "event": [
-     "standard"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
    "title": "Technical Report of Auriga's 1:10 Scale Autonomous Vehicle Robot",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.18855v1",
@@ -6383,49 +6613,6 @@
    }
   },
   {
-   "title": "Noise robust super-Heisenberg scaling in time-dependent quantum sensing by subspace-twirled dynamical decoupling",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.17056v1",
-   "date": "2026-11-12",
-   "source": "",
-   "id": "7c55c422bba5917b",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "bus"
-    ]
-   }
-  },
-  {
-   "title": "Bright and Uniform Silicon Carbide Nanophotonic Arrays for Scalable Nanoscale Quantum Sensing",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.16252v1",
-   "date": "2026-11-12",
-   "source": "",
-   "id": "be5b5622d2f528ed",
-   "feed": "arXiv Applied Physics",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum",
-     "photonic"
-    ],
-    "novelty": [
-     "scalable"
-    ]
-   }
-  },
-  {
    "title": "Quantum-inspired orthogonal adapters for certifiably robust medical image classification",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.18775v1",
@@ -6465,111 +6652,6 @@
     "industry": [
      "port",
      "pharma"
-    ]
-   }
-  },
-  {
-   "title": "In-orbit demonstration of object-based change detection applied to the maritime domain",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.14857v1",
-   "date": "2026-11-11",
-   "source": "",
-   "id": "517c70b58030de17",
-   "feed": "arXiv Computer Vision",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "event": [
-     "demonstrat"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "The importance of shear strain in narrow Si/SiGe quantum wells",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.16015v1",
-   "date": "2026-11-11",
-   "source": "",
-   "id": "e1bec6fb06e7445d",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "U(1)-Symmetric Spin SYK Models: Ordering, Chaos, and Transport",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.15896v1",
-   "date": "2026-11-11",
-   "source": "",
-   "id": "271d9c496e218acb",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "Scalable Compilation of Resource-Efficient Tapers for High-Confidence Quantum Phase Estimation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.15076v1",
-   "date": "2026-11-11",
-   "source": "",
-   "id": "d433f8099ed0a5df",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum"
-    ],
-    "novelty": [
-     "scalable"
-    ]
-   }
-  },
-  {
-   "title": "From optimization to construction: Expanding quantum measurement designs",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.14986v1",
-   "date": "2026-11-11",
-   "source": "",
-   "id": "6eb0466ee6cc1d71",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "construction"
     ]
    }
   },
@@ -6660,45 +6742,6 @@
     "novelty": [
      "outperform",
      "state-of-the-art"
-    ]
-   }
-  },
-  {
-   "title": "Differentiable Inverse Rendering Recovers Intrinsic Properties from Intravascular Optical Coherence Tomography",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.12686v1",
-   "date": "2026-11-09",
-   "source": "",
-   "id": "7013c0246d018e90",
-   "feed": "arXiv Computer Vision",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Intrinsic"
-    ]
-   }
-  },
-  {
-   "title": "RAPA: Ray-Aware Physics Augmentation for Robust Camera-LiDAR Calibration",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.12129v1",
-   "date": "2026-11-09",
-   "source": "",
-   "id": "5b0080b9e202bd1f",
-   "feed": "arXiv Computer Vision",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "lidar"
-    ],
-    "industry": [
-     "bus"
     ]
    }
   },

@@ -1,76 +1,76 @@
 {
- "run": "2026-12-01T06:26+00:00",
+ "run": "2026-12-02T06:13+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
    "type": "rss",
-   "ok": true,
-   "items": 80,
-   "new": 80,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "arXiv AI",
    "type": "rss",
-   "ok": true,
-   "items": 80,
-   "new": 73,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "arXiv Computer Vision",
    "type": "rss",
-   "ok": true,
-   "items": 60,
-   "new": 32,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "arXiv Systems & Control",
    "type": "rss",
-   "ok": true,
-   "items": 60,
-   "new": 55,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "arXiv Signal Processing (radar, 6G)",
    "type": "rss",
-   "ok": true,
-   "items": 60,
-   "new": 7,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "arXiv Quantum hardware",
    "type": "rss",
-   "ok": true,
-   "items": 60,
-   "new": 60,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "arXiv Materials (batteries, magnets, catalysts)",
    "type": "rss",
-   "ok": true,
-   "items": 60,
-   "new": 25,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "arXiv Applied Physics",
    "type": "rss",
-   "ok": true,
-   "items": 50,
-   "new": 17,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "source": "OpenAlex Nordic – batteries, hydrogen, grid",
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 2,
+   "new": 12,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 1,
+   "new": 18,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 2,
+   "new": 8,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 1,
+   "new": 9,
    "error": null
   },
   {
@@ -110,31 +110,31 @@
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 3,
+   "new": 0,
    "error": null
   },
   {
    "source": "PubMed – surgical robotics and devices",
    "type": "pubmed",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 40,
+   "new": 2,
+   "error": null
   },
   {
    "source": "bioRxiv – bioengineering and synthetic biology",
    "type": "rxiv",
    "ok": true,
-   "items": 1,
-   "new": 1,
+   "items": 3,
+   "new": 3,
    "error": null
   },
   {
    "source": "medRxiv – health informatics",
    "type": "rxiv",
    "ok": true,
-   "items": 4,
-   "new": 4,
+   "items": 3,
+   "new": 3,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 2,
+   "new": 3,
    "error": null
   },
   {
@@ -162,8 +162,8 @@
    "error": null
   }
  ],
- "ok": 19,
- "failed": 1,
- "new_items": 396,
- "kept": 289
+ "ok": 12,
+ "failed": 8,
+ "new_items": 89,
+ "kept": 270
 }

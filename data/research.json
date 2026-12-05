@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:21+00:00",
+ "generated": "2026-12-05T05:12+00:00",
  "count": 300,
  "items": [
   {
@@ -920,30 +920,6 @@
    }
   },
   {
-   "title": "China tech giant Alibaba to use more domestic chips",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-china-tech-giant-alibaba-domestic.html",
-   "date": "2026-11-19",
-   "source": "",
-   "id": "df0e2584520bcb45",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-20",
-   "score": 7,
-   "hits": {
-    "tech": [
-     "chip"
-    ],
-    "geo": [
-     "china"
-    ],
-    "companies": [
-     "Alibaba"
-    ]
-   }
-  },
-  {
    "title": "Reliability-based predictive framework for mechanical anisotropy in robotic large-scale additive manufacturing of wood-based polymer composites",
    "summary": "Large-scale additive manufacturing of wood-polymer composites is moving from process demonstration toward engineering use, but is limited by the lack of reliable predictive models capable of accounting for their strong anisotropic behaviour. This study establishes a reliability-based predictive framework coupling anisotropic failure criteria with quantified parameter uncertainty, allowing orientation to be selected against a stated reliability target rather than a mean strength. Tensile and flexural specimens of UPM Formi 3D20/19, a 20 wt% cellulose-fibre polylactic acid biocomposite, were cut",
    "url": "https://doi.org/10.1016/j.matdes.2026.117466",
@@ -1030,6 +1006,52 @@
     ],
     "industry": [
      "port"
+    ]
+   }
+  },
+  {
+   "title": "How researchers are making self-driving vehicles safer in severe weather",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-vehicles-safer-severe-weather.html",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "8c11a2c5aae90043",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-05",
+   "score": 6,
+   "hits": {
+    "event": [
+     "researchers"
+    ],
+    "tech": [
+     "self-driving"
+    ],
+    "industry": [
+     "vehicle"
+    ]
+   }
+  },
+  {
+   "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "a2a77fa31ba45c91",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-05",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "robot",
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
     ]
    }
   },
@@ -1207,6 +1229,35 @@
     ],
     "novelty": [
      "efficiency"
+    ]
+   }
+  },
+  {
+   "title": "A decade late: Sweden’s missing independent balancing service provider",
+   "summary": "Swedish households hold gigawatts of flexibility in heat pumps, electric vehicles, and batteries, flexibility that would let the system absorb far more variable wind and solar. Very little of this reaches the market. The EU’s Electricity Balancing Guideline required Member States to establish an independent Balancing Service Provider (BSP) role by December 2020, so that flexibility could be sold into balancing markets without permission from the incumbent Balance Responsible Party (BRP) behind each customer. In Sweden, full implementation has now slipped to 2029. Drawing on interviews with 40 ",
+   "url": "https://doi.org/10.66506/ed.61",
+   "date": "2026-12-03",
+   "source": "Energy Demand",
+   "institutions": [
+    "Mälardalen University",
+    "Uppsala University"
+   ],
+   "id": "082fdda613eb5827",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-05",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "heat pump"
+    ],
+    "industry": [
+     "vehicle"
+    ],
+    "geo": [
+     "sweden",
+     "swedish"
     ]
    }
   },
@@ -1744,6 +1795,36 @@
     ],
     "companies": [
      "Ultra"
+    ]
+   }
+  },
+  {
+   "title": "ERA26-RES-2470 Real-world clinical profile, treatment patterns, and outcomes associated with C3G and primary IC-MPGN: insights from the UK RaDaR registry",
+   "summary": "Background and aims Complement 3 glomerulopathy (C3G) and primary immune-complex membranoproliferative glomerulonephritis (IC-MPGN) are rare kidney diseases driven by dysregulation of the complement system. Patients (pts) with C3G or primary IC-MPGN have a poor prognosis based on progressive loss of kidney function, compounded by limited efficacy of current standard of care (SoC) treatments and kidney failure in approximately 50% of pts. To better understand these unmet needs, this study aimed to describe the pt demographics, disease characteristics, treatment patterns and clinical outcomes as",
+   "url": "https://doi.org/10.1093/ndt/gfag160.036",
+   "date": "2026-12-01",
+   "source": "Nephrology Dialysis Transplantation",
+   "institutions": [
+    "Kidney Care UK",
+    "Newcastle upon Tyne Hospitals NHS Foundation Trust",
+    "Swedish Orphan Biovitrum (Sweden)",
+    "University College London"
+   ],
+   "id": "afb16f93b13171e7",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-05",
+   "score": 6,
+   "hits": {
+    "event": [
+     "regulation"
+    ],
+    "tech": [
+     "radar"
+    ],
+    "geo": [
+     "uk "
     ]
    }
   },
@@ -2584,30 +2665,6 @@
    }
   },
   {
-   "title": "A cyberattack using artificial intelligence targeted the EU in October, official says",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-cyberattack-artificial-intelligence-eu-october.html",
-   "date": "2026-11-19",
-   "source": "",
-   "id": "307f16754e665edf",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-20",
-   "score": 6,
-   "hits": {
-    "event": [
-     "cyberattack"
-    ],
-    "tech": [
-     "artificial intelligence"
-    ],
-    "geo": [
-     "eu "
-    ]
-   }
-  },
-  {
    "title": "Hydrogen-bonded supramolecular liquid crystals with integrated aggregation-induced emission and room-temperature phosphorescence",
    "summary": "A supramolecular hydrogen-bonding strategy converts a twisted non-mesogenic AIE luminogen into ordered smectic liquid crystals. The hydrogen-bond network acts as a conformation lock, planarising excited states, enhancing intersystem crossing by two orders of magnitude, and activating room-temperature phosphorescence with a lifetime of 8 ms.",
    "url": "https://doi.org/10.1039/d6cc05916c",
@@ -2795,97 +2852,6 @@
    }
   },
   {
-   "title": "Passive Monitoring for Detecting Hypomanic Symptoms in Bipolar Disorder Using Explainable Machine Learning: Longitudinal Observational Study",
-   "summary": "BACKGROUND: When trying to intervene early to prevent manic episodes, clinicians are hindered by patients underreporting their symptoms as they are becoming hypomanic or manic (i.e., emerging symptoms). Continuous passive monitoring using wearable technology offers a potential solution to address this problem by capturing behavioral signals that do not depend on self-awareness. However, its clinical utility requires validation before implementation. OBJECTIVE: This study aimed to evaluate whether passively collected wearable data can detect hypomanic symptoms using an explainable machine learn",
-   "url": "https://doi.org/10.2196/105647",
-   "date": "2026-11-18",
-   "source": "JMIR mhealth and uhealth",
-   "institutions": [
-    "Centre for Addiction and Mental Health",
-    "Dalarna University",
-    "Dalhousie University",
-    "Royal Ottawa Mental Health Centre",
-    "The University of Texas Southwestern Medical Center"
-   ],
-   "id": "115ba5ff4cb02c1a",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-20",
-   "score": 6,
-   "hits": {
-    "event": [
-     "ipo",
-     "order"
-    ],
-    "tech": [
-     "machine learning"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "Next-generation plant-wearable sensors: materials, sensing mechanisms, and plant health monitoring",
-   "summary": "Abstract Over the past decade, plant-wearable sensors have attracted significant attention due to the demand for sustainable agriculture. Conventional plant monitoring systems often suffer from delayed diagnosis, destructive testing, and poor early-stress detection. In contrast, plant-wearable sensors can continuously monitor plant physiological and biochemical activities in real time. Rapid advances in flexible electronics, biodegradable materials, bioelectronics, and self-powered sensing technologies have accelerated the development of wearable sensing systems that can be attached to plant s",
-   "url": "https://doi.org/10.1186/s40486-026-00275-3",
-   "date": "2026-11-18",
-   "source": "Micro and Nano Systems Letters",
-   "institutions": [
-    "Daegu Gyeongbuk Institute of Science and Technology",
-    "Digital Futures",
-    "Instituto de Física de Materiais Avançados, Nanotecnologia e Fotónica",
-    "KTH Royal Institute of Technology",
-    "King Mongkut's Institute of Technology Ladkrabang",
-    "Koneru Lakshmaiah Education Foundation"
-   ],
-   "id": "df3f9a9448cfc5a7",
-   "feed": "OpenAlex Nordic – health technology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-20",
-   "score": 6,
-   "hits": {
-    "event": [
-     "plant"
-    ],
-    "tech": [
-     "sensor"
-    ]
-   }
-  },
-  {
-   "title": "A quantitative framework for documentation of digital heritage using open-access data: an application in the city of Karachi, Sindh, Pakistan",
-   "summary": "Management of heritage buildings in resource-constrained and rapidly urbanizing contexts faces persistent challenges related to documentation accuracy, efficiency, and evidence-based decision-making. This study applies a quantitative framework for digital heritage documentation to eight selected heritage buildings in Karachi, Sindh, Pakistan, chosen based on data availability, accessibility, and urban significance. The framework integrates photogrammetry-based documentation, GIS-enabled spatial analysis, and structured digital inventories to generate measurable indicators of building condition",
-   "url": "https://doi.org/10.1080/13467581.2026.2750100",
-   "date": "2026-11-17",
-   "source": "Journal of Asian Architecture and Building Engineering",
-   "institutions": [
-    "Mehran University of Engineering and Technology",
-    "NED University of Engineering and Technology",
-    "Tampere University",
-    "University of Bahrain"
-   ],
-   "id": "011bfc89fe2f5de7",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-20",
-   "score": 6,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "industry": [
-     "building"
-    ],
-    "novelty": [
-     "efficiency"
-    ]
-   }
-  },
-  {
    "title": "MgAl2O4 as an alternative support for Pt catalysts in the dehydrogenation of liquid organic hydrogen carriers (LOHC): Catalytic activity, reaction network and deactivation in the methylcyclohexane/toluene system",
    "summary": "Liquid organic hydrogen carriers offer a practical route to hydrogen storage, but their dehydrogenation requires catalysts that combine high activity with resistance to carrier-degrading side reactions. In the present work, the low-acidity spinel MgAl 2 O 4 (0.6 wt% Pt) was benchmarked against state-of-the-art Pt/Al 2 O 3 for methylcyclohexane dehydrogenation in a fixed-bed reactor at industrially relevant conditions (320 °C, 1.5 bar(a), Weight Hourly Space Velocity (WHSV) = 2.30–11.50 h −1 ). At WHSV = 11.50 h −1 , Pt/MgAl 2 O 4 gave an initial toluene selectivity (0.24 h on stream) of 77%, c",
    "url": "https://doi.org/10.1016/j.apcata.2026.121320",
@@ -3057,6 +3023,49 @@
    }
   },
   {
+   "title": "France says it will back Tesla's assisted-driving tech for EU",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-france-tesla-tech-eu.html",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "6a3f0322c07b5c8f",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "geo": [
+     "eu ",
+     "france"
+    ],
+    "companies": [
+     "Tesla"
+    ]
+   }
+  },
+  {
+   "title": "Anthropic to set up applied frontier AI lab in India",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-anthropic-frontier-ai-lab-india.html",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "0320c684d3691c40",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "geo": [
+     "india"
+    ],
+    "companies": [
+     "Anthropic"
+    ]
+   }
+  },
+  {
    "title": "A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.06025v1",
@@ -3095,6 +3104,87 @@
     ],
     "tech": [
      "quantum"
+    ]
+   }
+  },
+  {
+   "title": "Catalyst-Free Visible Light-Assisted Upcycling of Carbonaceous Materials into Acetic Acid Using Hydrogen Peroxide",
+   "summary": "Herein, we report an ambient-conditioned, catalyst-free, and hydrogen peroxide (H2O2) mediated photolytic disintegration of different types of carbonaceous materials, yielding acetic acid (AcOH) as the major product (∼ 1.3 M for the coal samples), highlighting the potential of almost inexpensive carbon sources for the synthesis of useful chemicals. The AcOH obtained was analyzed using Nuclear Magnetic Resonance (NMR), High-Resolution Mass Spectrometry (HRMS), and Gas Chromatography (GC). Comparative X-ray Photoelectron Spectroscopy (XPS), Powder X-ray Diffraction (pXRD), and Raman Spectroscopy",
+   "url": "https://doi.org/10.1021/acs.langmuir.6c04680",
+   "date": "2026-12-03",
+   "source": "Langmuir",
+   "institutions": [
+    "Malaviya National Institute of Technology Jaipur",
+    "Ramakrishna Mission Vidyamandira",
+    "SRM University, Andhra Pradesh",
+    "VTT Technical Research Centre of Finland"
+   ],
+   "id": "66e42a9eeba2bd11",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "hydrogen"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Distributed power supply solutions for eVTOL systems",
+   "summary": "Electrical energy storage and power supply for eVTOL systems is one of the most important aspects of this type of aircraft because flight safety strongly depends on it. For a safe and reliable operation, eVTOLS needs a reliable and robust electrical power supply. For this purpose, a high-power system needs a carefully thought-out design. A practical solution is to use a distributed power supply instead of a single central one. This solution is safer and more reliable due to a number of reasons: first one is the reduction of the high current values by distributing its flow through multiple circ",
+   "url": "https://doi.org/10.13111/2066-8201.2026.18.4.15",
+   "date": "2026-12-03",
+   "source": "INCAS BULLETIN",
+   "institutions": [
+    "National Institute for Aerospace Research Elie Carafoli",
+    "Reykjavík University"
+   ],
+   "id": "bd84cee40352b50e",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "energy storage"
+    ],
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "Do satellite embeddings improve population estimation in deprived urban areas? A survey-informed evaluation across three cities",
+   "summary": "Reliable small-area population estimates remain difficult in deprived urban areas (DUAs), where global gridded products can diverge substantially from local population conditions. We evaluate how different representations of the urban environment predict survey-informed bottom-up population estimates for DUAs in Nairobi, Lagos, and Buenos Aires. Eleven predictor representations combining Google Open Buildings footprint statistics, 2D morphometrics, 2.5D building height and volume, and AlphaEarth and TESSERA embeddings were evaluated using four regressors under nested spatial cross-validation a",
+   "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-581-2026",
+   "date": "2026-12-03",
+   "source": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
+   "institutions": [
+    "Karlstad University",
+    "Université Libre de Bruxelles"
+   ],
+   "id": "75a1f7e0861c1a8d",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "satellite",
+     "grid"
     ]
    }
   },
@@ -3399,6 +3489,108 @@
    }
   },
   {
+   "title": "Wi-Fi-Based Positioning: A Channel Charting App",
+   "summary": "Machine learning (ML) on channel-state information (CSI) acquired by wireless infrastructure promises scalable indoor user positioning. Existing methods, however, either provide only relative position information or depend on costly reference-positioning infrastructure, which limits large-scale deployment with commodity hardware. In this paper, we propose a practical end-to-end framework for user positioning that combines channel charting with supervised regularizers and with a scalable data-collection scheme based on commodity Wi-Fi hardware. We show the effectiveness of our framework with a ",
+   "url": "https://arxiv.org/abs/2612.03925",
+   "date": "2026-12-02",
+   "source": "arXiv",
+   "institutions": [
+    "Aalto University",
+    "ETH Zurich"
+   ],
+   "id": "cc335c70a9d1e564",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "novelty": [
+     "scalable"
+    ]
+   }
+  },
+  {
+   "title": "Multimodal and Temporal Associations Between Regional Cerebral Oxygen Saturation and Intracranial, Hemodynamic, and Cerebrovascular Physiological Sensor Technology in Acute Traumatic Brain Injury",
+   "summary": "Commercial near-infrared spectroscopy (NIRS) provides continuous, non-invasive estimates of regional cerebral oxygen saturation (rSO2), but the physiological information captured by this sensor in acute traumatic brain injury (TBI) remains incompletely characterized. This study investigated cross-sectional, multivariate, and temporal associations between bilateral rSO2 and intracranial, hemodynamic, cerebrovascular reactivity, and brain tissue oxygenation variables in adults with moderate-to-severe TBI. Physiological recordings from 123 patients were retrospectively analyzed using patient-leve",
+   "url": "https://doi.org/10.3390/s26237631",
+   "date": "2026-12-02",
+   "source": "Sensors",
+   "institutions": [
+    "Karolinska Institutet",
+    "Pan Am Clinic Foundation",
+    "University of Manitoba"
+   ],
+   "id": "37f25b6a7ff1430c",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "sensor"
+    ],
+    "novelty": [
+     "record"
+    ]
+   }
+  },
+  {
+   "title": "Toward Information-Aware and Verifiable Agentic Systems for Software Engineering",
+   "summary": "Agentic AI offers opportunities to automate activities across the software development life cycle, yet industrial adoption remains at an early stage. A completed systematic literature review of 92 studies and an interview study with 16 practitioners from 12 companies establish the empirical foundation of this PhD research. The findings identify two interdependent dimensions underlying adoption barriers: access to the information needed to perform a task and the ability to verify the resulting work. Building on these findings, an ongoing case study with a Software Center company investigates a ",
+   "url": "https://arxiv.org/abs/2612.03971",
+   "date": "2026-12-02",
+   "source": "arXiv",
+   "institutions": [
+    "Chalmers University of Technology",
+    "Eindhoven University of Technology",
+    "Malmö University"
+   ],
+   "id": "52895146c96d7d7c",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "agentic"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Visual-Intuition Machine Learning Pedagogy and Digital Architectural Agency: A Multi-Cohort Study with Longitudinal Institutional Records",
+   "summary": "Non-computer-science engineering students often enter machine learning education with strong professional knowledge but limited programming and mathematics experience. This study examines a course in which instruction shifted progressively toward an architecture-first, visual-intuition approach, and asks what can and cannot be said about that period based on the available evidence. A multi-cohort mixed-methods case study drew on institutional records and graduate data from a Danish postgraduate engineering programme. Grades from 130 students across eight spring examination terms (2019 to 2026)",
+   "url": "https://arxiv.org/abs/2612.04653",
+   "date": "2026-12-02",
+   "source": "arXiv",
+   "institutions": [
+    "Aarhus University"
+   ],
+   "id": "ab7de4bc39390a83",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "novelty": [
+     "first",
+     "record"
+    ]
+   }
+  },
+  {
    "title": "How to Recall Using Stochastic Quantum Spiking Neural Networks",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.02535v1",
@@ -3500,6 +3692,62 @@
    }
   },
   {
+   "title": "ERA26-RES-777 Development and validation of the kidney Klinrisk algorithm: a machine learning model for predicting progressive kidney function decline",
+   "summary": "Background and aims Early identification of patients at high-risk of kidney function decline can support timely intervention and improve clinical outcomes. While accurate risk prediction tools exist for kidney failure in individuals with chronic kidney disease (CKD) stage G3 or higher (e.g. the kidney failure risk equation), there are few validated tools to predict disease progression across a broader range of eGFR. The recently developed Klinrisk machine learning model can accurately predict progressive kidney function decline but requires 20 laboratory parameters for optimal prediction. We a",
+   "url": "https://doi.org/10.1093/ndt/gfag160.635",
+   "date": "2026-12-01",
+   "source": "Nephrology Dialysis Transplantation",
+   "institutions": [
+    "F. Hoffmann-La Roche AG",
+    "Karolinska Institutet",
+    "Roche Diagnostics International AG (Switzerland)",
+    "Seven Oaks General Hospital",
+    "University of Manitoba"
+   ],
+   "id": "b9eb11511264ac4b",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Agreement Between the Bushnell Velocity and Stalker Pro 2+ Radar Guns for Measuring Volleyball Serve Speed: A Bland–Altman Analysis",
+   "summary": "Accurate ball speed measurement is essential for performance evaluation in volleyball, yet no study has examined agreement between commonly used radar guns in volleyball-specific conditions. This study assessed the agreement between the Bushnell Velocity and Stalker Pro 2+ radar guns for measuring ball speed during volleyball jump serves, float serves, and spikes using the Bland–Altman method. Twenty-eight competitive junior volleyball players (15 males, 13 females) performed five repetitions of each technique, with both devices recording simultaneously, yielding 678 paired measurements that w",
+   "url": "https://doi.org/10.3390/s26237611",
+   "date": "2026-12-01",
+   "source": "Sensors",
+   "institutions": [
+    "Gdansk University of Physical Education and Sport",
+    "Nord University"
+   ],
+   "id": "9302117d90bbcaa2",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "radar"
+    ],
+    "industry": [
+     "bus"
+    ],
+    "novelty": [
+     "record"
+    ]
+   }
+  },
+  {
    "title": "Driverless cars and digital twins need more than 5G, researchers find",
    "summary": "",
    "url": "https://techxplore.com/news/2026-11-driverless-cars-digital-twins-5g.html",
@@ -3571,35 +3819,6 @@
    }
   },
   {
-   "title": "Clinical utility of whole-genome and transcriptome sequencing in children with solid tumours: a nationwide population-based cohort study",
-   "summary": "Background Whole-genome and transcriptome sequencing (WGTS) has been introduced in paediatric oncology to improve molecular diagnostics and inform treatment, but its clinical utility in nationwide populations at primary diagnosis remains unclear. Methods We conducted a nationwide, population-based study including children (<18 years) with suspected solid tumours in Sweden over a 40-month period. Tumour WGTS was implemented across the six Swedish paediatric oncology centres. Results from clinically performed germline DNA analyses were included when available. Clinical impact was assessed based ",
-   "url": "https://doi.org/10.1016/j.lanepe.2026.101950",
-   "date": "2026-11-30",
-   "source": "The Lancet Regional Health - Europe",
-   "institutions": [
-    "Drottning Silvias barn- och ungdomssjukhus",
-    "Karolinska Institutet",
-    "Karolinska University Hospital",
-    "Linköping University",
-    "Lund University",
-    "Region Skåne"
-   ],
-   "id": "9508d7ac007b5002",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-02",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "diagnostic"
-    ],
-    "industry": [
-     "utility"
-    ]
-   }
-  },
-  {
    "title": "Reconfigurable superdirective and superabsorptive aperiodic metasurfaces: A numerical investigation",
    "summary": "In this paper, we present a general theory of aperiodic subwavelength arrays for controlling electromagnetic waves. The considered platform is formed by an array of electrically small loaded scatterers above a ground plane. While the array is geometrically periodic and fixed, all the loads can be in general different, so that the distributions of currents induced by plane waves are not periodic. To allow analytical solutions, we study arrays of thin wires or strips loaded by bulk loads. We demonstrate a way of creating tunable and reconfigurable multifunctional devices, on examples of superdir",
    "url": "https://doi.org/10.1103/hc7y-2r1l",
@@ -3622,30 +3841,6 @@
     ],
     "novelty": [
      "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "Morphological Symmetries of Deformable Objects: Theory, Taxonomy, and Applications to Robot Manipulation",
-   "summary": "Robotic manipulation of deformable objects increasingly relies on learned dynamics models and policies, whose data efficiency and generalization improve markedly by embedding known physical structure as inductive bias. This paper studies morphological symmetries as one such structure, inherent to many deformable objects yet largely ignored, that arises from dynamically-equivalent body parts such as the two ends of a rope, or the sleeves of a shirt. We formalize them as relabelings of material points combined with rotations and reflections in $\\mathrm{O}(3)$, and derive the conditions under whi",
-   "url": "https://arxiv.org/abs/2611.41530",
-   "date": "2026-11-30",
-   "source": "arXiv",
-   "institutions": [
-    "KTH Royal Institute of Technology"
-   ],
-   "id": "cd8ca0512e74a520",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-03",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "robot"
-    ],
-    "novelty": [
-     "efficiency"
     ]
    }
   },
@@ -3821,35 +4016,6 @@
     ],
     "novelty": [
      "first"
-    ]
-   }
-  },
-  {
-   "title": "Implementation of intracorporeal anastomosis in minimally invasive right hemicolectomy in Sweden—Results from a nationwide survey",
-   "summary": "Background Minimally invasive right hemicolectomy is the standard treatment of adenocarcinoma in the proximal colon but the optimal method for ileocolic anastomosis, intracorporeal (IA) or extracorporeal (EA), remains debatable. In Sweden, current practice is unknown. This study aimed to map surgical practice and identify factors influencing the implementation of IA. Methods In November 2025, a survey was distributed to the heads of all 45 colorectal surgery units in Sweden. Completion rate was 100%. Survey data were integrated with publicly available surgical volume data from the Swedish Colo",
-   "url": "https://doi.org/10.1007/s10151-026-03469-4",
-   "date": "2026-11-27",
-   "source": "Techniques in Coloproctology",
-   "institutions": [
-    "Lasarettet i Ystad",
-    "Lund University",
-    "Region Västra Götaland",
-    "Sahlgrenska University Hospital",
-    "Skåne University Hospital",
-    "University of Gothenburg"
-   ],
-   "id": "38bdb99be306dbc4",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-29",
-   "score": 5,
-   "hits": {
-    "event": [
-     "standard"
-    ],
-    "geo": [
-     "sweden"
     ]
    }
   },
@@ -4306,84 +4472,6 @@
    }
   },
   {
-   "title": "The system value of flexible electricity demand in a 100% renewable European energy system",
-   "summary": "Flexible and energy-intensive technologies such as power-to-X, smart electric vehicle charging, and energy storage, including thermal storage, are expected to play a critical role in providing system flexibility in renewable energy systems. However, the role and potential of flexible demands in households and industries remain less certain and have not yet been thoroughly investigated. Based on holistic energy system modelling in EnergyPLAN, this study explores the potential of households, industry and electric vehicles to contribute flexibility and the benefits observed at the system level. I",
-   "url": "https://doi.org/10.54337/ijsepm.11624",
-   "date": "2026-11-25",
-   "source": "International Journal of Sustainable Energy Planning and Management",
-   "institutions": [
-    "Aalborg University"
-   ],
-   "id": "1e075318674e66f9",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-27",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "charging",
-     "energy storage"
-    ],
-    "industry": [
-     "vehicle"
-    ]
-   }
-  },
-  {
-   "title": "Seawater battery – supercapacitor hybrid energy storage system for wave energy applications",
-   "summary": "The exploitation of wave power is challenging due to variability in amplitude, frequency, and direction of ocean waves. Wave Energy Converter (WEC) power is characterized by peaks of instantaneous power significantly higher than average output power. Injecting power with large fluctuations can have an impact on grid voltage and frequency, negatively affecting system stability. Hybrid Energy Storage Systems (HESSs) can be a suitable solution to mitigate such issues and effectively smooth power fluctuations. This study proposes, for the first time, the coupling of a HESS consisting of seawater b",
-   "url": "https://doi.org/10.1016/j.est.2026.125859",
-   "date": "2026-11-25",
-   "source": "Journal of Energy Storage",
-   "institutions": [
-    "Norwegian University of Science and Technology",
-    "SINTEF Energy Research",
-    "University of Perugia",
-    "University of Trento"
-   ],
-   "id": "013fad63f12a94f0",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-27",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "battery",
-     "energy storage"
-    ],
-    "novelty": [
-     "first"
-    ]
-   }
-  },
-  {
-   "title": "Binder effects on the multifunctional performance of structural battery positive electrodes",
-   "summary": "Structural battery materials have potential to fundamentally restructure how energy storage and product design are conceived across industrial sectors for the years to come, offering a route to lightweight design combining electrochemical energy storage and mechanical load bearing capabilities into a single composite material. State-of-the-art structural batteries employ carbon fibres in their electrodes, where the fibres in the positive electrode are covered by a cathode-rich coating. Electrochemical and mechanical performance depend on the durability and damage resistance of the coating and ",
-   "url": "https://doi.org/10.1007/s42114-026-02195-7",
-   "date": "2026-11-25",
-   "source": "Advanced Composites and Hybrid Materials",
-   "institutions": [
-    "Chalmers University of Technology"
-   ],
-   "id": "63c3406b501c5527",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-27",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "battery",
-     "energy storage"
-    ],
-    "novelty": [
-     "state-of-the-art"
-    ]
-   }
-  },
-  {
    "title": "Severe neonatal morbidity and the risk of long-term neurodevelopmental disorders in children: A 20-year population-based, longitudinal cohort study",
    "summary": "Background Severe neonatal morbidity (SNM) is an important health indicator for monitoring the quality of obstetrical and perinatal care. Previous studies have shown that SNM is associated with an increased risk of infant and childhood mortality. However, the association between SNM and long-term neurodevelopmental outcomes is understudied. Objectives We aimed to examine the association between SNM and neurological and neurodevelopmental disorders in children. SNM was defined using a standard definition that included ≥1 of the following diagnoses within 27 days of birth: asphyxia, cerebral inf",
    "url": "https://doi.org/10.1093/pch/pxag119.015",
@@ -4528,6 +4616,52 @@
    "hits": {
     "companies": [
      "Ultra"
+    ]
+   }
+  },
+  {
+   "title": "AI chatbots abandon sleep apnoea referral when simulated patients minimise symptoms",
+   "summary": "BackgroundPatients increasingly consult free artificial intelligence (AI) chatbots about their symptoms, but these models may favour agreement with the patient over accuracy. In obstructive sleep apnoea (OSA), where most cases in the general population remain undiagnosed and diagnosis depends on referral, this could validate symptom denial. We tested whether consumer chatbots maintain guideline-concordant referral when a simulated patient minimises symptoms.\n\nMethodsSeven guideline-concordant and standardised OSA vignettes (apnoea-hypopnoea-index, AHI 18-52 events/h; body mass index 28-42 kg/m",
+   "url": "https://doi.org/10.64898/2026.10.09.26365165",
+   "date": "2026-11-22",
+   "source": "medrxiv",
+   "id": "7bb5f05545f589d3",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "artificial intelligence"
+    ]
+   }
+  },
+  {
+   "title": "FHIRTrustBench: An Open Benchmark for Evaluating FHIR-Integrated Clinical AI",
+   "summary": "Hospitals now use AI models to support clinical decisions. Increasingly, these models read patient data from electronic health records through FHIR, the standard format for exchanging health data. Before the data reach the model, they are converted: codes are mapped, units are normalised and records become model inputs. This conversion is rebuilt at every hospital, and when it fails, for example when a lab value arrives in an unexpected unit, the model still accepts the input and returns a score, and the error can pass unnoticed. Existing reporting guidelines ask authors to describe how input ",
+   "url": "https://doi.org/10.64898/2026.07.08.26357574",
+   "date": "2026-11-22",
+   "source": "medrxiv",
+   "id": "a556a3c9b88f597c",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-05",
+   "score": 5,
+   "hits": {
+    "event": [
+     "standard"
+    ],
+    "industry": [
+     "port",
+     "hospital"
+    ],
+    "novelty": [
+     "record"
     ]
    }
   },
@@ -4700,56 +4834,6 @@
    }
   },
   {
-   "title": "Chance-Constrained Joint Beam Hopping Scheduling and Bandwidth Allocation for LEO Satellites",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.26270v1",
-   "date": "2026-11-19",
-   "source": "",
-   "id": "77e2c06d5fc2423b",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-20",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "satellite"
-    ]
-   }
-  },
-  {
-   "title": "Estimating malaria burden in sub-Saharan Africa under intervention disruption using satellite-derived representations",
-   "summary": "Abstract Malaria remains a leading cause of morbidity and mortality worldwide, particularly in sub-Saharan Africa. Stalled progress and funding constraints raise important questions about the dependence of current malaria burden on sustained intervention coverage. Here, we estimate malaria transmission potential under a low-intervention scenario where major malaria interventions are withdrawn while broader ecological and demographic conditions remain constant. We develop a contrastive representation-learning framework applied to 30-m Landsat 8 satellite imagery, integrating the resulting envir",
-   "url": "https://doi.org/10.1038/s41467-026-79054-y",
-   "date": "2026-11-19",
-   "source": "Nature Communications",
-   "institutions": [
-    "Gates Foundation",
-    "Imperial College London",
-    "National University of Singapore",
-    "University of Copenhagen",
-    "University of Oxford",
-    "University of Washington"
-   ],
-   "id": "93a11bf57391b6c3",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-20",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "satellite"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
    "title": "From Data Alignment to Parameter Generation: Few-Shot Cross-City Traffic Prediction with Conditional Diffusion",
    "summary": "Accurate mobile traffic forecasting is crucial for network service management, supporting proactive capacity provisioning, congestion mitigation, and energy-efficient operation. However, many cities and regions are data-scarce (e.g., newly deployed or poorly instrumented areas), thus making traffic prediction a few-shot learning problem and limiting the practicality of standard data-driven models. Existing cross-city solutions primarily rely on data-space alignment to match traffic distributions between data-rich and data-scarce cities, but such alignment is often brittle under real-world dist",
    "url": "https://arxiv.org/abs/2611.25592",
@@ -4826,58 +4910,6 @@
    }
   },
   {
-   "title": "Do local prevention reduce substance-related harm? Analyses of time series data from 196 Swedish municipalities, 2011–2021, with a focus on socioeconomic differences",
-   "summary": "Abstract Background This study examines the combined effects of local alcohol, drug, and tobacco prevention efforts on substance-related harm across Swedish municipalities from 2011 to 2021, with particular attention to variation by municipal socioeconomic status (SES). Methods A novel composite prevention index was analyzed in relation to multiple harm indicators using fixed-effects models applied to pooled cross-sectional time-series data. Results Higher levels of local prevention were associated with modest reductions in alcohol-related harm, especially in low-SES municipalities. For exampl",
-   "url": "https://doi.org/10.1186/s12889-026-30399-5",
-   "date": "2026-11-18",
-   "source": "BMC Public Health",
-   "institutions": [
-    "Karolinska Institutet"
-   ],
-   "id": "a68cab22aa8e74ed",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-20",
-   "score": 5,
-   "hits": {
-    "industry": [
-     "municipal"
-    ],
-    "geo": [
-     "swedish"
-    ],
-    "novelty": [
-     "novel"
-    ]
-   }
-  },
-  {
-   "title": "Bottlebrush Elastomers: A New Frontier in Light-Based Additive Manufacturing",
-   "summary": "",
-   "url": "https://doi.org/10.1021/accountsmr.6c00274",
-   "date": "2026-11-18",
-   "source": "Accounts of Materials Research",
-   "institutions": [
-    "Hefei University",
-    "University of Helsinki"
-   ],
-   "id": "d018b4922fec1e53",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-20",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "additive manufacturing"
-    ],
-    "industry": [
-     "manufactur"
-    ]
-   }
-  },
-  {
    "title": "Evidence for p-wave magnetism in electronic band structure of metallic EuSi",
    "summary": "One active frontier of quantum-matter research is the realization of p -wave symmetry-breaking phases in fermionic systems, long exemplified by the A phase of superfluid helium-3 (refs. 1–3 ). Achieving p -wave superconductivity 4 and its magnetic analogue 5 —characterized by a time-reversal-symmetric, p -wave spin-polarized Fermi surface—remains a grand challenge 6,7 . Despite recent progress in identifying candidate p -wave magnets 5,7–10 , spin-resolved spectroscopic evidence for their electronic structures remains limited. Here we report angle-resolved photoemission spectroscopy (ARPES) an",
    "url": "https://doi.org/10.1038/s41586-026-11295-9",
@@ -4903,33 +4935,6 @@
     ],
     "tech": [
      "quantum"
-    ]
-   }
-  },
-  {
-   "title": "Satellite embedding‑based mapping of grassland mowing frequency and its response to drought in Denmark",
-   "summary": "Mowing frequency is a primary indicator of grassland management intensity, forage productivity, and biogeochemical dynamics. Yet, despite a growing body of literature, operational frameworks capable of mapping cutting regimes at a regional scale remain computationally demanding and lack independent benchmarking. Here, we evaluate the potential of Google AlphaEarth annual satellite embeddings to map grassland mowing frequency across Denmark (2017–2023) at 10-m resolution. Using farmer logs across multiple years (n = 346), Random Forest emerged as the top-performing classifier, achieving an over",
-   "url": "https://doi.org/10.1016/j.jag.2026.105687",
-   "date": "2026-11-18",
-   "source": "International Journal of Applied Earth Observation and Geoinformation",
-   "institutions": [
-    "Aarhus University",
-    "Karlsruhe Institute of Technology",
-    "Knowledge Centre for Agriculture",
-    "University of Milan"
-   ],
-   "id": "856b58d0b005a2f6",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-21",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "satellite"
-    ],
-    "geo": [
-     "denmark"
     ]
    }
   },
@@ -5094,29 +5099,6 @@
    }
   },
   {
-   "title": "Multi-agent LLM teams improve differential recall on curated cases but underperform on emergency working-label matching: a two-cohort, two-family evaluation",
-   "summary": "BackgroundWhether multi-agent large language model (LLM) pipelines help, add nothing, or underperform a single call may depend on the input and scoring contract rather than the architecture; these boundary conditions are unmapped.\n\nMethodsWe compared a single direct call (Ax1), five personas in one context (P), and five isolated roles integrated by a moderator (MDT) across curated corpora (87 clinicopathological cases, 406 MedCaseReasoning cases, 392 replication vignettes) and two disjoint emergency cohorts from one repository (364 mixed-label encounters; a protocol-frozen 400-encounter diseas",
-   "url": "https://doi.org/10.64898/2026.09.24.26363897",
-   "date": "2026-11-06",
-   "source": "medrxiv",
-   "id": "5404ddfe4af4b344",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-20",
-   "score": 5,
-   "hits": {
-    "event": [
-     "contract",
-     "recall"
-    ],
-    "tech": [
-     "large language model",
-     "llm"
-    ]
-   }
-  },
-  {
    "title": "Design of Screening Cardiometabolic Opportunities Using Transformative Echocardiography Artificial Intelligence (SCOUT-Echo-AI).",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42896779/",
@@ -5179,6 +5161,27 @@
    "hits": {
     "tech": [
      "recycling"
+    ]
+   }
+  },
+  {
+   "title": "Personal AI agents arrive in the EU",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-personal-ai-agents-eu.html",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "19a8f97620cfcab8",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-05",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "ai agent"
+    ],
+    "geo": [
+     "eu "
     ]
    }
   },
@@ -5408,6 +5411,32 @@
     ],
     "industry": [
      "construction"
+    ]
+   }
+  },
+  {
+   "title": "Electronic structure and oxidation states in high-pressure synthesized isostructural CeCN 5 and TbCN 5",
+   "summary": "Understanding the behavior of 4 f electrons in materials containing rare earth elements is one of the fundamental questions within condensed matter physics. In this work the electronic properties of isostructural CeCN 5 and TbCN 5, both recently synthesized at extreme pressure, are investigated using Density Functional Theory (DFT) calculations. We include the on-site Coulomb repulsion between localized 4 f states within the static DFT + U framework; the DFT + U results are cross-checked with DFT + dynamical mean-field theory (DMFT) calculations within the quasiatomic (Hubbard-I) approximation",
+   "url": "https://doi.org/10.1103/vfmc-99vx",
+   "date": "2026-12-03",
+   "source": "Physical review. B./Physical review. B",
+   "institutions": [
+    "Centre National de la Recherche Scientifique",
+    "Centre de Physique Théorique",
+    "Collège de France",
+    "Institut Polytechnique de Paris",
+    "Linköping University",
+    "École Polytechnique"
+   ],
+   "id": "b490e8322da60304",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-05",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "rare earth"
     ]
    }
   },
@@ -5666,42 +5695,6 @@
    }
   },
   {
-   "title": "Amazon cloud chief insists AI no replacement for entry-level recruits",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-amazon-cloud-chief-insists-ai.html",
-   "date": "2026-12-02",
-   "source": "",
-   "id": "38c9ea9da2cc08b4",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-03",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Amazon"
-    ]
-   }
-  },
-  {
-   "title": "Google faces lawsuit from parents over AI in schools",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-google-lawsuit-parents-ai-schools.html",
-   "date": "2026-12-02",
-   "source": "",
-   "id": "073b1b84b2d2d245",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-03",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Google"
-    ]
-   }
-  },
-  {
    "title": "Agentic System Identification for Buildings: Two Approaches",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.04629v1",
@@ -5918,6 +5911,29 @@
    "hits": {
     "event": [
      "ipo"
+    ]
+   }
+  },
+  {
+   "title": "Enhanced Oxidation Protection With Suppressed Interfacial Diffusion in MoSi 2 –ZrSi 2 –SiC Coatings by Low‐Temperature SPS",
+   "summary": "To examine the influence of spark plasma sintering (SPS) temperature on the interfacial interdiffusion, oxide‐scale evolution, and oxidation resistance of MoSi 2 and MoSi 2 –ZrSi 2 –SiC coatings on Nb substrates at 1500°C, recycled MoSi 2 powders, ZrSi 2 and SiC powders were employed as raw coating materials. The oxidation behavior was found to be governed by the competition between outward SiO 2 scale formation and inward Si diffusion toward the Nb substrate. For the composite coating sintered at 1300°C, interfacial Si depletion was effectively suppressed, ensuring sufficient Si availability ",
+   "url": "https://doi.org/10.1111/jace.71477",
+   "date": "2026-12-01",
+   "source": "Journal of the American Ceramic Society",
+   "institutions": [
+    "Chalmers University of Technology",
+    "China University of Mining and Technology",
+    "Guangxi University"
+   ],
+   "id": "483dc710f8d2b684",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-05",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "fusion"
     ]
    }
   },
@@ -6624,32 +6640,6 @@
    }
   },
   {
-   "title": "Adiponectin, leptin and resistin levels at recent type 2 diabetes diagnosis associate with subsequent diabetes complications and mortality",
-   "summary": "Purpose In this prospective cohort study, we examined whether adipokines measured at recent type 2 diabetes diagnosis associate with subsequent vascular disease risk and/or mortality. Methods Plasma leptin, adiponectin and resistin were measured in 8567 patients in the Danish Centre for Strategic Research in Type 2 diabetes (DD2) cohort. A count-based adipokine profile score was defined reflecting the number of adipokines in the unfavourable range. Outcomes included a composite cardiovascular disease (CVD) endpoint, a microvascular disease (MVD) endpoint, and all-cause mortality. Adjusted haza",
-   "url": "https://doi.org/10.1007/s44357-026-00032-4",
-   "date": "2026-11-25",
-   "source": "Metabologia",
-   "institutions": [
-    "Aalborg University Hospital",
-    "Aarhus University Hospital",
-    "Lund University",
-    "Novo Nordisk Foundation Center for Basic Metabolic Research",
-    "Odense University Hospital",
-    "Skåne University Hospital"
-   ],
-   "id": "b311f825f5c412aa",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-28",
-   "score": 4,
-   "hits": {
-    "event": [
-     "ipo"
-    ]
-   }
-  },
-  {
    "title": "Efficient First-Principles Thermodynamic Modeling of Pressure-Composition-Temperature Diagrams in Multicomponent Alloys for Hydrogen Storage",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.35318v1",
@@ -6808,6 +6798,50 @@
     ],
     "novelty": [
      "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "Unified Machine Learning Model for Early Detection of Mild Cognitive Impairment, Frailty, and Fall Risk Using Multimodal Motor-Function Data",
+   "summary": "BackgroundMild cognitive impairment (MCI), frailty, and fall risk often co-occur in older adults and share motor signs, yet they are screened and modeled separately. A unified model that predicts all 3 conditions from 1 sensor-based assessment could support earlier and more efficient screening, but such a model has rarely been developed or rigorously compared with separate models.\n\nObjectiveThis study aimed to develop a unified machine learning model that predicts MCI, frailty, and fall risk together from sensor-based motor-function data, compare it with separate single-label models, explain i",
+   "url": "https://doi.org/10.64898/2026.11.19.26368462",
+   "date": "2026-11-23",
+   "source": "medrxiv",
+   "id": "d360686504b0511f",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-05",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "industry": [
+     "rail"
+    ]
+   }
+  },
+  {
+   "title": "What Does an Agent-Run Clinic Cost? Protocol for a Prospective Observational Study of the Compute Cost of Completed Work in a Clinical Agent Fleet",
+   "summary": "BackgroundDecisions about deploying large language model (LLM) agents in health care require the cost of completed work in production. Published evidence reports benchmark accuracy, benchmark-level cost, and time or financial outcomes for ambient documentation, and list prices alone do not determine the cost of completed work. To our knowledge, no deployed clinical agent fleet has published a measurement method that ties compute cost, latency, failures and retries to completed work.\n\nObjectiveThis study aims to estimate the compute cost of completed work by the orchestrated clinical agents of ",
+   "url": "https://doi.org/10.64898/2026.11.19.26368538",
+   "date": "2026-11-23",
+   "source": "medrxiv",
+   "id": "ab143b748839b5bb",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-05",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "large language model",
+     "llm"
+    ],
+    "industry": [
+     "fleet",
+     "port"
     ]
    }
   },
@@ -7146,49 +7180,6 @@
     ],
     "novelty": [
      "record"
-    ]
-   }
-  },
-  {
-   "title": "Simple models outperform single-cell foundation models on downstream benchmarks",
-   "summary": "Single-cell RNA sequencing (scRNA-seq) data exhibit strong and reproducible statistical structure. This has motivated the development of large-scale foundation models, such as TranscriptFormer, that use transformer-based architectures to learn a generative model for gene expression by embedding genes into a latent vector space. These embeddings have been used to obtain state-of-the-art (SOTA) performance on downstream tasks such as cell-type classification, disease-state prediction, and cross-species learning. Here, we ask whether similar performance can be achieved without utilizing computati",
-   "url": "https://doi.org/10.64898/2026.02.11.705358",
-   "date": "2026-11-10",
-   "source": "biorxiv",
-   "id": "a6059470e67ca072",
-   "feed": "bioRxiv – bioengineering and synthetic biology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-24",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "foundation model"
-    ],
-    "novelty": [
-     "outperform",
-     "state-of-the-art"
-    ]
-   }
-  },
-  {
-   "title": "Distinct mechanical signatures of dairy and plant-based cheeses",
-   "summary": "Plant-based cheeses account for about 1% of U.S. retail cheese sales and often fail to match the texture and flavor of dairy cheese. Here we compare three commercial dairy and plant-based pairs, cheddar, feta, and mozzarella, with texture profile analysis (n = 60), tension, compression, and shear tests (n = 219), constitutive artificial neural networks, and a consumer panel (n = 306). Plant mozzarella is at least five times stiffer than dairy mozzarella at small strain, yet softer and less cohesive under 50% compression. Plant feta matches the initial stiffness of dairy feta but shows a peak i",
-   "url": "https://doi.org/10.64898/2026.11.05.764742",
-   "date": "2026-11-09",
-   "source": "biorxiv",
-   "id": "f65c3cca63d8d0c0",
-   "feed": "bioRxiv – bioengineering and synthetic biology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-23",
-   "score": 4,
-   "hits": {
-    "event": [
-     "plant"
-    ],
-    "industry": [
-     "retail"
     ]
    }
   }

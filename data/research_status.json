@@ -1,5 +1,5 @@
 {
- "run": "2026-12-05T05:12+00:00",
+ "run": "2026-12-06T05:11+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
@@ -62,7 +62,7 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 12,
+   "new": 19,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 17,
+   "new": 15,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 22,
+   "new": 7,
    "error": null
   },
   {
@@ -94,15 +94,15 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 12,
+   "new": 6,
    "error": null
   },
   {
    "source": "OpenAlex Nordic – health technology",
    "type": "openalex",
    "ok": true,
-   "items": 3,
-   "new": 0,
+   "items": 4,
+   "new": 1,
    "error": null
   },
   {
@@ -110,23 +110,23 @@
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 4,
+   "new": 0,
    "error": null
   },
   {
    "source": "PubMed – surgical robotics and devices",
    "type": "pubmed",
-   "ok": true,
-   "items": 40,
+   "ok": false,
+   "items": 0,
    "new": 0,
-   "error": null
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "bioRxiv – bioengineering and synthetic biology",
    "type": "rxiv",
    "ok": true,
-   "items": 4,
-   "new": 4,
+   "items": 6,
+   "new": 5,
    "error": null
   },
   {
@@ -134,7 +134,7 @@
    "type": "rxiv",
    "ok": true,
    "items": 9,
-   "new": 9,
+   "new": 0,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 2,
+   "new": 0,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "type": "rss",
    "ok": true,
    "items": 30,
-   "new": 30,
+   "new": 6,
    "error": null
   },
   {
@@ -162,8 +162,8 @@
    "error": null
   }
  ],
- "ok": 20,
- "failed": 0,
- "new_items": 113,
- "kept": 300
+ "ok": 19,
+ "failed": 1,
+ "new_items": 59,
+ "kept": 299
 }

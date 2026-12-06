@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T05:12+00:00",
- "count": 300,
+ "generated": "2026-12-06T05:11+00:00",
+ "count": 299,
  "items": [
   {
    "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
@@ -146,6 +146,41 @@
     ],
     "novelty": [
      "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "When Start-Up Culture Scales: The Case of Northvolt Ett and the ‘Gigafactory’ as a Geopolitical Industrial Imaginary",
+   "summary": "Drawing on literature about start-up culture and sociotechnical imaginaries, this article examines the rise and fall of the Swedish battery manufacturer Northvolt, which declared bankruptcy in March 2025. We contrast an underlying geopolitical industrial imaginary surrounding the ‘gigafactory’ with field-based accounts of reckless management at its flagship factory in Skellefteå, Sweden. We argue that the resulting disjunction between the imaginary and its materialisation reveals a blind faith in start-up culture. Typically seen as pertaining to a transitional phase, this culture persisted at ",
+   "url": "https://doi.org/10.1080/00141844.2026.2768875",
+   "date": "2026-12-04",
+   "source": "Ethnos",
+   "institutions": [
+    "Linköping University"
+   ],
+   "id": "33228695c161ca2b",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-06",
+   "score": 8,
+   "hits": {
+    "event": [
+     "ban",
+     "bankrupt",
+     "factory",
+     "gigafactory"
+    ],
+    "tech": [
+     "battery"
+    ],
+    "industry": [
+     "factory",
+     "manufactur",
+     "bank"
+    ],
+    "geo": [
+     "swedish"
     ]
    }
   },
@@ -394,6 +429,84 @@
     ],
     "novelty": [
      "scalable"
+    ]
+   }
+  },
+  {
+   "title": "Amazon bets on trust to get businesses using AI agents",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
+   "date": "2026-12-05",
+   "source": "",
+   "id": "94818794d0e76c0e",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-06",
+   "score": 7,
+   "hits": {
+    "tech": [
+     "ai agent"
+    ],
+    "industry": [
+     "bus"
+    ],
+    "companies": [
+     "Amazon"
+    ]
+   }
+  },
+  {
+   "title": "OpenAI finances under pressure ahead of planned IPO: Reports",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-openai-pressure-ipo.html",
+   "date": "2026-12-05",
+   "source": "",
+   "id": "d7fe29d298d921b2",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-06",
+   "score": 7,
+   "hits": {
+    "event": [
+     "ipo"
+    ],
+    "industry": [
+     "port"
+    ],
+    "companies": [
+     "OpenAI"
+    ]
+   }
+  },
+  {
+   "title": "Machine learning–based diagnosis of benign paroxysmal positional vertigo using objective eye-movements",
+   "summary": "BACKGROUND: Benign Paroxysmal Positional Vertigo (BPPV) is the most common peripheral vestibular disorder, with significant impact on quality of life and healthcare resources. Accurate diagnosis relies on interpreting nystagmus patterns during positional testing, a task requiring clinical expertise or advanced equipment, both often unavailable in frontline care. AIM: Evaluate the performance of binary classification models in diagnosing posterior canal BPPV using video-nystagmography (VNG) data from Dix-Hallpike maneuvers performed in a multi-axial chair. MATERIALS AND METHODS: The dataset inc",
+   "url": "https://doi.org/10.1080/00016489.2026.2751341",
+   "date": "2026-12-04",
+   "source": "Acta Oto-Laryngologica",
+   "institutions": [
+    "Rigshospitalet",
+    "Technical University of Denmark",
+    "The Danish Armed Forces Medical Command",
+    "University of Copenhagen"
+   ],
+   "id": "adb2d82163ba362c",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-06",
+   "score": 7,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "machine learning"
+    ],
+    "industry": [
+     "healthcare"
     ]
    }
   },
@@ -835,30 +948,6 @@
    }
   },
   {
-   "title": "Anthropic falls more than 9% day after record IPO",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-anthropic-falls-day-ipo.html",
-   "date": "2026-11-20",
-   "source": "",
-   "id": "423069eeaeebe75f",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-21",
-   "score": 7,
-   "hits": {
-    "event": [
-     "ipo"
-    ],
-    "companies": [
-     "Anthropic"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
    "title": "A hybrid PMF-machine learning approach for resolving urban black carbon sources from multi-wavelength absorption measurements",
    "summary": "Source apportionment of urban black carbon (BC) is challenging because co-emitted combustion sources share overlapping optical and chemical signatures, and conventional Aethalometer approaches require prescribed absorption Ångström exponents (AAEs). Here we combined positive matrix factorization (PMF/ME-2) with a physically constrained machine-learning model to resolve urban BC into policy-relevant emission sectors. At an urban background site in Dublin, Ireland, PMF/ME-2 separated total equivalent BC (eBC) into fossil-fuel (eBC-FF) and solid-fuel (eBC-SF) factors directly from 7-wavelength ob",
    "url": "https://doi.org/10.5194/egusphere-2026-7038",
@@ -913,40 +1002,6 @@
     ],
     "industry": [
      "bus"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "Reliability-based predictive framework for mechanical anisotropy in robotic large-scale additive manufacturing of wood-based polymer composites",
-   "summary": "Large-scale additive manufacturing of wood-polymer composites is moving from process demonstration toward engineering use, but is limited by the lack of reliable predictive models capable of accounting for their strong anisotropic behaviour. This study establishes a reliability-based predictive framework coupling anisotropic failure criteria with quantified parameter uncertainty, allowing orientation to be selected against a stated reliability target rather than a mean strength. Tensile and flexural specimens of UPM Formi 3D20/19, a 20 wt% cellulose-fibre polylactic acid biocomposite, were cut",
-   "url": "https://doi.org/10.1016/j.matdes.2026.117466",
-   "date": "2026-11-17",
-   "source": "Materials & Design",
-   "institutions": [
-    "Institute of Construction and Architecture of the Slovak Academy of Sciences",
-    "Linnaeus University",
-    "Slovak Academy of Sciences",
-    "Slovak University of Technology in Bratislava"
-   ],
-   "id": "4b09c482ff2c25f0",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-21",
-   "score": 7,
-   "hits": {
-    "event": [
-     "demonstrat"
-    ],
-    "tech": [
-     "robot",
-     "additive manufacturing"
-    ],
-    "industry": [
-     "manufactur"
     ],
     "novelty": [
      "demonstrat"
@@ -1052,6 +1107,89 @@
     ],
     "companies": [
      "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Green bottom-up synthesis of crystalline carbon dots and their application as electrochemical performance enhancers",
+   "summary": "We report a rapid, sustainable sonochemical route to carbon dots (CDs) bearing ordered, few-layer graphitic domains, synthesized from plant-derived pigments under mild, benchtop conditions. TEM, HR-TEM, XRD, XPS, FTIR, and Raman spectroscopy establish sub-3 nm particles (2.21 nm) with an ordered sp 2 core and a predominantly oxygen-functionalized surface, presenting a degree of ordering uncommon among bottom-up, green-synthesized CDs, which are typically more amorphous. Drop-cast onto low-cost paper-based screen-printed electrodes (SPEs), the CDs increased the electroactive area by 70% and the",
+   "url": "https://doi.org/10.1016/j.mseb.2026.120045",
+   "date": "2026-12-04",
+   "source": "Materials Science and Engineering B",
+   "institutions": [
+    "Universidade do Porto",
+    "University of Coimbra",
+    "University of Oulu",
+    "VTT Technical Research Centre of Finland"
+   ],
+   "id": "f213eb8c939d27c0",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-06",
+   "score": 6,
+   "hits": {
+    "event": [
+     "order",
+     "plant"
+    ],
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "low-cost"
+    ]
+   }
+  },
+  {
+   "title": "Generating and Sharing Synthetic Neuroimaging Data - Ethical, Legal, and Technical Considerations",
+   "summary": "Neuroimaging researchers have been at the forefront of promoting open science practices. The growing adoption of AI and machine learning models in neuroimaging research has further underscored the need for data sharing. However, evolving ethical and legal constraints make the sharing of neuroimaging data more challenging, particularly regarding the protection of subject privacy and confidentiality of data. Synthetic neuroimaging data produced by generative models, such as generative adversarial networks (GANs), variational autoencoders (VAEs), and diffusion models, have emerged as a promising ",
+   "url": "https://doi.org/10.31234/f8cnw_v1",
+   "date": "2026-12-04",
+   "source": "",
+   "institutions": [
+    "Linköping University",
+    "Stanford University"
+   ],
+   "id": "ca0eddec1d345cfc",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-06",
+   "score": 6,
+   "hits": {
+    "event": [
+     "researchers"
+    ],
+    "tech": [
+     "machine learning"
+    ]
+   }
+  },
+  {
+   "title": "Robot task sequencing on moving lines via sparse time-expanded networks",
+   "summary": "In the automotive industry, continuously moving assembly lines are used to increase throughput, but they lead to challenging optimization problems in task sequencing and collision-free motion planning for robotic arms. This paper proposes a novel, sparse, large-scale time-expanded network that models robot poses at task locations over discrete time steps, along with transitions between poses, allowing for billions of motions. A multi-start Variable Neighborhood Descent (VND) method with memory is developed to solve a generalized traveling salesman problem (GTSP) defined on this network. For ea",
+   "url": "https://doi.org/10.1186/s13362-026-00191-6",
+   "date": "2026-12-04",
+   "source": "Journal of Mathematics in Industry",
+   "institutions": [
+    "Fraunhofer Chalmers Research Centre for Industrial Mathematics"
+   ],
+   "id": "943806812e1a8ca1",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-06",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "robot"
+    ],
+    "industry": [
+     "automotive"
+    ],
+    "novelty": [
+     "novel"
     ]
    }
   },
@@ -1547,6 +1685,35 @@
    }
   },
   {
+   "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
+   "summary": "Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations. These records provide far-reaching support for Arctic science, including sea-ice decline, ecosystem vulnerability, climate response and human activities. Despite the length of current records, they are limited to coarse spatial resolutions, and our ability to investigate fine-scale variability from passive-microwave observations has only been possible since 2002. Here we use conditional generative",
+   "url": "https://arxiv.org/abs/2612.04572",
+   "date": "2026-12-02",
+   "source": "arXiv",
+   "institutions": [
+    "Norwegian Meteorological Institute",
+    "University of Oslo"
+   ],
+   "id": "b01d81b4df0bd673",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-06",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "generative ai",
+     "satellite"
+    ],
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "record"
+    ]
+   }
+  },
+  {
    "title": "World's first AI system-on-chip reduces startup time to 65.7 milliseconds",
    "summary": "",
    "url": "https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html",
@@ -1825,6 +1992,60 @@
     ],
     "geo": [
      "uk "
+    ]
+   }
+  },
+  {
+   "title": "Mechanochemical regulation of silicon surface chemistry toward durable anodes in all-solid-state batteries",
+   "summary": "",
+   "url": "https://doi.org/10.1016/j.jcis.2026.142143",
+   "date": "2026-12-01",
+   "source": "Journal of Colloid and Interface Science",
+   "institutions": [
+    "Chinese Academy of Sciences",
+    "Harbin Institute of Technology",
+    "Qingdao Institute of Bioenergy and Bioprocess Technology",
+    "Stockholm University"
+   ],
+   "id": "2a289d71353f31ae",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-06",
+   "score": 6,
+   "hits": {
+    "event": [
+     "regulation"
+    ],
+    "tech": [
+     "solid-state"
+    ]
+   }
+  },
+  {
+   "title": "A Typology-Based Scalable Framework for Rooftop Rainwater Harvesting to Improve Industrial Water Sustainability in Bangladesh’s Textile Industry",
+   "summary": "Industrial manufacturing sectors are increasingly facing water stress due to rising demand and groundwater depletion, particularly in rapidly industrialising regions. Rooftop rainwater harvesting (RWH) has emerged as a potential supplementary water source; however, feasibility assessments are typically conducted at the individual facility level, limiting their scalability across large industrial clusters. This study develops a typology-based scalable framework combining workforce size and usable rooftop catchment area to generalize RWH feasibility across heterogeneous industrial facilities. Th",
+   "url": "https://doi.org/10.1016/j.wri.2026.100415",
+   "date": "2026-12-01",
+   "source": "Water Resources and Industry",
+   "institutions": [
+    "KTH Royal Institute of Technology"
+   ],
+   "id": "118139c513a8d65b",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-06",
+   "score": 6,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "industry": [
+     "manufactur"
+    ],
+    "novelty": [
+     "scalable"
     ]
    }
   },
@@ -2665,123 +2886,6 @@
    }
   },
   {
-   "title": "Hydrogen-bonded supramolecular liquid crystals with integrated aggregation-induced emission and room-temperature phosphorescence",
-   "summary": "A supramolecular hydrogen-bonding strategy converts a twisted non-mesogenic AIE luminogen into ordered smectic liquid crystals. The hydrogen-bond network acts as a conformation lock, planarising excited states, enhancing intersystem crossing by two orders of magnitude, and activating room-temperature phosphorescence with a lifetime of 8 ms.",
-   "url": "https://doi.org/10.1039/d6cc05916c",
-   "date": "2026-11-19",
-   "source": "Chemical Communications",
-   "institutions": [
-    "Fudan University",
-    "Linköping University",
-    "Ningbo University of Technology",
-    "SR University"
-   ],
-   "id": "503db55df7239e5f",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-21",
-   "score": 6,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "hydrogen"
-    ]
-   }
-  },
-  {
-   "title": "Explainable machine learning-assisted exploration of chromatin dynamics reveals chromosome-specific response to serum starvation",
-   "summary": "Chromatin is dynamic at all length scales, influencing chromatin-based processes, such as gene expression. Even large-scale reorganization of whole chromosome territories has been reported upon specific signals, but the lack of suitable methods has prevented analysis of the underlying dynamic processes. Here, we have used CRISPR-Sirius for time-lapse imaging of chromatin loci dynamics during serum starvation. We show that chromosome 1 loci move toward the nuclear envelope during the first hour of serum starvation in a chromosome-specific manner. Machine learning-assisted exploration of acquire",
-   "url": "https://doi.org/10.7554/elife.108797.3",
-   "date": "2026-11-19",
-   "source": "eLife",
-   "institutions": [
-    "Aalto University",
-    "HiLIFE – Elämäntieteiden Instituutti",
-    "Institute for Molecular Medicine Finland",
-    "University of Helsinki"
-   ],
-   "id": "93d7602469c894ae",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-21",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "machine learning"
-    ],
-    "industry": [
-     "port"
-    ],
-    "novelty": [
-     "first"
-    ]
-   }
-  },
-  {
-   "title": "Autonomous Multi-Drone Monitoring of Gregarious Animals: PSO-Based Surface-of-Interest Optimisation from Simulation to Field Deployment",
-   "summary": "Multi-drone systems can provide simultaneous observations of wildlife from complementary viewpoints, but their use in ecological studies remains limited, with most fieldwork still relying on manually piloted single-drone operations. We present an autonomous multi-drone system for multi-perspective monitoring of gregarious animals.Defining each biologically relevant body region as a surface of interest, we formulated monitoring as an optimisation accounting for viewing angle, framing, occlusion, surface priority, and drone–animal stand-off distance. A centralised Particle Swarm Optimisation (PS",
-   "url": "https://doi.org/10.3390/drones10110867",
-   "date": "2026-11-19",
-   "source": "Drones",
-   "institutions": [
-    "Max Planck Institute of Animal Behavior",
-    "Save the Elephants",
-    "University of Konstanz",
-    "University of Southern Denmark"
-   ],
-   "id": "bd99a49e05195b30",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-21",
-   "score": 6,
-   "hits": {
-    "event": [
-     "deployment"
-    ],
-    "tech": [
-     "autonomous",
-     "drone"
-    ],
-    "novelty": [
-     "pilot"
-    ]
-   }
-  },
-  {
-   "title": "Signature of field-induced spin relaxation in the paramagnetic regime of the frustrated triangular antiferromagnet NdZnAl 11 O 19",
-   "summary": "Magnetic frustration along with disorder in rare-earth based magnets provides a fertile ground to explore novel quantum ground state. In this work, the magnetic field induced spin dynamics of a Nd-based triangular lattice compound, NdZnAl11O19, is investigated. X-ray diffraction and inelastic neutron scattering (INS) measurements suggests the positional disorder of Nd3+ ion, where minor fraction of Nd ions (orphan spins) resides at 6h site. Our studies reveal a signature of a Jeff = ½ ground state in low temperature regime in this compound, also, supported through INS analysis. A broad hump is",
-   "url": "https://doi.org/10.1103/3jvc-cng7",
-   "date": "2026-11-19",
-   "source": "Physical review. B./Physical review. B",
-   "institutions": [
-    "European Spallation Source",
-    "ISIS Neutron and Muon Source",
-    "Indian Institute of Technology Mandi"
-   ],
-   "id": "08152b3dbf338743",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-21",
-   "score": 6,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "quantum"
-    ],
-    "novelty": [
-     "novel"
-    ]
-   }
-  },
-  {
    "title": "Tunable Ground-State Entanglement in Fully Connected Quantum Systems: From Logarithmic to Volume-Law Scaling",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.26430v1",
@@ -2949,35 +3053,6 @@
    }
   },
   {
-   "title": "Ground-based GNSS transmissometry reveals contrasting leaf and stem water dynamics in a central Amazon rainforest",
-   "summary": "Vegetation optical depth (VOD) is widely used to monitor vegetation water dynamics, yet its interpretation in dense tropical forests remains uncertain because independent observations of water partitioning among vegetation compartments are scarce. Here, we compare global navigation satellite system transmissometry-derived VOD (GNSS-T VOD) with independent measurements of leaf, stem, and soil water in an old-growth Central Amazon rainforest. Stem water storage (SWS) dominated total vegetation water storage (VWS) and closely tracked seasonal soil moisture. In contrast, GNSS-T VOD exhibited oppos",
-   "url": "https://doi.org/10.1088/1748-9326/aeb4cb",
-   "date": "2026-11-09",
-   "source": "Environmental Research Letters",
-   "institutions": [
-    "California Institute of Technology",
-    "Cornell University",
-    "Finnish Meteorological Institute",
-    "Georgia Institute of Technology",
-    "Instituto Nacional de Pesquisas da Amazônia",
-    "Lawrence Berkeley National Laboratory"
-   ],
-   "id": "dd16c9e0d3b8eea2",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-21",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "gnss"
-    ],
-    "companies": [
-     "Amazon"
-    ]
-   }
-  },
-  {
    "title": "Programmable interphyla communication for Staphylococcus aureus by transferability of homoserine lactone sensors between Bacillales bacteria",
    "summary": "Staphylococcus aureus is a Gram-positive opportunistic pathogen of the order Bacillales and a frequent member of human-associated microbiomes. Despite its clinical relevance, engineering S. aureus and the communities it inhabits remains limited by a shortage of well-characterized genetic tools for precise control of gene expression and intercellular signaling. Biosensors for homoserine lactones (HSLs) are widely used in Gram-negative bacteria, as HSLs are small, passively diffusible signaling molecules for and their sensors are tightly regulated. Here, we show that synthetically designed HSL s",
    "url": "https://doi.org/10.64898/2026.11.05.764691",
@@ -3062,6 +3137,63 @@
     ],
     "companies": [
      "Anthropic"
+    ]
+   }
+  },
+  {
+   "title": "Lignin as a renewable electrochemical feedstock for green hydrogen production",
+   "summary": "Replacing the oxygen evolution reaction with lignin oxidation could lower the electricity demand of water electrolysis while generating valuable aromatic chemicals. Realizing this opportunity will require advances in selective electrocatalysis, mass transport and reactor design, but it offers a route towards electrochemical biorefineries that couple renewable electricity with biomass valorization and hydrogen production.",
+   "url": "https://doi.org/10.1038/s44406-026-00059-z",
+   "date": "2026-12-04",
+   "source": "npj Clean Energy",
+   "institutions": [
+    "Linköping University",
+    "Luleå University of Technology",
+    "University of Groningen",
+    "Wallenberg Wood Science Center"
+   ],
+   "id": "1a0c9847a91a92c0",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-06",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "hydrogen"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Toward Enhanced Mean Sea Surface and Marine Geoid in a Coastal Testbed in Norway",
+   "summary": "We develop enhanced mean sea surface (MSS) and regional marine geoid models for the Norwegian coast. NMBU23 combines CryoSat-2 and Sentinel-3A radar altimetry with ICESat-2 laser altimetry (2010.5–2023.7). It is provided at 1-km resolution along the Norwegian coast and at 100-m resolution as NMBU23S in the Sunnmøre testbed. A two-scale remove-compute-restore procedure uses Sentinel-3A for long wavelengths and CryoSat-2 and ICESat-2 for short wavelengths. NMBU23 improves standard deviation of differences to permanent tide gauges from 14.3 to 9.4 cm. ICESat-2 increases coverage in complex coasta",
+   "url": "https://doi.org/10.1080/01490419.2026.2764091",
+   "date": "2026-12-04",
+   "source": "Marine Geodesy",
+   "institutions": [
+    "Bavarian Academy of Sciences and Humanities",
+    "Norwegian Mapping Authority",
+    "Norwegian University of Life Sciences"
+   ],
+   "id": "95459eb543b28b8c",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-06",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "radar"
+    ],
+    "industry": [
+     "esa"
+    ],
+    "geo": [
+     "norway",
+     "norwegian"
     ]
    }
   },
@@ -3185,6 +3317,83 @@
     "tech": [
      "satellite",
      "grid"
+    ]
+   }
+  },
+  {
+   "title": "Numerical and Experimental Investigation of a Laboratory‐Scale Hydrogen‐Fired FlameSheet Burner Operated at Atmospheric Pressure With Full Optical Access",
+   "summary": "Hydrogen firing of gas turbines using state‐of‐the‐art dry low emission premixed combustion technology offers a clean and efficient pathway toward a resilient and cost‐effective low‐carbon energy system. However, hydrogen also introduces challenges with greatly increased turbulent burning rate, ultimately leading to significant and yet unresolved issues in maintaining flame stability and containing emissions. The FlameSheet combustion technology mitigates hydrogen‐related flashback (FB) issues with a unique U‐bend flow pattern and a trapped‐vortex flame stabilization strategy. In the present w",
+   "url": "https://doi.org/10.1002/jegt.70057",
+   "date": "2026-12-03",
+   "source": "Journal of Engineering for Gas Turbines and Power",
+   "institutions": [
+    "Norwegian University of Science and Technology",
+    "SINTEF Energy Research"
+   ],
+   "id": "766e1f9bb019545d",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-06",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "hydrogen"
+    ],
+    "industry": [
+     "bus"
+    ]
+   }
+  },
+  {
+   "title": "Large Eddy Simulation of Hydrogen Reheat Flames Stabilized in a Lab‐Scale Sequential Combustor at High Pressure",
+   "summary": "Operating state‐of‐the‐art gas turbines with 100% hydrogen using dry low emission (DLE) premixed combustion offers a clean pathway toward a low‐carbon energy system. At typical gas turbine conditions, the turbulent burning rate of premixed hydrogen‐air flames is strongly enhanced by thermo‐diffusive phenomena, creating challenges for flame stability and NOx emissions. Theoretical, experimental, and numerical studies indicate these phenomena are markedly mitigated under reheat combustion in sequentially staged systems, motivating further development to enable 100% hydrogen operation at the most",
+   "url": "https://doi.org/10.1002/jegt.70059",
+   "date": "2026-12-03",
+   "source": "Journal of Engineering for Gas Turbines and Power",
+   "institutions": [
+    "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+    "Norwegian University of Science and Technology",
+    "SINTEF",
+    "SINTEF Energy Research"
+   ],
+   "id": "206468b7fc02247a",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-06",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "hydrogen"
+    ],
+    "industry": [
+     "bus"
+    ]
+   }
+  },
+  {
+   "title": "Polyaniline-hybridized quantum-confined 1D lepidocrocite titania for ultra-high-energy supercapacitors",
+   "summary": "High-energy capacitors have garnered significant interest due to their dual ability to store energy and deliver high power, influenced by the properties of their electrode materials. Herein, we report a unique composite structure created through in situ polymerization of polyaniline (PANI) in the presence of one-dimensional lepidocrocite (1DL) titania nanofilaments (NFs). The hierarchical 1DL NF structures allow direct and fast ion transport, enhancing both capacity and stability when combined with PANI. The resultant composite (PANI : 1DLs in a 2 : 1 wt ratio) exhibits a specific capacity of ",
+   "url": "https://doi.org/10.1039/d6ta05686e",
+   "date": "2026-12-03",
+   "source": "Journal of Materials Chemistry A",
+   "institutions": [
+    "Drexel University",
+    "Linköping University"
+   ],
+   "id": "8def882a1e801a26",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-06",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "quantum"
+    ],
+    "industry": [
+     "port"
     ]
    }
   },
@@ -3666,32 +3875,6 @@
    }
   },
   {
-   "title": "Joint SAGIN Resource Allocation and Multi-Agent Path Finding for Digital-Twin-Supported Remote Robotic Applications",
-   "summary": "Remote multi-robot missions require computation support and timely coordination despite limited terrestrial infrastructure. In this study, we develop a space--air--ground integrated network (SAGIN) framework for digital-twin-assisted multi-agent path finding. Cloud-hosted robot twins interact with environmental twins to execute PANAMA and deliver priorities and updated models for local inference via a Drone-BS and low-Earth-orbit backhaul. PANAMA priorities are mapped to bounded computation weights without altering application-level priorities. For fixed offloading and radio rates, we derive c",
-   "url": "https://arxiv.org/abs/2612.01788",
-   "date": "2026-12-01",
-   "source": "arXiv",
-   "institutions": [
-    "KTH Royal Institute of Technology",
-    "University of Ottawa",
-    "École de Technologie Supérieure"
-   ],
-   "id": "edc5913991f358b6",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-04",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "robot"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
    "title": "ERA26-RES-777 Development and validation of the kidney Klinrisk algorithm: a machine learning model for predicting progressive kidney function decline",
    "summary": "Background and aims Early identification of patients at high-risk of kidney function decline can support timely intervention and improve clinical outcomes. While accurate risk prediction tools exist for kidney failure in individuals with chronic kidney disease (CKD) stage G3 or higher (e.g. the kidney failure risk equation), there are few validated tools to predict disease progression across a broader range of eGFR. The recently developed Klinrisk machine learning model can accurately predict progressive kidney function decline but requires 20 laboratory parameters for optimal prediction. We a",
    "url": "https://doi.org/10.1093/ndt/gfag160.635",
@@ -3969,57 +4152,6 @@
    }
   },
   {
-   "title": "Glucose‐Immersion‐Coated Core–Shell Na 3 V 2 (PO 4) 2 F 3 @C Cathode With Boosted Kinetics for Ultra‐Stable Sodium‐Ion Batteries",
-   "summary": "The development of high‐performance cathode materials is crucial for advancing sodium‐ion batteries (SIBs). Na 3 V 2 (PO 4) 2 F 3 (NVPF) is a promising polyanion cathode owing to its high structural stability, but its intrinsically low electronic and ionic conductivity severely limits electrochemical performance. In this work, a glucose‐assisted immersion strategy involving controlled chemical etching followed by pyrolysis was developed to fabricate a core–shell carbon‐coated NVPF@C microsphere composite. The resulting distinctive structure constructs a three‐dimensional conductive network tha",
-   "url": "https://doi.org/10.1002/celc.70323",
-   "date": "2026-11-27",
-   "source": "ChemElectroChem",
-   "institutions": [
-    "Northeast Electric Power University",
-    "University of Oulu"
-   ],
-   "id": "e74ba3f3abb953f4",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-29",
-   "score": 5,
-   "hits": {
-    "companies": [
-     "Ultra"
-    ]
-   }
-  },
-  {
-   "title": "Unraveling the Multifunctional Properties of Na 2 ScAgX 6 (X = Cl, Br, I) Double Perovskites: A First‐Principles Study of Electronic Structure, Mechanical Stability, and Optical Performance",
-   "summary": "Double perovskites have emerged as considerable materials due to their excellent structural stability and versatile features in energy storage and optoelectronic devices. In this work, we comprehensively investigate the electronic, elastic, optoelectronic, and thermodynamic features of next-generation double-perovskite Na2ScAgX6 (X = Cl, Br, and I) compounds utilizing density functional theory (DFT) based on the Wien2k code. The negative formation energy and Goldschmidt tolerance factor confirm the thermodynamic and structural stability of the compounds. Ab initio molecular dynamics (AIMD) sim",
-   "url": "https://doi.org/10.1002/open.70355",
-   "date": "2026-11-27",
-   "source": "ChemistryOpen",
-   "institutions": [
-    "Aalto University",
-    "Islamic University of Madinah",
-    "Kunming University of Science and Technology",
-    "Princess Nourah bint Abdulrahman University",
-    "University of Poonch Rawalakot",
-    "Yunnan University"
-   ],
-   "id": "7b15b3470e518feb",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-29",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "energy storage"
-    ],
-    "novelty": [
-     "first"
-    ]
-   }
-  },
-  {
    "title": "Pilot-scale gasification of circular and renewable raw materials",
    "summary": "Transitioning from fossil to renewable or circular feedstocks is essential for reducing emissions and increasing sustainability in the chemical industry. This work has investigated the possibilities of introducing such sustainable raw materials in the form of liquid fuels for use in entrained flow gasifiers. Experiments were carried out in a pilot scale entrained flow gasifier (150 kW th ) with four different feedstocks, two recycled oils, one bio-based oil, benchmarked against natural gas. Gasification efficiency, syngas yields, and syngas impurities have been assessed and presented for each ",
    "url": "https://doi.org/10.1016/j.fuel.2026.142302",
@@ -4096,33 +4228,6 @@
    }
   },
   {
-   "title": "Impact of electric vehicle charging, battery storage, and facilities on airport grid load: An extensible simulation framework",
-   "summary": "With the aviation industry striving to reduce its carbon dioxide emissions, optimizing energy consumption at airports has become a key focus. We are exploring ways to reduce the peak demand for electricity at a major Swedish airport. Electric vehicles are gradually replacing petrol cars, increasing the energy demand at airports. One way to lower peak demand is by scheduling electric vehicle charging during off-peak times when the owner’s return date is known. Another option is to purchase Battery Energy Storage Systems. Using a year-long empirical dataset from a major Swedish airport, this stu",
-   "url": "https://doi.org/10.1177/00375497261508428",
-   "date": "2026-11-27",
-   "source": "SIMULATION",
-   "institutions": [
-    "Uppsala University"
-   ],
-   "id": "9981aa4f7aa5d23d",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-30",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "battery",
-     "charging",
-     "grid"
-    ],
-    "industry": [
-     "vehicle",
-     "port"
-    ]
-   }
-  },
-  {
    "title": "Electrochemical and surface analysis of duplex stainless steel 2209 and 2205 produced by additive manufacturing",
    "summary": "Additively manufactured (AM) materials have become the focus of extensive research due to their potential to contribute to more sustainable and resilient manufacturing practices. However, studies addressing the corrosion behavior of AM duplex stainless steels (DSS) remain limited, and no clear consensus has yet been established regarding their performance in chloride environments. This work aimed to investigate the corrosion behavior and passive film properties of DSS (AM 2205 and AM 2209) produced by Cold Metal Transfer–Wire Arc Additive Manufacturing (CMT-WAAM). These materials were compared",
    "url": "https://doi.org/10.1016/j.apmt.2026.103513",
@@ -4187,59 +4292,6 @@
     ],
     "tech": [
      "robot"
-    ]
-   }
-  },
-  {
-   "title": "Sustainability assessment of heavy-duty trucks, part I: a multi-criteria assessment method for comparing alternative technologies",
-   "summary": "Transitioning heavy-duty road freight towards more sustainable solutions is a complex challenge, with multiple competing technologies—ranging from renewable fuels to battery-electric and hydrogen systems—each offering distinct advantages and drawbacks. Existing sustainability assessments often focus narrowly on climate impacts or single technologies, limiting their usefulness for fair and comprehensive comparisons. This study develops a multi-criteria assessment (MCA) method for broad sustainability evaluation of heavy-duty truck technologies, including a soft, indicator-based framework develo",
-   "url": "https://doi.org/10.3389/ffutr.2026.1851772",
-   "date": "2026-11-26",
-   "source": "Frontiers in Future Transportation",
-   "institutions": [
-    "Linköping University"
-   ],
-   "id": "eb605bc66a8a635b",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-28",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "battery",
-     "hydrogen"
-    ],
-    "industry": [
-     "truck",
-     "freight"
-    ]
-   }
-  },
-  {
-   "title": "Effect of annealing and UNSM surface treatment on the hydrogen embrittlement resistance of LPBF-manufactured 316L stainless steel",
-   "summary": "",
-   "url": "https://doi.org/10.1007/s11003-026-01090-2",
-   "date": "2026-11-26",
-   "source": "Materials Science",
-   "institutions": [
-    "G.V. Karpenko Physical-Mechanical Institute",
-    "Institute of Materials Research of the Slovak Academy of Sciences",
-    "Pryazovskyi State Technical University",
-    "Tampere University"
-   ],
-   "id": "cb5cdaf1fd12ddb1",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-28",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "hydrogen"
-    ],
-    "industry": [
-     "manufactur"
     ]
    }
   },
@@ -4708,27 +4760,6 @@
    }
   },
   {
-   "title": "Anthropic soars in record Wall Street debut",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-anthropic-soars-wall-street-debut-1.html",
-   "date": "2026-11-20",
-   "source": "",
-   "id": "900ca90b6605f19f",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-21",
-   "score": 5,
-   "hits": {
-    "companies": [
-     "Anthropic"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
    "title": "Characterization of L-PBF Printed AISI 316L Parts: Dimensional accuracy, surface quality, microstructural and mechanical behaviors",
    "summary": "This study investigates components manufactured using low volumetric energy density (VED) in laser powder bed fusion (L-PBF) additive manufacturing, specifically for preliminary prototyping. In industrial contexts, tangible prototypes play a vital role in identifying potential design flaws before assembly and production. To evaluate the influence of low and high VEDs, AISI 316L stainless steel specimens were produced at two speeds while maintaining constant laser power: 300 mm/s and 1500 mm/s, corresponding to VEDs of 80 J/mm³ (high-VED) and 16 J/mm³ (low-VED), respectively. Only the scanning ",
    "url": "https://doi.org/10.1088/2053-1591/aec545",
@@ -4863,32 +4894,6 @@
    }
   },
   {
-   "title": "SCATR-ITS: a scalable transformer for large-area individual tree segmentation from LiDAR point clouds",
-   "summary": "Individual tree segmentation (ITS) from LiDAR point clouds is one of the most widely studied segmentation tasks in forestry. Although deep learning methods define the state of the art on the majority of ITS benchmarks, their high computational complexity and long runtime currently prevent their adoption in large-scale operational workflows. In this work, we present SCATR-ITS, a scalable transformer model specifically designed for efficient ITS over large geographical areas. Based on the ForestFormer3D framework, SCATR-ITS transitions to superpoint-level processing to accelerate inference, with",
-   "url": "https://arxiv.org/abs/2611.26715",
-   "date": "2026-11-19",
-   "source": "arXiv",
-   "institutions": [
-    "Aalto University",
-    "Finnish Geospatial Research Institute",
-    "Maanmittauslaitos"
-   ],
-   "id": "5f47fe36ac7c95e7",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-29",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "lidar"
-    ],
-    "novelty": [
-     "scalable"
-    ]
-   }
-  },
-  {
    "title": "Privacy Preserving Federated Gradient Boosting for Single Record Patient Devices",
    "summary": "Learning from data on personal devices requires methods that accommodate limited local records, intermittent availability and privacy constraints. Here we present PrivateBoost, a federated gradient boosting framework that allows clients to contribute individual records without fitting local models or coordinating with other clients. Each device distributes cryptographic shares of its contribution to a fixed set of shareholders, and an aggregator reconstructs their sums for training. Simulations on four medical datasets containing up to 70,692 records show predictive performance comparable to m",
    "url": "https://doi.org/10.64898/2026.02.10.26345891",
@@ -4906,35 +4911,6 @@
     ],
     "novelty": [
      "record"
-    ]
-   }
-  },
-  {
-   "title": "Evidence for p-wave magnetism in electronic band structure of metallic EuSi",
-   "summary": "One active frontier of quantum-matter research is the realization of p -wave symmetry-breaking phases in fermionic systems, long exemplified by the A phase of superfluid helium-3 (refs. 1–3 ). Achieving p -wave superconductivity 4 and its magnetic analogue 5 —characterized by a time-reversal-symmetric, p -wave spin-polarized Fermi surface—remains a grand challenge 6,7 . Despite recent progress in identifying candidate p -wave magnets 5,7–10 , spin-resolved spectroscopic evidence for their electronic structures remains limited. Here we report angle-resolved photoemission spectroscopy (ARPES) an",
-   "url": "https://doi.org/10.1038/s41586-026-11295-9",
-   "date": "2026-11-18",
-   "source": "Nature",
-   "institutions": [
-    "Czech Academy of Sciences",
-    "Deutsches Elektronen-Synchrotron DESY",
-    "Diamond Light Source",
-    "FZU - Institute of Physics of the Czech Academy of Sciences",
-    "Helmholtz-Zentrum Berlin für Materialien und Energie",
-    "Hong Kong University of Science and Technology"
-   ],
-   "id": "908b4216e82e17b6",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-21",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "quantum"
     ]
    }
   },
@@ -5165,6 +5141,27 @@
    }
   },
   {
+   "title": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-nvidia-failures-huang-probe-delays.html",
+   "date": "2026-12-05",
+   "source": "",
+   "id": "5cc83ef016768e57",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-06",
+   "score": 4,
+   "hits": {
+    "event": [
+     "delays"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
    "title": "Personal AI agents arrive in the EU",
    "summary": "",
    "url": "https://techxplore.com/news/2026-12-personal-ai-agents-eu.html",
@@ -5390,27 +5387,6 @@
     ],
     "industry": [
      "bus"
-    ]
-   }
-  },
-  {
-   "title": "AI teaches robots to hand over construction tools the safe way",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-ai-robots-tools-safe.html",
-   "date": "2026-12-03",
-   "source": "",
-   "id": "40c4b7d03b92934c",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-04",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "robot"
-    ],
-    "industry": [
-     "construction"
     ]
    }
   },

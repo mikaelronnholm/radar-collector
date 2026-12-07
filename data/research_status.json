@@ -1,20 +1,20 @@
 {
- "run": "2026-12-06T05:11+00:00",
+ "run": "2026-12-07T05:24+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
    "type": "rss",
-   "ok": true,
-   "items": 80,
+   "ok": false,
+   "items": 0,
    "new": 0,
-   "error": null
+   "error": "HTTP Error 429: Unknown Error"
   },
   {
    "source": "arXiv AI",
    "type": "rss",
    "ok": true,
    "items": 80,
-   "new": 0,
+   "new": 80,
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 18,
    "error": null
   },
   {
@@ -30,23 +30,23 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 25,
    "error": null
   },
   {
    "source": "arXiv Signal Processing (radar, 6G)",
    "type": "rss",
-   "ok": true,
-   "items": 60,
+   "ok": false,
+   "items": 0,
    "new": 0,
-   "error": null
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "arXiv Quantum hardware",
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 25,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 14,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 0,
+   "new": 14,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 19,
+   "new": 7,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 15,
+   "new": 4,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 7,
+   "new": 5,
    "error": null
   },
   {
@@ -94,14 +94,14 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 6,
+   "new": 2,
    "error": null
   },
   {
    "source": "OpenAlex Nordic – health technology",
    "type": "openalex",
    "ok": true,
-   "items": 4,
+   "items": 5,
    "new": 1,
    "error": null
   },
@@ -126,15 +126,15 @@
    "type": "rxiv",
    "ok": true,
    "items": 6,
-   "new": 5,
+   "new": 6,
    "error": null
   },
   {
    "source": "medRxiv – health informatics",
    "type": "rxiv",
    "ok": true,
-   "items": 9,
-   "new": 0,
+   "items": 6,
+   "new": 1,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 4,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "type": "rss",
    "ok": true,
    "items": 30,
-   "new": 6,
+   "new": 2,
    "error": null
   },
   {
@@ -162,8 +162,8 @@
    "error": null
   }
  ],
- "ok": 19,
- "failed": 1,
- "new_items": 59,
- "kept": 299
+ "ok": 17,
+ "failed": 3,
+ "new_items": 208,
+ "kept": 300
 }

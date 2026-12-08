@@ -1,7 +1,34 @@
 {
- "generated": "2026-12-07T05:24+00:00",
+ "generated": "2026-12-08T05:15+00:00",
  "count": 300,
  "items": [
+  {
+   "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-south-korean-battery-maker-lg.html",
+   "date": "2026-12-07",
+   "source": "",
+   "id": "1956a365c94935c6",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-08",
+   "score": 9,
+   "hits": {
+    "event": [
+     "cyberattack"
+    ],
+    "tech": [
+     "battery"
+    ],
+    "geo": [
+     "korea"
+    ],
+    "companies": [
+     "LG Energy Solution"
+    ]
+   }
+  },
   {
    "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
    "summary": "",
@@ -146,6 +173,40 @@
     ],
     "novelty": [
      "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "Vision-based UAV Navigation via QR-encoded Setpoints with Fractional-order Control Strategies in GPS-denied Environments",
+   "summary": "This paper proposes a QR-coded visual servoing control of autonomous unmanned aerial vehicle movement in Global Positioning System–denied indoor settings, which solves the two-fold problem of fiducial-based navigation and attitude control during sporadic visual guidance. Quanser 3-degree-of-freedom Hover platform is a hardware-in-the-loop testbed that simulates translational dynamics on top of a real 3-degree-of-freedom hover platform. Spatial setpoints and navigation commands are coded as low-cost printed QR markers and decoded in real time by an onboard monocular camera; pixel offset reducti",
+   "url": "https://doi.org/10.1177/01423312261507745",
+   "date": "2026-12-05",
+   "source": "Transactions of the Institute of Measurement and Control",
+   "institutions": [
+    "Aarhus University",
+    "National University of Ireland, Maynooth",
+    "Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology",
+    "Southampton Solent University"
+   ],
+   "id": "57868c87dab3a364",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 8,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "autonomous",
+     "uav"
+    ],
+    "industry": [
+     "vehicle"
+    ],
+    "novelty": [
+     "low-cost"
     ]
    }
   },
@@ -1028,6 +1089,120 @@
     ],
     "industry": [
      "port"
+    ]
+   }
+  },
+  {
+   "title": "MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.10181v1",
+   "date": "2026-12-07",
+   "source": "",
+   "id": "8231db309a5ace6e",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-tesla-spacex-merger-terms.html",
+   "date": "2026-12-07",
+   "source": "",
+   "id": "08d213645b788fe4",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-08",
+   "score": 6,
+   "hits": {
+    "event": [
+     "merger"
+    ],
+    "companies": [
+     "Tesla"
+    ]
+   }
+  },
+  {
+   "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.09895v1",
+   "date": "2026-12-06",
+   "source": "",
+   "id": "ac575fca837a4e54",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 6,
+   "hits": {
+    "event": [
+     "demonstrat"
+    ],
+    "tech": [
+     "robot"
+    ],
+    "novelty": [
+     "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.09464v1",
+   "date": "2026-12-06",
+   "source": "",
+   "id": "90e5714c91e89a80",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 6,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "robot"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "A Unified Control and Traceable Evaluation Platform for Multi-UAV Simulation: Implementation and Layered Pilot Evaluation",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.09370v1",
+   "date": "2026-12-06",
+   "source": "",
+   "id": "b4669d761bafa749",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 6,
+   "hits": {
+    "event": [
+     "pilot"
+    ],
+    "tech": [
+     "uav"
+    ],
+    "novelty": [
+     "pilot"
     ]
    }
   },
@@ -2120,75 +2295,6 @@
    }
   },
   {
-   "title": "FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.40406v1",
-   "date": "2026-11-30",
-   "source": "",
-   "id": "e886db3ce3222b92",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-01",
-   "score": 6,
-   "hits": {
-    "event": [
-     "demonstrat"
-    ],
-    "tech": [
-     "robot"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "WorldAug: Augmenting Robot Demonstrations through Physical-World Randomization and Controlled Perturbations",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.40282v1",
-   "date": "2026-11-30",
-   "source": "",
-   "id": "53777a382e1124de",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-01",
-   "score": 6,
-   "hits": {
-    "event": [
-     "demonstrat"
-    ],
-    "tech": [
-     "robot"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.40248v1",
-   "date": "2026-11-30",
-   "source": "",
-   "id": "ea62c6d0c887dbbb",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-01",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
    "title": "GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.40860v1",
@@ -2280,28 +2386,6 @@
     "tech": [
      "agentic",
      "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.39976v1",
-   "date": "2026-11-29",
-   "source": "",
-   "id": "4d7c6691ba32814f",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-01",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid",
-     "gpu"
     ],
     "companies": [
      "Humanoid"
@@ -3046,6 +3130,114 @@
    }
   },
   {
+   "title": "OpenAI's Altman says US government to oversee cryptography",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-openai-altman-oversee-cryptography.html",
+   "date": "2026-12-07",
+   "source": "",
+   "id": "3056c430d0fbe36f",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-08",
+   "score": 5,
+   "hits": {
+    "industry": [
+     "government"
+    ],
+    "companies": [
+     "OpenAI"
+    ]
+   }
+  },
+  {
+   "title": "Anthropic boss backs global AI pause if China included",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html",
+   "date": "2026-12-07",
+   "source": "",
+   "id": "2fa5175e30f9c3eb",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-08",
+   "score": 5,
+   "hits": {
+    "geo": [
+     "china"
+    ],
+    "companies": [
+     "Anthropic"
+    ]
+   }
+  },
+  {
+   "title": "Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.09666v1",
+   "date": "2026-12-06",
+   "source": "",
+   "id": "83cd55bcf710dfe8",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 5,
+   "hits": {
+    "industry": [
+     "utility"
+    ],
+    "companies": [
+     "Gradient"
+    ]
+   }
+  },
+  {
+   "title": "PrefixLift: Authorized Prompt Reordering for Selective Two-Party LLM Inference",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.09458v1",
+   "date": "2026-12-06",
+   "source": "",
+   "id": "0e5b8c0328501f3c",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 5,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "llm"
+    ]
+   }
+  },
+  {
+   "title": "Decoding the global spatial patterns of surficial organic carbon content on continental margins",
+   "summary": "Continental margins are critical regions for the accumulation and long-term storage of sedimentary organic carbon (OC), yet surficial OC contents vary widely across margin environments. To determine these variations and identify their underlying mechanisms on a global scale, we analyze 13,000 surficial sediment cores from the MOSAIC v.2.0 database. Leveraging spatial machine learning algorithms, we delineate OC-rich and OC-poor continental margins and find that OC content is primarily governed by variations in OC source (marine vs. terrestrial origin), depositional settings (including bottom-w",
+   "url": "https://doi.org/10.1038/s41467-026-80030-9",
+   "date": "2026-12-06",
+   "source": "Nature Communications",
+   "institutions": [
+    "ETH Zurich",
+    "Geological Institute",
+    "Institute of Biogeochemistry and Pollutant Dynamics",
+    "University of Bergen"
+   ],
+   "id": "d77eb2d519a7138f",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 5,
+   "hits": {
+    "companies": [
+     "Continental"
+    ]
+   }
+  },
+  {
    "title": "Primary Alkenes as a Platform for Orthogonal Multi‐Isotope Labeling",
    "summary": "The incorporation of stable isotopic tracers into drug‐like molecules plays a central role in drug discovery and development, enabling accurate quantification, metabolic profiling, and pharmacokinetic studies. Quantification by mass spectroscopy generally requires a mass difference of at least 3 Da, yet methods that install hydrogen and carbon isotopes within the same molecule in a single operation, meeting this threshold, remain limited. Primary alkenes represent an attractive yet underexploited structural motif in this context, offering readily accessible and versatile handles for isotope in",
    "url": "https://doi.org/10.1002/adsc.70902",
@@ -3094,6 +3286,27 @@
     ],
     "geo": [
      "nordic"
+    ]
+   }
+  },
+  {
+   "title": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.09200v1",
+   "date": "2026-12-05",
+   "source": "",
+   "id": "e86f773b49f0fd0b",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
+   "score": 5,
+   "hits": {
+    "industry": [
+     "utility"
+    ],
+    "companies": [
+     "Intrinsic"
     ]
    }
   },
@@ -3927,31 +4140,6 @@
    }
   },
   {
-   "title": "Energy-Aware Shutdown of 5G Radio Modules: An Evaluation of Threshold Rules and Machine Learning on Operational Data",
-   "summary": "Switching off lightly loaded radio modules is a common way to cut the energy use of 5G radio access networks, but data-driven evaluations often count all low-load energy as saved and credit machine-learning components with assumed gains. We revisit threshold-based shutdown with operational data from Telia Finland: 10 base stations, 28 radio modules (one per sector) and 19,460 hourly records over 29 days. Shutdowns are decided jointly per base station: one module stays on, and the site’s remaining 5G capacity is checked. Because the modules serve different sectors, offloaded users would in prac",
-   "url": "https://doi.org/10.3390/fi18120662",
-   "date": "2026-12-01",
-   "source": "Future Internet",
-   "institutions": [
-    "Aalto University"
-   ],
-   "id": "24d893e73cab9e8e",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-04",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "machine learning",
-     "5g"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
    "title": "ERA26-RES-777 Development and validation of the kidney Klinrisk algorithm: a machine learning model for predicting progressive kidney function decline",
    "summary": "Background and aims Early identification of patients at high-risk of kidney function decline can support timely intervention and improve clinical outcomes. While accurate risk prediction tools exist for kidney failure in individuals with chronic kidney disease (CKD) stage G3 or higher (e.g. the kidney failure risk equation), there are few validated tools to predict disease progression across a broader range of eGFR. The recently developed Klinrisk machine learning model can accurately predict progressive kidney function decline but requires 20 laboratory parameters for optimal prediction. We a",
    "url": "https://doi.org/10.1093/ndt/gfag160.635",
@@ -4700,6 +4888,31 @@
    }
   },
   {
+   "title": "Fine-tuned encoders, generative large language models and typed decisions for classifying findings in chest CT reports: paired English-Japanese internal testing and external testing on naturally written Japanese reports",
+   "summary": "PurposeTo compare fine-tuned encoders, generative large language models (LLMs) and typed decisions (per-finding yes/no questions answered with a probability) for classifying 18 findings in chest CT reports, and to identify when typed decisions help.\n\nMethodsThe internal test set comprised 150 CT-RATE reports with paired Japanese translations at three quality levels; the external test set, 243 naturally written Japanese reports with human annotations (RR-Findings). We compared ModernBERT encoders fine-tuned on 20,444 reports, generative LLMs (gpt-6-luna, Qwen3.8-27B, MedGemma), and typed decisi",
+   "url": "https://doi.org/10.64898/2026.11.18.26368388",
+   "date": "2026-11-24",
+   "source": "medrxiv",
+   "id": "4284ce64888bd0e8",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-08",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "large language model",
+     "llm"
+    ],
+    "industry": [
+     "port"
+    ],
+    "geo": [
+     "japan"
+    ]
+   }
+  },
+  {
    "title": "AI chatbots abandon sleep apnoea referral when simulated patients minimise symptoms",
    "summary": "BackgroundPatients increasingly consult free artificial intelligence (AI) chatbots about their symptoms, but these models may favour agreement with the patient over accuracy. In obstructive sleep apnoea (OSA), where most cases in the general population remain undiagnosed and diagnosis depends on referral, this could validate symptom denial. We tested whether consumer chatbots maintain guideline-concordant referral when a simulated patient minimises symptoms.\n\nMethodsSeven guideline-concordant and standardised OSA vignettes (apnoea-hypopnoea-index, AHI 18-52 events/h; body mass index 28-42 kg/m",
    "url": "https://doi.org/10.64898/2026.10.09.26365165",
@@ -4958,27 +5171,6 @@
    }
   },
   {
-   "title": "CMR-Derived Myocardial Strain May Reflect Advanced Graft Injury Rather Than Acute Rejection After Heart Transplantation",
-   "summary": "AimsCardiac magnetic resonance imaging (CMR) T1 and T2 mapping accurately detect acute heart transplant rejection, but the diagnostic value of CMR-derived strain imaging remains uncertain, particularly for right ventricular strain. Data incorporating donor-derived cell-free DNA (dd-cfDNA) into a composite reference standard are limited. We evaluated the diagnostic accuracy of CMR-derived left and right ventricular strain and ejection fraction for detecting acute rejection in pediatric and adult heart transplant recipients.\n\nMethods and resultsBlinded analysis of 1.5T CMR studies was performed ",
-   "url": "https://doi.org/10.64898/2026.08.10.26360075",
-   "date": "2026-11-09",
-   "source": "medrxiv",
-   "id": "1c63274c006480e1",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-23",
-   "score": 5,
-   "hits": {
-    "event": [
-     "plant"
-    ],
-    "tech": [
-     "diagnostic"
-    ]
-   }
-  },
-  {
    "title": "Design of Screening Cardiometabolic Opportunities Using Transformative Echocardiography Artificial Intelligence (SCOUT-Echo-AI).",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42896779/",
@@ -5045,89 +5237,169 @@
    }
   },
   {
-   "title": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
+   "title": "QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology",
    "summary": "",
-   "url": "https://techxplore.com/news/2026-12-ai-anthropic-openai-weaknesses-ways.html",
+   "url": "https://arxiv.org/abs/2612.09587v1",
    "date": "2026-12-06",
    "source": "",
-   "id": "e301b7dffaf66178",
-   "feed": "Phys.org Technology",
+   "id": "afb5b079cd5eddda",
+   "feed": "arXiv AI",
    "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-07",
+   "domain_hint": "AI",
+   "collected": "2026-12-08",
    "score": 4,
    "hits": {
-    "companies": [
-     "Anthropic",
-     "OpenAI"
+    "tech": [
+     "agentic"
+    ],
+    "industry": [
+     "construction"
     ]
    }
   },
   {
-   "title": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
+   "title": "When the Last Mile of the Electricity Grid Reaches Its Limits: Electrification, Electronification, Bidirectional Power Flow, and the Emerging Fragility of Power Distribution in the UK and Worldwide",
    "summary": "",
-   "url": "https://techxplore.com/news/2026-12-nvidia-failures-huang-probe-delays.html",
-   "date": "2026-12-05",
+   "url": "https://arxiv.org/abs/2612.09670v1",
+   "date": "2026-12-06",
    "source": "",
-   "id": "5cc83ef016768e57",
-   "feed": "Phys.org Technology",
+   "id": "0c3d1d8bee06f6d1",
+   "feed": "arXiv Systems & Control",
    "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-06",
+   "domain_hint": "Energy",
+   "collected": "2026-12-08",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "grid"
+    ],
+    "geo": [
+     "uk "
+    ]
+   }
+  },
+  {
+   "title": "Real-Time Controller-Decoder Demonstration for Early Logical Non-Clifford Circuits",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.10090v1",
+   "date": "2026-12-06",
+   "source": "",
+   "id": "e383428fa866e4b2",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-08",
    "score": 4,
    "hits": {
     "event": [
-     "delays"
+     "demonstrat"
     ],
-    "industry": [
-     "port"
+    "novelty": [
+     "demonstrat"
     ]
    }
   },
   {
-   "title": "A differentiable machine learning small-angle X-ray scattering analysis framework for structure elucidation of lipid nanoparticles",
-   "summary": "Lipid nanoparticles (LNPs) are widely used to deliver nucleic acids, but their internal structure is difficult to determine from small-angle X-ray scattering (SAXS) because particle size, shell structure, and internal organization can affect the scattering profile in overlapping ways. Models that capture this complexity are often too expensive for repeated fitting and detailed analysis. We introduce a fast, differentiable framework for SAXS analysis of heterogeneous, polydisperse LNPs that combines a core–shell model with a Gaussian random-field interior and a neural surrogate for the SAXS cal",
-   "url": "https://doi.org/10.1038/s41524-026-02379-1",
+   "title": "System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.09244v1",
    "date": "2026-12-05",
-   "source": "npj Computational Materials",
-   "institutions": [
-    "AstraZeneca (Netherlands)",
-    "AstraZeneca (Poland)",
-    "AstraZeneca (Sweden)",
-    "Chalmers University of Technology",
-    "Lund University",
-    "MAX IV Laboratory"
-   ],
-   "id": "a4a797c4b5df755c",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "source": "",
+   "id": "3644165cf35b2f4c",
+   "feed": "arXiv AI",
    "kind": "research",
    "domain_hint": "AI",
-   "collected": "2026-12-07",
+   "collected": "2026-12-08",
    "score": 4,
    "hits": {
     "tech": [
-     "machine learning"
+     "large language model"
+    ],
+    "novelty": [
+     "outperform"
     ]
    }
   },
   {
-   "title": "Personal AI agents arrive in the EU",
+   "title": "A Training-Free LLM-based Agentic System for Natural-Language-Guided Customized Power Grid Model Generation",
    "summary": "",
-   "url": "https://techxplore.com/news/2026-12-personal-ai-agents-eu.html",
-   "date": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.09039v1",
+   "date": "2026-12-05",
    "source": "",
-   "id": "19a8f97620cfcab8",
-   "feed": "Phys.org Technology",
+   "id": "83b92e88e1002246",
+   "feed": "arXiv Systems & Control",
    "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-05",
+   "domain_hint": "Energy",
+   "collected": "2026-12-08",
    "score": 4,
    "hits": {
     "tech": [
-     "ai agent"
+     "agentic",
+     "llm",
+     "grid"
     ],
-    "geo": [
-     "eu "
+    "industry": [
+     "power grid"
+    ]
+   }
+  },
+  {
+   "title": "Power Densities of Energy Harvesting Systems -- A Comprehensive Overview",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.08951v1",
+   "date": "2026-12-05",
+   "source": "",
+   "id": "b7cf7ee404b330e0",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-08",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "Overview"
+    ]
+   }
+  },
+  {
+   "title": "Contraction-Tightened Tube-Free Robust Predictive Safety Filter",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.08450v1",
+   "date": "2026-12-05",
+   "source": "",
+   "id": "b42d90d02620c8e9",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-08",
+   "score": 4,
+   "hits": {
+    "event": [
+     "contract"
+    ],
+    "industry": [
+     "bus"
+    ]
+   }
+  },
+  {
+   "title": "Resolution-Aware Graph Clustering With Doppler-Consistent Temporal Recovery for Multi-Radar Automotive Tracking",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.08629v1",
+   "date": "2026-12-05",
+   "source": "",
+   "id": "8e8bc582eca4e30b",
+   "feed": "arXiv Signal Processing (radar, 6G)",
+   "kind": "research",
+   "domain_hint": "Connectivity",
+   "collected": "2026-12-08",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "radar"
+    ],
+    "industry": [
+     "automotive"
     ]
    }
   },
@@ -5296,6 +5568,87 @@
     ],
     "industry": [
      "manufactur"
+    ]
+   }
+  },
+  {
+   "title": "A Single Stage Current-Fed Dual-Active-Bridge Microinverter with Intrinsic Active Power Decoupling",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.08224v1",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "aa85fc724654fffd",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-08",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "Intrinsic"
+    ]
+   }
+  },
+  {
+   "title": "Reference-based Synchronization in Bistatic ISAC: Field Trials and Analysis for GNSS and PTP",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.07030v1",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "8112b978e947f784",
+   "feed": "arXiv Signal Processing (radar, 6G)",
+   "kind": "research",
+   "domain_hint": "Connectivity",
+   "collected": "2026-12-08",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "gnss"
+    ],
+    "novelty": [
+     "field trial"
+    ]
+   }
+  },
+  {
+   "title": "Towards utility-scale quantum computing using 'LoPi' spin shuttling latticeworks",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.08202v1",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "059fe976ba691f98",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-08",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "quantum"
+    ],
+    "industry": [
+     "utility"
+    ]
+   }
+  },
+  {
+   "title": "Virtual VNA 4.0: DUT-Aware Multiport Antenna Characterization With a Tunable Load Network and Fisher-Information-Based Measurement Design",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.08415v1",
+   "date": "2026-12-04",
+   "source": "",
+   "id": "290ebaf2ac72ef80",
+   "feed": "arXiv Applied Physics",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-08",
+   "score": 4,
+   "hits": {
+    "event": [
+     "ipo"
+    ],
+    "industry": [
+     "port"
     ]
    }
   },
@@ -5943,48 +6296,6 @@
    }
   },
   {
-   "title": "API-driven Physical Prototypes",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.01757v1",
-   "date": "2026-12-01",
-   "source": "",
-   "id": "8876b68418995a25",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-03",
-   "score": 4,
-   "hits": {
-    "event": [
-     "prototype"
-    ],
-    "novelty": [
-     "prototype"
-    ]
-   }
-  },
-  {
-   "title": "Software-Defined Earth Sensor for Precision Attitude Determination in CubeSats: AI-Driven Landmark Recognition and FPGA-Accelerated Visual Navigation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.01268v1",
-   "date": "2026-12-01",
-   "source": "",
-   "id": "9d10be220132886c",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-03",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "sensor"
-    ],
-    "industry": [
-     "esa"
-    ]
-   }
-  },
-  {
    "title": "Co-Catalyst-Free Photocatalysis of Black High-Entropy Perovskite Rich in Intrinsic Oxygen Vacancies",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.01838v1",
@@ -6066,27 +6377,6 @@
    "hits": {
     "tech": [
      "autonomous"
-    ],
-    "novelty": [
-     "first"
-    ]
-   }
-  },
-  {
-   "title": "On the Automatic Discovery of Optimal Hybrid First Principles - Machine Learning Model Architecture",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.40298v1",
-   "date": "2026-11-30",
-   "source": "",
-   "id": "d3255b6602bb8c88",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-01",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "machine learning"
     ],
     "novelty": [
      "first"
@@ -6228,24 +6518,6 @@
    }
   },
   {
-   "title": "Convergence of Hybrid Visual Servoing as a Gradient Flow: Weight Thresholds and Certified Regions of Attraction",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.39273v1",
-   "date": "2026-11-29",
-   "source": "",
-   "id": "baf3b8ad1374c5c2",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-01",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Gradient"
-    ]
-   }
-  },
-  {
    "title": "Topological Self-Healing Physical Intelligence in Continuous Ginzburg-Landau Fields",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.39269v1",
@@ -6345,28 +6617,6 @@
    "hits": {
     "companies": [
      "Ultra"
-    ]
-   }
-  },
-  {
-   "title": "Checkpoint-Aware Coordination of LLM Training Loads for Power Grid Flexibility",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.36850v1",
-   "date": "2026-11-27",
-   "source": "",
-   "id": "d99d40daa5e9dd6d",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-30",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "llm",
-     "grid"
-    ],
-    "industry": [
-     "power grid"
     ]
    }
   },
@@ -6494,48 +6744,6 @@
    }
   },
   {
-   "title": "Generalized Middle Convolution and the Construction of Quantum Gates",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.36687v1",
-   "date": "2026-11-26",
-   "source": "",
-   "id": "0b5091ae9b995dfd",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-11-30",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "construction"
-    ]
-   }
-  },
-  {
-   "title": "NEQSST: A Nested Quantum Sampling Algorithm for the Shared Transportation Problem",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.36425v1",
-   "date": "2026-11-26",
-   "source": "",
-   "id": "15e554f95f8923aa",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-11-30",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
    "title": "Method development and validation of polyethylene terephthalate oligomers in plant-based meat alternatives using LC-qTOF-MS",
    "summary": "Despite the growing consumption of plant-based meat alternatives, data on the migration of non-intentionally added substances from packaging materials into these products remains scarce, as existing studies predominantly rely on food simulants rather than the matrices themselves. This study addresses this gap by developing a sample preparation and quantitative analysis method for first-series polyethylene terephthalate (PET) oligomers in real plant-based food matrices using quadrupole time-of-flight coupled to liquid chromatography (LC-qTOF). Among tested clean-up sorbents, a dispersive solid-",
    "url": "https://doi.org/10.1016/j.jfca.2026.109731",
@@ -6583,47 +6791,6 @@
     "industry": [
      "building",
      "construction"
-    ]
-   }
-  },
-  {
-   "title": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.34841v1",
-   "date": "2026-11-25",
-   "source": "",
-   "id": "fc28c21bf4d0b6c7",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-26",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Gradient"
-    ]
-   }
-  },
-  {
-   "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.34785v1",
-   "date": "2026-11-25",
-   "source": "",
-   "id": "d669d6567983e2d2",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-26",
-   "score": 4,
-   "hits": {
-    "event": [
-     "ban",
-     "factory"
-    ],
-    "industry": [
-     "factory",
-     "bank"
     ]
    }
   },
@@ -6729,63 +6896,6 @@
     ],
     "novelty": [
      "first"
-    ]
-   }
-  },
-  {
-   "title": "Beyond Expected Value: PPO with Distributional Critics for Systematic Conservation Planning",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.32948v1",
-   "date": "2026-11-24",
-   "source": "",
-   "id": "f696e3cbe498b169",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-25",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Systematic"
-    ]
-   }
-  },
-  {
-   "title": "Evolve to Learn: Gradient-aligned experience evolution for model self-improvement",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.32390v1",
-   "date": "2026-11-24",
-   "source": "",
-   "id": "fc8822c7fb65ad0f",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-25",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Gradient"
-    ]
-   }
-  },
-  {
-   "title": "Part-Set Prototypes for Explainable Mountain Gazelles Sex Classification",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2611.32343v1",
-   "date": "2026-11-24",
-   "source": "",
-   "id": "ef74122feb0cf7f7",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-25",
-   "score": 4,
-   "hits": {
-    "event": [
-     "prototype"
-    ],
-    "novelty": [
-     "prototype"
     ]
    }
   },
@@ -7081,92 +7191,6 @@
     ],
     "novelty": [
      "record"
-    ]
-   }
-  },
-  {
-   "title": "A field-potential signature of pre-burst dynamics in human higher-order thalamic neurons",
-   "summary": "The aperiodic (1/f) component of the local field potential (LFP), long dismissed as noise, is increasingly being recognized as physiologically meaningful. Its exponent has been proposed to index excitation:inhibition (E:I) balance, with higher exponents (steeper spectra) corresponding to greater inhibition. Yet this hypothesis remains debated and has seldom been tested against single-neuron activity. Here, we used rare concurrent single-neuron and LFP recordings from the human pulvinar during goal-directed behavior and quiet wakefulness. Pulvinar recordings in both states revealed signatures o",
-   "url": "https://doi.org/10.64898/2026.11.13.766342",
-   "date": "2026-11-17",
-   "source": "biorxiv",
-   "id": "3a407ebff245af59",
-   "feed": "bioRxiv – bioengineering and synthetic biology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-01",
-   "score": 4,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
-   "title": "Hard to Halt: Automation Bias in Agent-Driven Sequencing Prior Authorization Workflows",
-   "summary": "PurposePrior authorization (PA) for exome or genome sequencing (ES/GS) is a time-consuming process that impedes timely rare disease diagnosis. Large language model (LLM)-based browser agents offer potential for automating these workflows, but their clinical reliability remains uncharacterized.\n\nMethodsWe built a sandbox with a simulated ES/GS payer portal and a synthetic electronic health record (EHR) of 836 patient profiles, including compliant profiles and deficient profiles with designed issues. Gemini 3 Pro, Gemini 3 Flash, and Claude Opus 4.5 were evaluated on task completion, form accura",
-   "url": "https://doi.org/10.64898/2026.06.16.26355782",
-   "date": "2026-11-16",
-   "source": "medrxiv",
-   "id": "450f750224ecdf0c",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-30",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "large language model",
-     "llm"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
-   "title": "Reliable prediction of short linear motifs in the human proteome",
-   "summary": "Short linear motifs (SLiMs) are small interaction modules within intrinsically disordered regions of proteins that interact with specific domains, and thereby regulate diverse biological processes. The limited information in SLiM definitions leads to frequent false positive hits in computational and experimental SLiM identification methods. Here, we refined the annotations of known motif classes to create a high-quality training dataset, and developed SLiMMine, a deep learning-based method to identify SLiMs in the human proteome. Relying on protein embeddings, SLiMMine outperforms similar appr",
-   "url": "https://doi.org/10.64898/2026.03.04.709504",
-   "date": "2026-11-13",
-   "source": "biorxiv",
-   "id": "2b1a68d7bf55fb08",
-   "feed": "bioRxiv – bioengineering and synthetic biology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-27",
-   "score": 4,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "novelty": [
-     "outperform"
-    ]
-   }
-  },
-  {
-   "title": "Automating postmarketing pharmacovigilance with large language model agents",
-   "summary": "Postmarketing pharmacovigilance relies on spontaneous adverse event reporting and labor-intensive observational studies, which suffer from underreporting and delayed risk detection. Large language model (LLM) agents could automate real-world evidence generation, but generalist agents make ad hoc analytical decisions that compromise epidemiological validity and reproducibility. Here we present MedCheckpoint, a multi-agent LLM system for automated postmarketing pharmacovigilance. MedCheckpoint grounds each analytical stage in a curated, source-traceable medical knowledge base, locks core study-d",
-   "url": "https://doi.org/10.64898/2026.11.10.26367711",
-   "date": "2026-11-12",
-   "source": "medrxiv",
-   "id": "22fcd901143097d6",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-26",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "large language model"
-    ],
-    "industry": [
-     "port",
-     "pharma"
     ]
    }
   }

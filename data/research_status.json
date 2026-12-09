@@ -1,5 +1,5 @@
 {
- "run": "2026-12-08T05:15+00:00",
+ "run": "2026-12-09T17:53+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
@@ -14,7 +14,7 @@
    "type": "rss",
    "ok": true,
    "items": 80,
-   "new": 78,
+   "new": 72,
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 19,
+   "new": 33,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 37,
+   "new": 49,
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 9,
+   "new": 12,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 23,
+   "new": 59,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 10,
+   "new": 26,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 9,
+   "new": 13,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 5,
+   "new": 21,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 8,
+   "new": 29,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 3,
+   "new": 23,
    "error": null
   },
   {
@@ -94,15 +94,15 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 0,
+   "new": 17,
    "error": null
   },
   {
    "source": "OpenAlex Nordic – health technology",
    "type": "openalex",
    "ok": true,
-   "items": 5,
-   "new": 0,
+   "items": 6,
+   "new": 1,
    "error": null
   },
   {
@@ -110,27 +110,19 @@
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 1,
+   "new": 6,
    "error": null
   },
   {
    "source": "PubMed – surgical robotics and devices",
    "type": "pubmed",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "bioRxiv – bioengineering and synthetic biology",
-   "type": "rxiv",
    "ok": true,
-   "items": 1,
-   "new": 1,
+   "items": 40,
+   "new": 4,
    "error": null
   },
   {
-   "source": "medRxiv – health informatics",
+   "source": "bioRxiv – bioengineering and synthetic biology",
    "type": "rxiv",
    "ok": true,
    "items": 2,
@@ -138,11 +130,19 @@
    "error": null
   },
   {
+   "source": "medRxiv – health informatics",
+   "type": "rxiv",
+   "ok": true,
+   "items": 3,
+   "new": 3,
+   "error": null
+  },
+  {
    "source": "ScienceDaily Technology",
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 4,
+   "new": 10,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "type": "rss",
    "ok": true,
    "items": 30,
-   "new": 25,
+   "new": 30,
    "error": null
   },
   {
@@ -162,8 +162,8 @@
    "error": null
   }
  ],
- "ok": 19,
- "failed": 1,
- "new_items": 314,
+ "ok": 20,
+ "failed": 0,
+ "new_items": 490,
  "kept": 300
 }

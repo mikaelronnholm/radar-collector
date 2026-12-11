@@ -1,5 +1,5 @@
 {
- "run": "2026-12-10T19:37+00:00",
+ "run": "2026-12-11T20:48+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
@@ -14,7 +14,7 @@
    "type": "rss",
    "ok": true,
    "items": 80,
-   "new": 76,
+   "new": 74,
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 26,
+   "new": 11,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 29,
+   "new": 28,
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 4,
+   "new": 5,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 29,
+   "new": 46,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 11,
+   "new": 9,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 6,
+   "new": 10,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 20,
+   "new": 14,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 17,
+   "new": 12,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 7,
+   "new": 6,
    "error": null
   },
   {
@@ -94,14 +94,14 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 8,
+   "new": 6,
    "error": null
   },
   {
    "source": "OpenAlex Nordic – health technology",
    "type": "openalex",
    "ok": true,
-   "items": 6,
+   "items": 5,
    "new": 0,
    "error": null
   },
@@ -110,31 +110,31 @@
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 2,
+   "new": 1,
    "error": null
   },
   {
    "source": "PubMed – surgical robotics and devices",
    "type": "pubmed",
-   "ok": true,
-   "items": 40,
+   "ok": false,
+   "items": 0,
    "new": 0,
-   "error": null
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "bioRxiv – bioengineering and synthetic biology",
    "type": "rxiv",
    "ok": true,
-   "items": 0,
-   "new": 0,
+   "items": 4,
+   "new": 4,
    "error": null
   },
   {
    "source": "medRxiv – health informatics",
    "type": "rxiv",
    "ok": true,
-   "items": 4,
-   "new": 4,
+   "items": 5,
+   "new": 5,
    "error": null
   },
   {
@@ -162,8 +162,8 @@
    "error": null
   }
  ],
- "ok": 20,
- "failed": 0,
- "new_items": 354,
- "kept": 300
+ "ok": 19,
+ "failed": 1,
+ "new_items": 346,
+ "kept": 297
 }

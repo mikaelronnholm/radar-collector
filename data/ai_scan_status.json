@@ -1,10 +1,10 @@
 {
- "run": "2026-12-10T19:37+00:00",
+ "run": "2026-12-11T20:48+00:00",
  "calls": [
   {
    "provider": "openai",
    "group": "AI and robotics",
-   "model": "gpt-4.1-mini-2025-04-14",
+   "model": "gpt-4o-mini",
    "ok": false,
    "items": 0,
    "new": 0,
@@ -13,7 +13,7 @@
   {
    "provider": "openai",
    "group": "Compute, chips and connectivity",
-   "model": "gpt-4.1-mini-2025-04-14",
+   "model": "gpt-4o-mini",
    "ok": false,
    "items": 0,
    "new": 0,
@@ -22,7 +22,7 @@
   {
    "provider": "openai",
    "group": "Energy, batteries and powertrain",
-   "model": "gpt-4.1-mini-2025-04-14",
+   "model": "gpt-4o-mini",
    "ok": false,
    "items": 0,
    "new": 0,
@@ -31,7 +31,7 @@
   {
    "provider": "openai",
    "group": "Materials, manufacturing and supply chains",
-   "model": "gpt-4.1-mini-2025-04-14",
+   "model": "gpt-4o-mini",
    "ok": false,
    "items": 0,
    "new": 0,
@@ -40,7 +40,7 @@
   {
    "provider": "openai",
    "group": "Defence, space and sensing",
-   "model": "gpt-4.1-mini-2025-04-14",
+   "model": "gpt-4o-mini",
    "ok": false,
    "items": 0,
    "new": 0,
@@ -49,7 +49,7 @@
   {
    "provider": "openai",
    "group": "Health, finance and the built environment",
-   "model": "gpt-4.1-mini-2025-04-14",
+   "model": "gpt-4o-mini",
    "ok": false,
    "items": 0,
    "new": 0,

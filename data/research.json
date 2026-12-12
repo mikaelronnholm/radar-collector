@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11T20:48+00:00",
- "count": 297,
+ "generated": "2026-12-12T19:34+00:00",
+ "count": 300,
  "items": [
   {
    "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
@@ -430,69 +430,6 @@
    }
   },
   {
-   "title": "Electrochemical Discharge of End-of-Life Lithium-Ion Batteries in Organic Electrolyte for Safe Recycling",
-   "summary": "The growing demand for electric vehicles is increasing the production and use of lithium-ion batteries (LIBs), leading to a higher volume of end-of-life cells entering recycling plants. Current European Union regulations require high recovery rates of critical raw materials (Ni, Co, Mn, Li), which necessitate safe, scalable battery discharge. Electrochemical discharge, achieved by immersing cells in a conductive electrolyte, is attractive because it is easily scalable and largely independent of cell design. However, early aqueous approaches using sodium chloride resulted in severe battery casi",
-   "url": "https://doi.org/10.1021/acssuschemeng.6c05103",
-   "date": "2026-11-25",
-   "source": "ACS Sustainable Chemistry & Engineering",
-   "institutions": [
-    "Aalto University",
-    "KTH Royal Institute of Technology"
-   ],
-   "id": "cf7b5c7c002bf17b",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-11-27",
-   "score": 8,
-   "hits": {
-    "event": [
-     "plant"
-    ],
-    "tech": [
-     "lithium",
-     "recycling"
-    ],
-    "industry": [
-     "vehicle"
-    ],
-    "novelty": [
-     "scalable"
-    ]
-   }
-  },
-  {
-   "title": "A real-time trading indicator for profitable trade in Indian indexes using machine learning",
-   "summary": "Introduction Traditional technical indicators such as Moving Averages, RSI, MACD, and Bollinger Bands often lag behind rapidly changing markets such as NIFTY 50 and BANK NIFTY, resulting in delayed entries, premature exits, and false signals. This paper proposes the low-latency machine learning indicator (RTMLI), an adaptive trading framework that integrates multidimensional feature engineering with Random Forest, XGBoost, and LSTM models to generate low-latency Buy, Hold, and Sell signals. Methods The framework incorporates price, trend, momentum, volatility, volume, and price-action features",
-   "url": "https://doi.org/10.3389/fdata.2026.2026243",
-   "date": "2026-11-25",
-   "source": "Frontiers in Big Data",
-   "institutions": [
-    "Linköping University",
-    "Sister Nivedita University"
-   ],
-   "id": "2195183030191eef",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-27",
-   "score": 8,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "machine learning"
-    ],
-    "industry": [
-     "bank"
-    ],
-    "geo": [
-     "india"
-    ]
-   }
-  },
-  {
    "title": "Sustainable sensors for healthcare and wellness: materials, scalable manufacturing, lifecycle trade-offs, and circular design",
    "summary": "Sensors are central to modern healthcare, wellness, and environmental monitoring, yet their rapidly growing deployment raises significant challenges related to material use, manufacturing scale, and end-of-life waste. In vitro diagnostics, point-of-care tests, and wearable sensors increasingly rely on single-use or short-lifetime devices, amplifying the environmental footprint of sensing technologies. Addressing these challenges require a shift from performance-driven development toward lifecycle-aware materials and manufacturing strategies that embed sustainability at the design stage. This r",
    "url": "https://doi.org/10.1016/j.snr.2026.100544",
@@ -553,6 +490,62 @@
     ],
     "companies": [
      "Systematic"
+    ]
+   }
+  },
+  {
+   "title": "Integrative machine learning and network biology approaches for structural and functional analysis of Mycobacterium tuberculosis β-carbonic anhydrase 3",
+   "summary": "Mycobacterium tuberculosis β-carbonic anhydrase 3 (β-CA3) is a potential antimicrobial target, and human-target interactions are relevant to inhibitor selectivity. We developed SEQ-Eclipse (https://seqeclipse.streamlit.app/), a Python-based web server that connects sequence and structural characterisation with small-molecule analysis. Its tools cover physicochemical properties, phosphorylation, disorder, functional classification, BLAST, multiple sequence alignment, protein-interaction mapping and structure prediction. Phylogenetic analysis indicated conservation across bacterial species, whil",
+   "url": "https://doi.org/10.1007/s13721-026-00929-7",
+   "date": "2026-12-11",
+   "source": "Network Modeling Analysis in Health Informatics and Bioinformatics",
+   "institutions": [
+    "Tampere University"
+   ],
+   "id": "902f30b67dabe377",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-12",
+   "score": 7,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "companies": [
+     "Eclipse"
+    ]
+   }
+  },
+  {
+   "title": "Towards genuine coexistence: Per-satellite emission and radiation limits to protect radio astronomy and geodetic VLBI at 1–14 GHz from satellite constellations",
+   "summary": "To meet its science goals, the radio astronomy service (RAS) relies on opportunistic access to spectrum allocated mostly to other services, with few bands protected on a primary basis. The unprecedented proliferation of non-geostationary satellite orbit (NGSO) constellations threatens this mode of operation. Geodetic very long baseline interferometry (VLBI) is a vulnerable application of RAS: it provides the fundamental link between the celestial and terrestrial reference frames and is the only technique that uniquely determines UT1 minus − $-$ UTC. The next-generation geodetic VLBI Global Obs",
+   "url": "https://doi.org/10.1017/pasa.2026.10283",
+   "date": "2026-12-11",
+   "source": "Publications of the Astronomical Society of Australia",
+   "institutions": [
+    "California Institute of Technology",
+    "Chalmers University of Technology",
+    "Commonwealth Scientific and Industrial Research Organisation",
+    "Federal Agency for Cartography and Geodesy",
+    "Max Planck Institute for Radio Astronomy",
+    "Netherlands Institute for Radio Astronomy"
+   ],
+   "id": "6265490c6d920434",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-12",
+   "score": 7,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "satellite"
+    ],
+    "industry": [
+     "port"
     ]
    }
   },
@@ -1103,6 +1096,81 @@
    }
   },
   {
+   "title": "US to impose export controls on quantum computing technology",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
+   "date": "2026-12-12",
+   "source": "",
+   "id": "83329737af4b6704",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-12",
+   "score": 6,
+   "hits": {
+    "event": [
+     "export control"
+    ],
+    "tech": [
+     "quantum"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "OpenAI launches new model amid growing calls to slow AI race",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-openai-ai.html",
+   "date": "2026-12-12",
+   "source": "",
+   "id": "832c165968a7c302",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-12",
+   "score": 6,
+   "hits": {
+    "event": [
+     "launches"
+    ],
+    "companies": [
+     "OpenAI"
+    ]
+   }
+  },
+  {
+   "title": "Exploring Traffic-Enhanced New Particle Formation Events through Machine Learning and Explainable Artificial Intelligence",
+   "summary": "New particle formation (NPF) is a major source of atmospheric aerosol particles and a key contributor to particle-number concentrations in urban environments. Here, we predict NPF at two urban sites in central Europe using machine learning (ML) applied to chemical ionization mass spectrometry (CIMS) signals. To identify the best representation of oxygenated organic vapors for ML prediction, we evaluated models using individual compound concentrations and signals grouped into volatility classes or positive matrix factorization factors. The results reveal that post-preprocessing CIMS signals imp",
+   "url": "https://doi.org/10.1021/acs.est.6c13489",
+   "date": "2026-12-11",
+   "source": "Environmental Science & Technology",
+   "institutions": [
+    "Aalto University",
+    "King Abdulaziz University",
+    "Leibniz Institute for Tropospheric Research",
+    "Munich Center for Machine Learning",
+    "Tampere University",
+    "Technical University of Munich"
+   ],
+   "id": "308a87a8b8503b9a",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-12",
+   "score": 6,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "artificial intelligence",
+     "machine learning"
+    ]
+   }
+  },
+  {
    "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.17334v1",
@@ -1352,6 +1420,34 @@
     ],
     "novelty": [
      "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "From specialised chips to European resilience: VTT scales up its semiconductor capabilities",
+   "summary": "From specialised chips to European resilience: VTT scales up its semiconductor capabilities Europe’s semiconductor challenge is not simply to manufacture more chips. It is to ensure that European companies can design, develop, pilot and scale up specialised chips on which future industries depend. VTT is strengthening that capacity by expanding its cleanrooms, European pilot line capabilities and industrial partnerships. Semiconductors underpin artificial intelligence (AI), 5G and 6G communications, electrified transport, industrial automation, healthcare, defence, space systems and quantum co",
+   "url": "https://doi.org/10.66233/innp-028-30463",
+   "date": "2026-12-10",
+   "source": "The Innovation Platform",
+   "institutions": [
+    "VTT Technical Research Centre of Finland"
+   ],
+   "id": "0da6453a4de02986",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-12",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "semiconductor",
+     "chip"
+    ],
+    "industry": [
+     "manufactur"
+    ],
+    "novelty": [
+     "pilot"
     ]
    }
   },
@@ -3327,6 +3423,187 @@
    }
   },
   {
+   "title": "The effect of IL confinement on the micro-interface environment of composite solid-state electrolytes",
+   "summary": "This study investigates the role of IL-confined thickness on SiO 2 fillers, revealing that an optimal thickness balances salt dissociation and ion crowding to enhance Li + transport and cycling stability.",
+   "url": "https://doi.org/10.1039/d6im00183a",
+   "date": "2027-01-01",
+   "source": "Industrial Chemistry and Materials",
+   "institutions": [
+    "Luleå University of Technology"
+   ],
+   "id": "798e4ccab60f976b",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-12",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "solid-state"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-maryland-state-declare-emergency-cyberattacks.html",
+   "date": "2026-12-12",
+   "source": "",
+   "id": "d64f82fcd6b2627b",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-12",
+   "score": 5,
+   "hits": {
+    "event": [
+     "cyberattack"
+    ],
+    "industry": [
+     "government"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "A digital filter-based physics-informed framework for State-of-Charge estimation of Lithium-ion batteries",
+   "summary": "Accurate State-of-Charge (SoC) estimation is always considered important for the reliability and safety of battery management systems. Conventional data-driven methods require large labeled datasets and generalize poorly across battery chemistries, whereas physics-based models are interpretable but demand complex parameter identification and high computational cost. Physics-informed approaches combine both strengths, yet most studies rely on few standard driving cycles and show noticeable errors in key performance indicators. To address these limitations, this paper proposes a hybrid Physics-I",
+   "url": "https://doi.org/10.1016/j.engappai.2026.116894",
+   "date": "2026-12-11",
+   "source": "Engineering Applications of Artificial Intelligence",
+   "institutions": [
+    "Aalborg University",
+    "University of Windsor"
+   ],
+   "id": "8ba6ff4087bf3490",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-12",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "battery",
+     "lithium"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Efficient Interns or Senior Engineers: On LLMs’ Grasp of Cohesion and Coupling",
+   "summary": "Large language models (llms) are being increasingly adopted in the software engineering domain, yet the robustness of their grasp on core software design concepts remains unclear. We conduct an empirical study to systematically evaluate their understanding of cohesion (intra-module) and coupling (inter-module). We programmatically generate poorly designed code fragments and test three DeepSeek-R1 models (14B, 32B, 70B) along with two proprietary reasoning models, GPT-5 Nano and Gemini-2.5 Flash Lite, under varying levels of guidance, from simple Verification to Guided and Open-ended Generation",
+   "url": "https://doi.org/10.1145/3874193",
+   "date": "2026-12-11",
+   "source": "ACM Transactions on Software Engineering and Methodology",
+   "institutions": [
+    "Dalhousie University",
+    "Linköping University",
+    "Universidad de Murcia",
+    "University of Ottawa"
+   ],
+   "id": "2e3f63978d52b0ae",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-12",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "large language model",
+     "llm"
+    ],
+    "industry": [
+     "bus"
+    ]
+   }
+  },
+  {
+   "title": "Interpretable neural and machine-learning models for polycystic ovary syndrome classification with subgroup bias assessment",
+   "summary": "Polycystic ovary syndrome (PCOS), recently renamed polyendocrine metabolic ovarian syndrome (PMOS), is a heterogeneous endocrine-metabolic disorder for which data-driven models may complement, but cannot replace, guideline-based clinical assessment. We developed a reproducible and interpretable classification benchmark using a public PCOS dataset containing 541 records (364 PCOS-negative and 177 PCOS-positive) and 41 usable predictors. A fixed stratified split (433 training; 108 held-out test, comprising 73 negative and 35 positive cases) was used throughout. Preprocessing parameters were esti",
+   "url": "https://doi.org/10.1038/s41598-026-83555-7",
+   "date": "2026-12-11",
+   "source": "Scientific Reports",
+   "institutions": [
+    "Uppsala University"
+   ],
+   "id": "59d488cb4c61a087",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-12",
+   "score": 5,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "novelty": [
+     "record"
+    ]
+   }
+  },
+  {
+   "title": "Blockchain Consensus for Swarm Robotics: A Requirement-Driven Review of Security, Scalability and Efficiency",
+   "summary": "In a swarm network, consensus is required for robots to maintain a shared mission state without relying on centralised server control. In blockchain-enabled swarm robotics, consensus supports immutable shared records, fault-tolerant coordination, and distributed state management. Most existing consensus mechanisms were not designed with robot swarms in mind. They were developed for digital currency networks and blockchain-based business systems. They do not check whether a task is relevant to the mission before it is performed. This analysis examines ten consensus mechanisms identified through",
+   "url": "https://doi.org/10.51244/ijrsi.2026.1311000233",
+   "date": "2026-12-11",
+   "source": "International journal of research and scientific innovation",
+   "institutions": [
+    "Lappeenranta-Lahti University of Technology",
+    "Universiti of Malaysia Sabah"
+   ],
+   "id": "fe5d6f2fd240618a",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-12",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "robot"
+    ],
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "record",
+     "efficiency"
+    ]
+   }
+  },
+  {
+   "title": "Improving vineyard fractional vegetation cover estimation through phenology-based endmember calibration integrating satellite and UAV imagery",
+   "summary": "Satellite and unmanned aerial vehicle (UAV) remote sensing enables monitoring of vineyard spatio-temporal variability through vegetation indices (VIs) and canopy metrics. Fractional vegetation cover (Fc) is particularly relevant in vertically trained vineyards, where incomplete soil coverage results in mixed satellite pixels. Conventional relative abundance (RA) approaches rely on static vegetation endmembers, overlooking their phenological variability and the absence of fully vegetated 10 m pixels. This study aimed to advance NDVI-based abundance models by redefining the upper vegetation endm",
+   "url": "https://doi.org/10.1016/j.compag.2026.112798",
+   "date": "2026-12-11",
+   "source": "Computers and Electronics in Agriculture",
+   "institutions": [
+    "Aarhus University",
+    "University of Palermo"
+   ],
+   "id": "47cfaedae19e6294",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-12",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "satellite",
+     "uav"
+    ],
+    "industry": [
+     "vehicle"
+    ]
+   }
+  },
+  {
    "title": "Distributed learning-based contraction observer for interconnected autonomous nonlinear systems",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.16833v1",
@@ -3464,6 +3741,33 @@
    }
   },
   {
+   "title": "Discordance Between Patient-Reported and Objective Functional Recovery Two Years After Simultaneous Bilateral Robotic-Assisted Total Knee Arthroplasty: A Case Report",
+   "summary": "Bilateral simultaneous total knee arthroplasty (BSTKA) offers advantages including single anesthesia and reduced recovery time, yet long-term objective outcomes with robotic assistance remain incompletely established. This case report evaluates two-year functional, patient-reported, and objective biomechanical outcomes following robotic-assisted BSTKA. A 58-year-old male with end-stage bilateral knee osteoarthritis underwent BSTKA using the ROSA robotic system. Outcomes were assessed preoperatively, at three months, and at two years using the Knee Injury and Osteoarthritis Outcome Score (KOOS)",
+   "url": "https://doi.org/10.7759/cureus.120966",
+   "date": "2026-12-10",
+   "source": "Cureus",
+   "institutions": [
+    "International Hellenic University",
+    "Karolinska Institutet",
+    "Papageorgiou General Hospital",
+    "University of Thessaly"
+   ],
+   "id": "22f466c5d6878348",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-12",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "robot"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
    "title": "Researchers tackle three challenges facing artificial intelligence",
    "summary": "",
    "url": "https://techxplore.com/news/2026-12-tackle-artificial-intelligence.html",
@@ -3527,36 +3831,6 @@
    }
   },
   {
-   "title": "Machine learning enhances maize production by designing smart populations within planetary boundaries",
-   "summary": "Artificial intelligence (AI) offers a promising pathway to reconcile the long-standing trade-off between agricultural productivity with environmental sustainability. Here, we present an AI-enabled system design framework that designs “smart” maize populations tailored to local agroecological conditions and optimizes nitrogen management for these systems. Evaluated in independent field trials with over 11,000 observations, smart population systems consistently increased yields, reduced chemical N inputs, and lowered environmental and economic costs compared to prevailing farmer practices. Scena",
-   "url": "https://doi.org/10.1093/nsr/nwag705",
-   "date": "2026-12-09",
-   "source": "National Science Review",
-   "institutions": [
-    "ARC Centre of Excellence for Climate System Science",
-    "Aarhus University",
-    "Agricultural Information Institute",
-    "Anhui Agricultural University",
-    "Center for Agricultural Resources Research",
-    "China Agricultural University"
-   ],
-   "id": "f6034a9a4c5fb154",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "artificial intelligence",
-     "machine learning"
-    ],
-    "novelty": [
-     "field trial"
-    ]
-   }
-  },
-  {
    "title": "Evaluating satellite limb measurements of nitrous oxide",
    "summary": "As of the early 2000s, multiple contemporaneous global and vertically resolved nitrous oxide (N 2 O) datasets have become available from a suite of limb-viewing satellite instruments. Together, these datasets provide a 23-year and counting continuous N 2 O record. Due to its long lifetime, N 2 O is a valuable tracer of atmospheric transport, and a reliable long-term record therefore allows the examination of changes in stratospheric circulation as a result of climate change. In order to combine results from different satellite datasets for these purposes, it is necessary to account for their b",
    "url": "https://doi.org/10.5194/amt-19-8285-2026",
@@ -3603,58 +3877,6 @@
     ],
     "tech": [
      "quantum"
-    ]
-   }
-  },
-  {
-   "title": "An Unsupervised Machine Learning‐Based Framework for Wafer Scale Variability Analysis and Performance Prediction of Ferroelectric Hf 0.5 Zr 0.5 O 2 Thin Film Capacitors",
-   "summary": "Fabrication process‐induced performance variability remains a formidable barrier in the high‐volume manufacturing of semiconductor chips. With skyrocketing Artificial Intelligence workload, demand for nonvolatile and computational memories is growing exponentially. As embedded nonvolatile memory, ferroelectric Hf 0.5 Zr 0.5 O 2 ‐based devices emerged as strong candidates due to their CMOS back‐end‐of‐line compatibility, scalability, and high performance. However, their sensitive crystallization kinetics leads to significant device‐to‐device (D2D) nonuniformity resulting in unpredictability of ",
-   "url": "https://doi.org/10.1002/aidi.70181",
-   "date": "2026-12-09",
-   "source": "Advanced Intelligent Discovery",
-   "institutions": [
-    "Tampere University"
-   ],
-   "id": "c037cd97d2c2b800",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "artificial intelligence",
-     "machine learning",
-     "semiconductor",
-     "chip"
-    ],
-    "industry": [
-     "manufactur"
-    ]
-   }
-  },
-  {
-   "title": "Explainable and Edge-Deployable Machine Learning for Fine-Grained DoS/DDoS Detection in IoT Networks",
-   "summary": "Intrusion detection in resource-constrained Internet of Things (IoT) networks requires balancing predictive performance with deployment costs. We evaluated Random Forest, LightGBM, CatBoost and XGBoost for binary and fine-grained denial-of-service (DoS) and distributed denial-of-service (DDoS) classification on CICIoT2023 and CICIIoT2025 using hyperparameter tuning and five training seeds. The proposed Intrusion Detection System Deployment Suitability Score (IDSS) combines validation Macro-F1, inference latency and serialized pipeline size under configurable weights. Equal-weight IDSS selected",
-   "url": "https://doi.org/10.3390/s26247771",
-   "date": "2026-12-09",
-   "source": "Sensors",
-   "institutions": [
-    "Dokuz Eylül University",
-    "University of Turku"
-   ],
-   "id": "01073a70c97e791b",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "event": [
-     "deployment"
-    ],
-    "tech": [
-     "machine learning"
     ]
    }
   },
@@ -3950,56 +4172,6 @@
     ],
     "tech": [
      "robot"
-    ]
-   }
-  },
-  {
-   "title": "Reflection, Quick Reference Guide, and Future Outlook to Autonomous and Adaptive Systems",
-   "summary": "Researchers and engineers of autonomous and adaptive systems have always been fascinated by computing systems that have the ability to solve problems independently. In this reflection article, we look at three main families of such computing systems that emerged over the past two decades: Self-Organizing Systems, Self-Adaptive Systems, and Symbiotic HAI Systems that leverage the collective capabilities of Humans and AI-empowered autonomous and adaptive systems. For each family of these systems, we highlight the foundations, principles, and approaches, as well as system engineering. To conclude",
-   "url": "https://doi.org/10.1145/3763242",
-   "date": "2026-12-07",
-   "source": "ACM Transactions on Autonomous and Adaptive Systems",
-   "institutions": [
-    "Linnaeus University",
-    "NORCE Research AS"
-   ],
-   "id": "d52ac73270d9538e",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 5,
-   "hits": {
-    "event": [
-     "researchers"
-    ],
-    "tech": [
-     "autonomous"
-    ]
-   }
-  },
-  {
-   "title": "A machine learning approach to trajectory anomaly detection for screening potential tank cleaning discharges from chemical tankers",
-   "summary": "Tank cleaning discharges from chemical tankers are difficult to monitor continuously over large maritime areas using conventional aerial surveillance. Although AIS trajectories cannot provide direct evidence of discharge, they can be used to screen vessel movements that may be indicative of tank cleaning operations. This study proposes CAW-PRAD, a cluster-adaptive weighting prediction–reconstruction anomaly detection method for identifying abnormal AIS trajectory segments of chemical tankers. First, a base PRAD model is developed to model vessel movement patterns from AIS data. The model gener",
-   "url": "https://doi.org/10.1016/j.ress.2026.114060",
-   "date": "2026-12-07",
-   "source": "Reliability Engineering & System Safety",
-   "institutions": [
-    "Chalmers University of Technology",
-    "Dalian Maritime University"
-   ],
-   "id": "42b84cba024c17c3",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "machine learning"
-    ],
-    "novelty": [
-     "first"
     ]
    }
   },
@@ -4730,48 +4902,26 @@
    }
   },
   {
-   "title": "Building critical hardware for Canada's first quantum satellite mission",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-critical-hardware-canada-quantum-satellite.html",
-   "date": "2026-11-27",
-   "source": "",
-   "id": "05a21c2bf6475295",
-   "feed": "Phys.org Technology",
+   "title": "Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)",
+   "summary": "Gene regulatory networks (GRNs) capture the complex gene interactions underlying biological systems. However, existing GRN inference models face technical challenges in recovering faithful GRNs from single-cell RNA sequencing data in an unsupervised setting. GRN aggregation has been proposed to leverage the wisdom of different GRN models and improve overall performance, but aggregation methods either train on ground-truth edges, overlook the network nature of GRNs, or are computationally expensive. To bridge this gap, we propose MuxGRN, a novel GRN aggregation method that leverages multiplex l",
+   "url": "https://doi.org/10.64898/2026.11.16.767195",
+   "date": "2026-11-28",
+   "source": "biorxiv",
+   "id": "058c1f793536a6a3",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
    "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-28",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "quantum",
-     "satellite"
-    ],
-    "industry": [
-     "building"
-    ],
-    "novelty": [
-     "first"
-    ]
-   }
-  },
-  {
-   "title": "From lab to blueberry field: Blueberry-picking robot uses soft silicone bands to selectively harvest ripe fruit",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-lab-blueberry-field-robot-soft.html",
-   "date": "2026-11-27",
-   "source": "",
-   "id": "c67a1c895a033782",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-28",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-12",
    "score": 5,
    "hits": {
     "event": [
-     "ban"
+     "regulation"
     ],
-    "tech": [
-     "robot"
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "novel"
     ]
    }
   },
@@ -4921,27 +5071,6 @@
    }
   },
   {
-   "title": "Robots roam Singapore's urban AI testing ground",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-robots-roam-singapore-urban-ai.html",
-   "date": "2026-11-26",
-   "source": "",
-   "id": "9379ced5f1fc597f",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-27",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "robot"
-    ]
-   }
-  },
-  {
    "title": "Evaluating a GPU-Enabled Solver for Scalable Unit Commitment in Large Power Grids",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.36685v1",
@@ -5019,59 +5148,6 @@
     ],
     "novelty": [
      "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "Severe neonatal morbidity and the risk of long-term neurodevelopmental disorders in children: A 20-year population-based, longitudinal cohort study",
-   "summary": "Background Severe neonatal morbidity (SNM) is an important health indicator for monitoring the quality of obstetrical and perinatal care. Previous studies have shown that SNM is associated with an increased risk of infant and childhood mortality. However, the association between SNM and long-term neurodevelopmental outcomes is understudied. Objectives We aimed to examine the association between SNM and neurological and neurodevelopmental disorders in children. SNM was defined using a standard definition that included ≥1 of the following diagnoses within 27 days of birth: asphyxia, cerebral inf",
-   "url": "https://doi.org/10.1093/pch/pxag119.015",
-   "date": "2026-11-25",
-   "source": "Paediatrics & Child Health",
-   "institutions": [
-    "Hamilton Health Sciences",
-    "Institute for Clinical Evaluative Sciences",
-    "Karolinska Institutet",
-    "McMaster University",
-    "University of British Columbia"
-   ],
-   "id": "bc340be5062b8250",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-27",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "Histamine H 3 receptor expression in trigeminal ganglion and migraine-related regions in rat brain",
-   "summary": "Background Migraine is a complex neurological disorder involving activation of the trigeminovascular system (TVS), in which calcitonin gene-related peptide (CGRP) plays an important role in pain signaling. Histamine has been associated with migraine, however, histamine H 1 and H 2 receptors antagonism has not been effective. Recent evidence of histamine H 3 receptor (H3R) involvement in neurotransmitter regulation has generated interest in its potential role in migraine. The distribution of H3R in migraine-related brain regions and in the trigeminal system have not been thoroughly investigated",
-   "url": "https://doi.org/10.21203/rs.3.rs-11772344/v1",
-   "date": "2026-11-25",
-   "source": "Research Square",
-   "institutions": [
-    "Lund University",
-    "University of Southern Denmark"
-   ],
-   "id": "85d381d0a23b8f4f",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-27",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "industry": [
-     "port"
     ]
    }
   },
@@ -5217,30 +5293,6 @@
    }
   },
   {
-   "title": "Machine learning assisted multi-level differentiation of blood cells using multi-frequency electro-mechanical impedance cytometry",
-   "summary": "We report a multi-frequency microfluidic impedance cytometer with multimodal measurement of electrical and mechanical cell properties. Using the large feature set from the multimodality, we implemented machine learning assisted differentiation of cells. We have demonstrated a constriction-equipped channel to study the mechanical cell properties, and integrated multiple microelectrodes that capture electric field information pertaining to various stages of cell transit. Our system works over a wide frequency range from 800 kHz to 8 MHz. We developed a machine learning workflow to classify cells",
-   "url": "https://doi.org/10.64898/2026.11.12.766153",
-   "date": "2026-11-13",
-   "source": "biorxiv",
-   "id": "4c3a603343f2270c",
-   "feed": "bioRxiv – bioengineering and synthetic biology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-27",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "machine learning"
-    ],
-    "industry": [
-     "port"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
    "title": "Design of Screening Cardiometabolic Opportunities Using Transformative Echocardiography Artificial Intelligence (SCOUT-Echo-AI).",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42896779/",
@@ -5307,6 +5359,27 @@
    }
   },
   {
+   "title": "Rapid room-temperature fabrication of a robust and self-healing conductive hydrogel via lignin-Ag/Fe(3+) dual catalysis for wearable sensors.",
+   "summary": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43072684/",
+   "date": "2027-01-01",
+   "source": "International journal of biological macromolecules",
+   "id": "3fa5cb1dadf08ab3",
+   "feed": "PubMed – surgical robotics and devices",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-12",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "sensor"
+    ],
+    "industry": [
+     "bus"
+    ]
+   }
+  },
+  {
    "title": "TESS discovers an eclipse of the Be star V1294,Aql (= HD,184279) by its not-so-small low-mass companion",
    "summary": "In a single sector of observations with the Transiting Exoplanet Survey Satellite (TESS), an eclipse-like event occurred in the Be star . The reality of the eclipse is corroborated by UBV photometry from the Hvar observatory. The event occurred at phase 17.97 of the linear ephemeris by for the upper conjunction of this SB1 binary (P_̊m orb = 192.9 d). Therefore, we conclude that the Be star was eclipsed by its companion. With the elimination of the uncertainty of the orbital inclination, the mass of the secondary is 0.99 to 1.17,M_⊙ for masses of the primary from 14 to 18,M_⊙. The depth of the",
    "url": "https://doi.org/10.1051/0004-6361/202663533",
@@ -5325,6 +5398,56 @@
    "kind": "research",
    "domain_hint": "Sensing",
    "collected": "2026-12-11",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "satellite"
+    ]
+   }
+  },
+  {
+   "title": "Local detection of heavy rare earth elements in sintered NdFeB magnets by temperature assisted external field mapping",
+   "summary": "This work proposes a non-destructive approach to map local coercivity variation, leveraging the principal, that regions with higher local coercivity resist thermally activated demagnetization stronger and therefore retain a higher stray field during controlled heating. Spatial variations in coercivity are increasingly engineered into sintered NdFeB magnets, most prominently through selected area grain boundary diffusion, which raises coercivity only where an application demands it, by locally diffusing heavy rare earth elements into the bulk. Such local variations are difficult to characterize",
+   "url": "https://doi.org/10.1016/j.jmmm.2026.174856",
+   "date": "2026-12-11",
+   "source": "Journal of Magnetism and Magnetic Materials",
+   "institutions": [
+    "Jožef Stefan International Postgraduate School",
+    "Lindholmen Science Park",
+    "Pforzheim University of Applied Sciences",
+    "RISE Research Institutes of Sweden"
+   ],
+   "id": "f7e6aaabc7dc7a17",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-12",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "rare earth"
+    ]
+   }
+  },
+  {
+   "title": "Satellite LAI priors in Sentinel-2 crop leaf chlorophyll retrieval: product-dependent effects and strategy-dependent error propagation",
+   "summary": "Accurate retrieval of crop leaf chlorophyll content (LCC) from Sentinel-2 remains challenging because similar canopy reflectance can arise from different combinations of leaf biochemical and canopy structural properties. Although satellite-derived leaf area index (LAI) has been used as structural prior information in previous LCC retrieval studies and global LCC products, its role is often treated as fixed auxiliary information. Less attention has been paid to how differences among satellite LAI products and prior integration strategies affect the inversion solution space and propagate into LC",
+   "url": "https://doi.org/10.1080/15481603.2026.2772142",
+   "date": "2026-12-11",
+   "source": "GIScience & Remote Sensing",
+   "institutions": [
+    "Aerospace Information Research Institute",
+    "China University of Geosciences",
+    "China University of Geosciences (Beijing)",
+    "Chinese Academy of Sciences",
+    "Lund University",
+    "Nanjing Agricultural University"
+   ],
+   "id": "e081405d390564aa",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-12",
    "score": 4,
    "hits": {
     "tech": [
@@ -5643,29 +5766,6 @@
    }
   },
   {
-   "title": "Insights on the Parameterization of Drag Coefficient From Urban Tall‐Tower Observations",
-   "summary": "The drag coefficient is critical for momentum flux and wind parameterization in the surface layer within the framework of Monin–Obukhov similarity theory (MOST). Observations from an urban tall‐tower eddy covariance system and nearby Doppler LiDAR wind profiles show that decreases with wind speed while exhibiting a linear relation when normalized by turbulent kinetic energy (TKE), motivating the incorporation of TKE partitioning into momentum flux parameterization. Wavelet spectral analysis shows velocity spectral dissimilarity between horizontal and vertical components at energy‐containing sc",
-   "url": "https://doi.org/10.1029/2026gl125296",
-   "date": "2026-12-10",
-   "source": "Geophysical Research Letters",
-   "institutions": [
-    "Karlsruhe Institute of Technology",
-    "Lund University",
-    "Technische Universität Dresden"
-   ],
-   "id": "b72ec87add136f9d",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-11",
-   "score": 4,
-   "hits": {
-    "event": [
-     "ban"
-    ]
-   }
-  },
-  {
    "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.15411v1",
@@ -5948,29 +6048,6 @@
    }
   },
   {
-   "title": "Can Nighttime Light Trajectories Indicate Electrical Infrastructure Development?",
-   "summary": "Satellite nighttime lights (NTL) provide a consistent means of tracking changes in lighting systems, enabling large-scale assessments of above-ground electrical infrastructure development. However, the extent to which NTL time-series trajectories capture changes in above-ground electrical infrastructure remains unclear. This study integrates Google Street View with high-resolution satellite imagery to validate NTL-based lighting growth classification across the Mediterranean region, spanning Western Europe, Southern Europe, West Asia, and North Africa. Overall classification accuracy ranged fr",
-   "url": "https://doi.org/10.31223/x5952p",
-   "date": "2026-12-09",
-   "source": "EarthArXiv (California Digital Library)",
-   "institutions": [
-    "Aarhus University",
-    "Geocenter Denmark",
-    "University of Washington"
-   ],
-   "id": "d729e753bebd2d82",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-11",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "satellite"
-    ]
-   }
-  },
-  {
    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.13637v1",
@@ -6154,31 +6231,6 @@
     "industry": [
      "port",
      "building"
-    ]
-   }
-  },
-  {
-   "title": "Effect of surface pre-treatments on as-built electron beam melted Alloy 718 surfaces and their role in subsequent coating deposition",
-   "summary": "The surfaces of additively manufactured parts built by electron beam powder bed fusion (PBF-EB) are typically characterized by high surface roughness. This has motivated investigation of approaches to enhance surface attributes and their influence on subsequent coating formation. The present work investigates the influence of different surface pre-treatments and coatings deposition routes on PBF-EB built Alloy 718 parts. The as-built surfaces were characterized to evaluate surface topographical features along both build and transverse directions. Topographical analysis shows variations in the ",
-   "url": "https://doi.org/10.1007/s40964-026-02125-5",
-   "date": "2026-12-08",
-   "source": "Progress in Additive Manufacturing",
-   "institutions": [
-    "Chemnitz University of Technology",
-    "University West"
-   ],
-   "id": "d0e1944d758204d4",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-09",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "fusion"
-    ],
-    "industry": [
-     "manufactur"
     ]
    }
   },
@@ -7008,6 +7060,49 @@
    }
   },
   {
+   "title": "Microstructural Analysis of Language Pathways Development in Term Neonates",
+   "summary": "Understanding the early development of language pathways is essential for elucidating how neonatal brain organization supports the acquisition of linguistic skills. In this study, we investigated microstructural changes in term human neonates scanned at postmenstrual ages (PMA) of 37 to 44 weeks. Using diffusion MRI data from 310 healthy infants in the developing Human Connectome Project, we employed q-space diffeomorphic reconstruction to map major language tracts involved in language processing. Fractional anisotropy, mean diffusivity, and other diffusion-based biomarkers were quantified in ",
+   "url": "https://doi.org/10.64898/2026.11.23.767641",
+   "date": "2026-11-28",
+   "source": "biorxiv",
+   "id": "a19ea18773c258f3",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-12",
+   "score": 4,
+   "hits": {
+    "event": [
+     "acquisition"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Smaller Targets and a Shorter Warning: Changes in the Cyberthreat to US Health Care Providers Before and After Generative AI",
+   "summary": "Hospitals are critical infrastructure, and attacks on them harm patients at the facility attacked and at its neighbors. Two assumptions shape where defensive investment and national support go: that large organizations are the main targets, and that generative AI is accelerating the threat. We tested both with two public US sources, using interrupted time-series regression with a break at December 2022, the month after ChatGPT was released. We used 578 entries from the federal catalog of known exploited vulnerabilities, published between November 2021 and October 2025, and 3,603 provider hacki",
+   "url": "https://doi.org/10.64898/2026.11.17.26368300",
+   "date": "2026-11-28",
+   "source": "medrxiv",
+   "id": "74462edd4f82b678",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-12",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "generative ai"
+    ],
+    "industry": [
+     "port",
+     "hospital"
+    ]
+   }
+  },
+  {
    "title": "The limits of reconstruction fidelity and evaluation in medical image synthesis with latent diffusion",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.38239v1",
@@ -7128,28 +7223,6 @@
     ],
     "novelty": [
      "scalable"
-    ]
-   }
-  },
-  {
-   "title": "LifeLine.ai: A SigLIP-MedGemma Multimodal Framework with KTO Alignment for Open-Vocabulary 12-Lead ECG Report Generation",
-   "summary": "Automated twelve-lead electrocardiogram (ECG) interpretation has historically relied on discriminative classifiers limited to closed-set diagnostic labels, signal reconstruction, or saliency heatmaps. While categorizing predefined arrhythmias well, these static classifiers cannot generate narrative clinical reports, incorporate patient history, or support interactive clinical question-answering (Q&A). We present LifeLine.ai, an end-to-end multimodal Vision-ECG-Language framework for automated cardiac diagnosis and clinical reporting. After early attempts at waveform peak-tracking and coordinat",
-   "url": "https://doi.org/10.64898/2026.11.25.26368934",
-   "date": "2026-11-26",
-   "source": "medrxiv",
-   "id": "804f1656910a2083",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "diagnostic"
-    ],
-    "industry": [
-     "port",
-     "construction"
     ]
    }
   }

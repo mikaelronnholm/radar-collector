@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T19:34+00:00",
- "count": 300,
+ "generated": "2026-12-13T19:00+00:00",
+ "count": 296,
  "items": [
   {
    "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
@@ -490,6 +490,36 @@
     ],
     "companies": [
      "Systematic"
+    ]
+   }
+  },
+  {
+   "title": "A Review of Machine Learning for Solid-Adsorbent-Based CO2 Capture: From Material Discovery to Process Deployment",
+   "summary": "Solid adsorbents, including metal−organic frameworks (MOFs), zeolites, porous carbons, and amine-functionalized materials, are leading candidates for post-combustion CO2 capture and for direct air capture, but their development is slowed by two linked bottlenecks: the size of the candidate material space and the cost of evaluating each material inside a working separation process. Machine learning has become a practical way to address both. This review is organized around the pipeline that a real capture technology must traverse, from material discovery through property and dynamics prediction",
+   "url": "https://doi.org/10.1021/acs.energyfuels.6c04998",
+   "date": "2026-12-14",
+   "source": "Energy & Fuels",
+   "institutions": [
+    "Aalborg University",
+    "SINTEF Industry",
+    "Technical University of Denmark",
+    "University of Edinburgh"
+   ],
+   "id": "ad185447265c0825",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-13",
+   "score": 7,
+   "hits": {
+    "event": [
+     "deployment"
+    ],
+    "tech": [
+     "machine learning"
+    ],
+    "industry": [
+     "bus"
     ]
    }
   },
@@ -1008,35 +1038,6 @@
     ],
     "geo": [
      "sweden"
-    ]
-   }
-  },
-  {
-   "title": "AeroPoint: Agentic AI for Intent-Driven Point Cloud Inspection in UAV-Edge Systems",
-   "summary": "Unmanned Aerial Vehicle (UAV)-based Light Detection and Ranging (LiDAR) inspection generates dense point clouds that strain onboard computing and wireless bandwidth. Intent-based inspection allows operators to request objects, attributes, and spatial relationships through natural language. Answering these requests requires trans- lating intent into spatial queries and retrieving relevant evidence under UAV processing and communication constraints. This article presents AeroPoint, an agentic AI system combining onboard point cloud processing and knowledge graph construction with Large Language ",
-   "url": "https://arxiv.org/abs/2611.31671",
-   "date": "2026-11-23",
-   "source": "arXiv",
-   "institutions": [
-    "SINTEF"
-   ],
-   "id": "25bfd97a645f91d9",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-28",
-   "score": 7,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "agentic",
-     "lidar",
-     "uav"
-    ],
-    "industry": [
-     "vehicle"
     ]
    }
   },
@@ -3205,27 +3206,6 @@
    }
   },
   {
-   "title": "Sony's dog robot can't do chores but offers companionship",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-11-sony-dog-robot-chores-companionship.html",
-   "date": "2026-11-27",
-   "source": "",
-   "id": "de13fa8362564a46",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-11-28",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "robot"
-    ],
-    "companies": [
-     "Sony"
-    ]
-   }
-  },
-  {
    "title": "Fire and Forget OFDM Pilots: Transformer-Based Dynamic Wireless Channel Tracking for 5G NR",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.36959v1",
@@ -3321,38 +3301,6 @@
    }
   },
   {
-   "title": "Direct-inject liquid-chromatography enables an autonomous continuous preferential crystallization platform",
-   "summary": "Access to both enantiomers of chiral building blocks remains a fundamental challenge in chemical synthesis, particularly for scalable applications in pharmaceuticals, agrochemicals, and materials development. Continuous preferential crystallization (CPC) offers a promising route to obtain enantiomerically enriched compounds from racemic mixtures without the use of chiral auxiliaries. However, its widespread adoption is hindered by the need for precise supersaturation control mediated by real-time process analytical technologies capable of monitoring enantiomeric ratio. Here, we report the deve",
-   "url": "https://doi.org/10.1039/d6sc05647d",
-   "date": "2026-11-25",
-   "source": "Chemical Science",
-   "institutions": [
-    "Acceleration Consortium",
-    "University of Bergen",
-    "University of British Columbia",
-    "University of Toronto",
-    "Université de Rouen Normandie"
-   ],
-   "id": "bd5b41f7f5a3bfbe",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-11-28",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "autonomous"
-    ],
-    "industry": [
-     "building",
-     "pharma"
-    ],
-    "novelty": [
-     "scalable"
-    ]
-   }
-  },
-  {
    "title": "NeuroSim: a clinically informed multi-disorder EEG simulator with personalized pattern injection and AI-driven neurological modeling",
    "summary": "Deep learning for electroencephalography (EEG) based neurodiagnostics is constrained by the limited availability of labeled clinical recordings. Datasets covering Alzheimers disease (AD), Parkinsons disease (PD), schizophrenia (SCZ), epilepsy (EPI), and frontotemporal dementia (FTD) are scarce, demographically narrow, and heterogeneous across acquisition sites, while privacy requirements restrict data sharing. Existing EEG simulators typically address a single disorder or trade biological interpretability for statistical fidelity. This study presents NeuroSim, a simulation framework that gener",
    "url": "https://doi.org/10.64898/2026.11.19.767788",
@@ -3401,28 +3349,6 @@
    }
   },
   {
-   "title": "Systematic Benchmarking and Optimization of Retrieval-Augmented Generation (RAG) for Clinical Phenotyping: A Type II Diabetes Case Study in an ICD-Screened Cohort",
-   "summary": "Traditional EHR phenotyping methods can require substantial disease-specific development and long-term maintenance. While integrating large language models (LLMs) with Retrieval-Augmented Generation (RAG) is promising, the impact of RAG configurations remains underexplored. We systematically evaluated these design choices for type 2 diabetes mellitus (T2DM) phenotyping in an ICD-screened cohort. Using GPT-4o, we processed 170,678 clinical notes from 275 patients. We evaluated seven embedding models and three prompt strategies (baseline, improved zero-shot, and few-shot). Using the improved zer",
-   "url": "https://doi.org/10.1101/2025.04.29.25326696",
-   "date": "2026-11-14",
-   "source": "medrxiv",
-   "id": "b53a4f6d0fb335f0",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-28",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "large language model",
-     "llm"
-    ],
-    "companies": [
-     "Systematic"
-    ]
-   }
-  },
-  {
    "title": "The effect of IL confinement on the micro-interface environment of composite solid-state electrolytes",
    "summary": "This study investigates the role of IL-confined thickness on SiO 2 fillers, revealing that an optimal thickness balances salt dissociation and ion crowding to enhance Li + transport and cycling stability.",
    "url": "https://doi.org/10.1039/d6im00183a",
@@ -3467,6 +3393,31 @@
     ],
     "novelty": [
      "first"
+    ]
+   }
+  },
+  {
+   "title": "Physics-guided cascaded two-stage machine learning for integrated energy and emission prediction in a waste-to-energy plant",
+   "summary": "Waste-to-energy (WtE) plants must sustain energy recovery under tightening emission limits, yet heterogeneous fuel, coupled furnace–treatment dynamics, and prevent data-driven soft sensors from representing the complete flue gas path. This study develops a cascaded two-stage physics-guided learning framework, from 22 months of 30-min CEMS data from a full-scale WtE plant. Stage 1 jointly resolves energy outputs and boiler-outlet SO 2 , HCl, NO, and CO; Stage 2 reconstructs post-treatment emissions from treatment-train states, testing out-of-fold Stage 1 predictions as an information bridge. Un",
+   "url": "https://doi.org/10.1016/j.wasman.2026.116038",
+   "date": "2026-12-12",
+   "source": "Waste Management",
+   "institutions": [
+    "University of Agder"
+   ],
+   "id": "555c91109b1c4316",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-13",
+   "score": 5,
+   "hits": {
+    "event": [
+     "plant"
+    ],
+    "tech": [
+     "machine learning",
+     "sensor"
     ]
    }
   },
@@ -3604,6 +3555,35 @@
    }
   },
   {
+   "title": "Predicting Treatment Outcomes in Digital Mental Health Care Using Machine Learning and Real-World Data: Retrospective Cohort Study",
+   "summary": "BACKGROUND: Accurate prediction of treatment outcomes in digital mental health care could support early identification of patients at risk of poor outcomes but remains challenging in routine care settings. Although machine learning approaches are increasingly applied in digital mental health research, their added value over simpler and more interpretable models remains unclear. OBJECTIVE: This study aimed to evaluate the ability of machine learning models to predict treatment outcomes in routine digital mental health care and to identify the most important predictors of outcome. METHODS: We id",
+   "url": "https://doi.org/10.2196/102964",
+   "date": "2026-12-11",
+   "source": "JMIR Formative Research",
+   "institutions": [
+    "Karolinska Institutet",
+    "Korea University",
+    "Linköping University",
+    "Luleå University of Technology",
+    "Stockholm University",
+    "Universidade Lusófona"
+   ],
+   "id": "ef904ab3692425d5",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-13",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
    "title": "Distributed learning-based contraction observer for interconnected autonomous nonlinear systems",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.16833v1",
@@ -3688,30 +3668,6 @@
    }
   },
   {
-   "title": "Do smart buildings reduce carbon emissions? Evidence from SRI, EPC, and operational carbon analysis",
-   "summary": "Reducing the climate impact of buildings is essential for achieving carbon neutrality targets. While Energy Performance Certificates (EPCs) have become widely adopted indicators of building's climate performance, the relationship between building smartness and actual operational carbon emissions remains insufficiently understood. This study investigates the relationships between the Smart Readiness Indicator (SRI), EPC-based energy performance, and operational carbon emissions using an empirical dataset of predominantly non-residential buildings in Finland. Operational carbon emissions were ca",
-   "url": "https://doi.org/10.1088/2634-4505/aecd1d",
-   "date": "2026-12-10",
-   "source": "Environmental Research Infrastructure and Sustainability",
-   "institutions": [
-    "Aalto University"
-   ],
-   "id": "3f30f5896b70356a",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "smart building"
-    ],
-    "industry": [
-     "building"
-    ]
-   }
-  },
-  {
    "title": "Bioactivity prediction for prioritizing unidentified compounds across both ionization modes: evaluation of model limitations and application to suspended particulate matter",
    "summary": "Prioritization of mass spectrometric features detected by nontarget screening is essential to streamline the time-and labor-intensive process of chemical identification. Machine learning can support this prioritization by identifying features with potential bioactivity. Here, MLinvitroTox 3.0 was developed to predict bioactivity across 300 assay endpoints using SIRIUS 6.1.0 molecular fingerprints computed from tandem mass spectrometry (MS2) data acquired in both positive (ESI+) and negative (ESI−) electrospray ionization modes. Model performance was comparable for both ionization modes (balanc",
    "url": "https://doi.org/10.26434/chemrxiv.15013715/v1",
@@ -3734,33 +3690,6 @@
    "hits": {
     "tech": [
      "machine learning"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "Discordance Between Patient-Reported and Objective Functional Recovery Two Years After Simultaneous Bilateral Robotic-Assisted Total Knee Arthroplasty: A Case Report",
-   "summary": "Bilateral simultaneous total knee arthroplasty (BSTKA) offers advantages including single anesthesia and reduced recovery time, yet long-term objective outcomes with robotic assistance remain incompletely established. This case report evaluates two-year functional, patient-reported, and objective biomechanical outcomes following robotic-assisted BSTKA. A 58-year-old male with end-stage bilateral knee osteoarthritis underwent BSTKA using the ROSA robotic system. Outcomes were assessed preoperatively, at three months, and at two years using the Knee Injury and Osteoarthritis Outcome Score (KOOS)",
-   "url": "https://doi.org/10.7759/cureus.120966",
-   "date": "2026-12-10",
-   "source": "Cureus",
-   "institutions": [
-    "International Hellenic University",
-    "Karolinska Institutet",
-    "Papageorgiou General Hospital",
-    "University of Thessaly"
-   ],
-   "id": "22f466c5d6878348",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-12",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "robot"
     ],
     "industry": [
      "port"
@@ -5152,34 +5081,6 @@
    }
   },
   {
-   "title": "Exploratory Quantitative Analysis of Solid Solution Rare Earths in Steel: A Novel GDMS Model",
-   "summary": "",
-   "url": "https://doi.org/10.1007/s11663-026-04333-4",
-   "date": "2026-11-25",
-   "source": "Metallurgical and Materials Transactions B",
-   "institutions": [
-    "Chinese Academy of Sciences",
-    "Institute of Metal Research",
-    "South China University of Technology",
-    "University of Science and Technology of China",
-    "VTT Technical Research Centre of Finland"
-   ],
-   "id": "61816d15d4298e77",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-28",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "rare earth"
-    ],
-    "novelty": [
-     "novel"
-    ]
-   }
-  },
-  {
    "title": "Fine-tuned encoders, generative large language models and typed decisions for classifying findings in chest CT reports: paired English-Japanese internal testing and external testing on naturally written Japanese reports",
    "summary": "PurposeTo compare fine-tuned encoders, generative large language models (LLMs) and typed decisions (per-finding yes/no questions answered with a probability) for classifying 18 findings in chest CT reports, and to identify when typed decisions help.\n\nMethodsThe internal test set comprised 150 CT-RATE reports with paired Japanese translations at three quality levels; the external test set, 243 naturally written Japanese reports with human annotations (RR-Findings). We compared ModernBERT encoders fine-tuned on 20,444 reports, generative LLMs (gpt-6-luna, Qwen3.8-27B, MedGemma), and typed decisi",
    "url": "https://doi.org/10.64898/2026.11.18.26368388",
@@ -5272,27 +5173,6 @@
    }
   },
   {
-   "title": "LabARIA: A Multi-Agent System for Integrative Analytics in Clinical Laboratories",
-   "summary": "BackgroundLaboratory medicine underpins clinical decision-making across nearly every care setting. Clinical laboratory errors and delays can compromise diagnostic reliability and patient care. However, laboratory quality and operational data are commonly reviewed through separate manual workflows, limiting timely recognition of emerging problems across complementary data sources.\n\nMethodsWe developed and evaluated LabARIA (Laboratory Agentic Reasoning and Integrative Analytics), a multi-agent AI system for coordinated surveillance of specimen workflows, analytical quality control, and laborato",
-   "url": "https://doi.org/10.64898/2026.11.12.26367970",
-   "date": "2026-11-15",
-   "source": "medrxiv",
-   "id": "cb9c32e1fd791d3c",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-11-28",
-   "score": 5,
-   "hits": {
-    "event": [
-     "delays"
-    ],
-    "tech": [
-     "diagnostic"
-    ]
-   }
-  },
-  {
    "title": "Design of Screening Cardiometabolic Opportunities Using Transformative Echocardiography Artificial Intelligence (SCOUT-Echo-AI).",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42896779/",
@@ -5376,6 +5256,31 @@
     ],
     "industry": [
      "bus"
+    ]
+   }
+  },
+  {
+   "title": "Lineage-specific diversification of litter-degradation gene families in a clade of Agaricales fungi",
+   "summary": "Litter decomposition is a fundamental process in nutrient recycling in forest ecosystems, driven to a large extent by agaricomycete fungi. Genomic surveys have revealed a wide arsenal of enzymes involved in the degradation of cellulose, hemicellulose, and lignin, encoded in fungal genomes, and the composition of such enzymes has been linked to the growth substrate and decomposition target of the species. Here, we present ten newly sequenced genomes of fungi primarily of the families Marasmiaceae and Omphalotaceae (Agaricales), which, in combination with available data, represent a set of close",
+   "url": "https://doi.org/10.1093/g3journal/jkag344",
+   "date": "2026-12-12",
+   "source": "G3 Genes Genomes Genetics",
+   "institutions": [
+    "Chongqing Normal University",
+    "Lund University",
+    "Royal Swedish Academy of Sciences",
+    "Stockholm University",
+    "Uppsala University"
+   ],
+   "id": "3d12980f99c5fb2b",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-13",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "recycling"
     ]
    }
   },

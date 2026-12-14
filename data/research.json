@@ -1,7 +1,34 @@
 {
- "generated": "2026-12-13T19:00+00:00",
- "count": 296,
+ "generated": "2026-12-14T20:45+00:00",
+ "count": 299,
  "items": [
+  {
+   "title": "$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18396v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "1478c6b0321e88a3",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 9,
+   "hits": {
+    "event": [
+     "demonstrat"
+    ],
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ],
+    "novelty": [
+     "demonstrat"
+    ]
+   }
+  },
   {
    "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
    "summary": "",
@@ -364,6 +391,33 @@
    }
   },
   {
+   "title": "Development of a 3D-printed Polymeric Heart Valve Structures: From Material Screening to Valve Prototype Evaluation",
+   "summary": "The development of personalized heart valve prostheses remains challenging due to the need to combine anatomical adaptability, suitable material properties, and biological compatibility. To address these limitations, this study investigated the feasibility of developing three-dimensional (3D)-printed polymeric valve prototypes and their biofunctionalization with low-molecular-weight fucoidan (LMWF) and recombinant human vascular endothelial growth factor 165 (rhVGEF165) to support endothelial colonization.\n\nThe aim of this study was to evaluate the feasibility of 3D-printing polymeric valve pr",
+   "url": "https://doi.org/10.64898/2026.11.23.768508",
+   "date": "2026-11-30",
+   "source": "biorxiv",
+   "id": "cb5cc9e29f99ba68",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-14",
+   "score": 8,
+   "hits": {
+    "event": [
+     "prototype"
+    ],
+    "industry": [
+     "nato"
+    ],
+    "companies": [
+     "Valve"
+    ],
+    "novelty": [
+     "prototype"
+    ]
+   }
+  },
+  {
    "title": "Regional rail reactivation: Vehicle and infrastructure choices, costs, and emissions",
    "summary": "This study assesses the reactivation of Västerdalsbanan, a low-demand regional railway in Sweden, using a lightweight rail vehicle with battery-electric, fuel cell hybrid, and internal combustion hybrid drivetrains. A simulation-based approach estimates energy use, range, costs, and greenhouse gas emissions across infrastructure and service scenarios. Battery-electric configurations achieve ranges of 280–520 km, indicating that operation without full line electrification is feasible. Infrastructure-related costs dominate total system costs, with track reconditioning and signalling substantiall",
    "url": "https://doi.org/10.1016/j.trd.2026.105767",
@@ -520,6 +574,63 @@
     ],
     "industry": [
      "bus"
+    ]
+   }
+  },
+  {
+   "title": "Researchers propose glocalized recycling as EU curbs black-mass exports",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-glocalized-recycling-eu-curbs-black.html",
+   "date": "2026-12-14",
+   "source": "",
+   "id": "3ff8a8ae88b314ec",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-14",
+   "score": 7,
+   "hits": {
+    "event": [
+     "researchers"
+    ],
+    "tech": [
+     "recycling"
+    ],
+    "industry": [
+     "port"
+    ],
+    "geo": [
+     "eu "
+    ]
+   }
+  },
+  {
+   "title": "Light-modulated self-oscillators enable enhancement in frequency and energy efficiency for soft robotic actuation",
+   "summary": "Light-driven elastomer muscles offer advantages for soft robotics, including large deformability, untethered control, multiple degrees of freedom, and miniaturization. However, their operational bandwidth - dictated by the frequency of light-triggered deformation - is generally limited by intrinsic material processes such as phase transition, thermal conduction, or mass transport. Here, we report an enhancement of oscillation frequency in a hybrid, optically-driven oscillator that combines both forced- and self-oscillation mechanics. This enhancement refers to an increase in the mechanical out",
+   "url": "https://doi.org/10.1038/s41467-026-80127-1",
+   "date": "2026-12-13",
+   "source": "Nature Communications",
+   "institutions": [
+    "Anhui Jianzhu University",
+    "Hefei University of Technology",
+    "Tampere University",
+    "University of Arkansas at Fayetteville"
+   ],
+   "id": "2d071884f6b5f55b",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 7,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "robot"
+    ],
+    "novelty": [
+     "efficiency"
     ]
    }
   },
@@ -1172,6 +1283,204 @@
    }
   },
   {
+   "title": "PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18951v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "6e4d4048b8f4d42e",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18778v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "55d40c57a73f51c4",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18668v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "d9cb72c171d5eca3",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "agentic",
+     "robot",
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18505v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "5ebe2744bfc6879c",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Kin-$Π$: Physics-Normalized Policies for Zero-Shot Humanoid Control",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18220v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "d69d2cd6bc791669",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18880v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "1b03cf802b7efcae",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "event": [
+     "demonstrat"
+    ],
+    "tech": [
+     "quantum"
+    ],
+    "novelty": [
+     "demonstrat",
+     "efficiency"
+    ]
+   }
+  },
+  {
+   "title": "DILITHIUM: Deep Learning with Limited Supervision for the Segmentation of Vessels in High-Resolution 7 Tesla Magnetic Resonance Angiography Using Unsupervised and Weakly Supervised Learning",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18829v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "e95a446bedcd9d20",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "lithium"
+    ],
+    "companies": [
+     "Tesla"
+    ]
+   }
+  },
+  {
+   "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18742v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "1a412017c5c5907e",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "llm"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "Engineering Ultra-Broadband MXene Metasurface Absorbers for Efficient Solar Thermophotovoltaic Energy Conversion",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17910v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "da8ae48154d546bc",
+   "feed": "arXiv Applied Physics",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-14",
+   "score": 6,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "companies": [
+     "Ultra"
+    ]
+   }
+  },
+  {
    "title": "Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.17334v1",
@@ -1596,135 +1905,6 @@
    "kind": "research",
    "domain_hint": "Energy",
    "collected": "2026-12-10",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "PrototypeBench: Real-World Robot Evaluation with Reproducible Scenes, Automated Scene Switching, and Process Understanding",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.13404v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "ff29c835df32165a",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 6,
-   "hits": {
-    "event": [
-     "prototype"
-    ],
-    "tech": [
-     "robot"
-    ],
-    "novelty": [
-     "prototype"
-    ]
-   }
-  },
-  {
-   "title": "Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.12968v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "5beb04c7ea0911bf",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.12774v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "c69dcdefbc6274fc",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "Motion2Force: Motion-Conditioned Interaction-Force Augmentation for Humanoid Whole-Body Control",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.12764v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "a55fff28e0842fcf",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.12609v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "bdd0ace7991ce907",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.12429v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "280db9a7f0f4dd2e",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
    "score": 6,
    "hits": {
     "tech": [
@@ -3373,6 +3553,38 @@
    }
   },
   {
+   "title": "Hydrogen internal combustion engines from enrichment to pure‑hydrogen operation: a critical review of mixture formation, performance–emission trade-offs and abnormal-combustion limits",
+   "summary": "Hydrogen internal combustion engines (H 2 -ICEs) can reduce fuel-derived CO 2 emissions while retaining established engine technology. This review examines mixture formation, efficiency, NO x emissions and abnormal combustion across port fuel injection (PFI), direct injection (DI) and hydrogen-enriched dual-fuel engines, supported by structured literature analysis and targeted calculations. The stoichiometric laminar burning velocity of hydrogen (2.32 m/s) is about six times that of methane; a premixed stoichiometric hydrogen–air charge contains 14% less energy than isooctane vapour, whereas i",
+   "url": "https://doi.org/10.1016/j.fuproc.2026.108701",
+   "date": "2026-12-13",
+   "source": "Fuel Processing Technology",
+   "institutions": [
+    "University of Gabès",
+    "University of Gafsa",
+    "University of Garmian",
+    "University of Gävle",
+    "University of Kerbala",
+    "University of Sfax"
+   ],
+   "id": "61a6fd188babc95c",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-14",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "hydrogen"
+    ],
+    "industry": [
+     "bus"
+    ],
+    "novelty": [
+     "efficiency"
+    ]
+   }
+  },
+  {
    "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
    "summary": "",
    "url": "https://techxplore.com/news/2026-12-maryland-state-declare-emergency-cyberattacks.html",
@@ -3418,32 +3630,6 @@
     "tech": [
      "machine learning",
      "sensor"
-    ]
-   }
-  },
-  {
-   "title": "A digital filter-based physics-informed framework for State-of-Charge estimation of Lithium-ion batteries",
-   "summary": "Accurate State-of-Charge (SoC) estimation is always considered important for the reliability and safety of battery management systems. Conventional data-driven methods require large labeled datasets and generalize poorly across battery chemistries, whereas physics-based models are interpretable but demand complex parameter identification and high computational cost. Physics-informed approaches combine both strengths, yet most studies rely on few standard driving cycles and show noticeable errors in key performance indicators. To address these limitations, this paper proposes a hybrid Physics-I",
-   "url": "https://doi.org/10.1016/j.engappai.2026.116894",
-   "date": "2026-12-11",
-   "source": "Engineering Applications of Artificial Intelligence",
-   "institutions": [
-    "Aalborg University",
-    "University of Windsor"
-   ],
-   "id": "8ba6ff4087bf3490",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-12",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "battery",
-     "lithium"
-    ],
-    "industry": [
-     "port"
     ]
    }
   },
@@ -3584,6 +3770,48 @@
    }
   },
   {
+   "title": "Nonsmooth Decentralized Voltage Controller for Constrained Regulation of DC Microgrids with Constant Power Loads",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18288v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "cd7b3bd51f67a5f9",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-14",
+   "score": 5,
+   "hits": {
+    "event": [
+     "regulation"
+    ],
+    "tech": [
+     "grid"
+    ]
+   }
+  },
+  {
+   "title": "Fewer Qubits for Quantum Computation: Partial Strong-Disorder Renormalization before Variational Quantum Eigensolvers on Random Quantum Chains",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18650v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "de496f362f628690",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-14",
+   "score": 5,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "quantum"
+    ]
+   }
+  },
+  {
    "title": "Distributed learning-based contraction observer for interconnected autonomous nonlinear systems",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.16833v1",
@@ -3664,35 +3892,6 @@
     ],
     "tech": [
      "quantum"
-    ]
-   }
-  },
-  {
-   "title": "Bioactivity prediction for prioritizing unidentified compounds across both ionization modes: evaluation of model limitations and application to suspended particulate matter",
-   "summary": "Prioritization of mass spectrometric features detected by nontarget screening is essential to streamline the time-and labor-intensive process of chemical identification. Machine learning can support this prioritization by identifying features with potential bioactivity. Here, MLinvitroTox 3.0 was developed to predict bioactivity across 300 assay endpoints using SIRIUS 6.1.0 molecular fingerprints computed from tandem mass spectrometry (MS2) data acquired in both positive (ESI+) and negative (ESI−) electrospray ionization modes. Model performance was comparable for both ionization modes (balanc",
-   "url": "https://doi.org/10.26434/chemrxiv.15013715/v1",
-   "date": "2026-12-10",
-   "source": "ChemRxiv",
-   "institutions": [
-    "ETH Zurich",
-    "Flisom (Switzerland)",
-    "Institute of Biogeochemistry and Pollutant Dynamics",
-    "Swedish University of Agricultural Sciences",
-    "Swiss Federal Institute of Aquatic Science and Technology",
-    "Uppsala University"
-   ],
-   "id": "fdd31000719d23f5",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "machine learning"
-    ],
-    "industry": [
-     "port"
     ]
    }
   },
@@ -4855,61 +5054,6 @@
    }
   },
   {
-   "title": "Pilot-scale gasification of circular and renewable raw materials",
-   "summary": "Transitioning from fossil to renewable or circular feedstocks is essential for reducing emissions and increasing sustainability in the chemical industry. This work has investigated the possibilities of introducing such sustainable raw materials in the form of liquid fuels for use in entrained flow gasifiers. Experiments were carried out in a pilot scale entrained flow gasifier (150 kW th ) with four different feedstocks, two recycled oils, one bio-based oil, benchmarked against natural gas. Gasification efficiency, syngas yields, and syngas impurities have been assessed and presented for each ",
-   "url": "https://doi.org/10.1016/j.fuel.2026.142302",
-   "date": "2026-11-27",
-   "source": "Fuel",
-   "institutions": [
-    "Luleå University of Technology",
-    "RISE Research Institutes of Sweden"
-   ],
-   "id": "6c503dcd168dd968",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-11-29",
-   "score": 5,
-   "hits": {
-    "event": [
-     "pilot"
-    ],
-    "novelty": [
-     "efficiency",
-     "pilot"
-    ]
-   }
-  },
-  {
-   "title": "MicroRNA-101 Perturbation Is Associated with Myogenic and Intramyocellular Lipid Phenotypes in Fetal Bovine Muscle Satellite Cells",
-   "summary": "MicroRNAs (miRNAs) are important post-transcriptional regulators of skeletal muscle development and metabolism. In our previously published expression profiling of bovine longissimus dorsi muscle with divergent intramuscular fat (IMF) content, miR-101 was more abundant in high-IMF muscle whereas PROX1 showed an inverse expression pattern, motivating the present study. We examined the consequences of miR-101 gain- and loss-of-function in primary fetal bovine muscle satellite cells (BMSCs) and, as a supporting sequence-level experiment, tested a predicted miR-101 seed-matching site in the bovine",
-   "url": "https://doi.org/10.3390/cells15232169",
-   "date": "2026-11-27",
-   "source": "Cells",
-   "institutions": [
-    "Institute for Molecular Medicine Finland",
-    "Ludwig-Maximilians-Universität München",
-    "Lund University",
-    "Research Institute for Farm Animal Biology (FBN)",
-    "Sejong University",
-    "Shiv Nadar University"
-   ],
-   "id": "599fd99bc4835411",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-11-29",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "satellite"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
    "title": "HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash",
    "summary": "",
    "url": "https://arxiv.org/abs/2611.36929v1",
@@ -5260,6 +5404,27 @@
    }
   },
   {
+   "title": "Tiny wires that outperform copper could revolutionize computer chips",
+   "summary": "",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+   "date": "2026-12-14",
+   "source": "",
+   "id": "7f77b6b2ab83d873",
+   "feed": "ScienceDaily Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "chip"
+    ],
+    "novelty": [
+     "outperform"
+    ]
+   }
+  },
+  {
    "title": "Lineage-specific diversification of litter-degradation gene families in a clade of Agaricales fungi",
    "summary": "Litter decomposition is a fundamental process in nutrient recycling in forest ecosystems, driven to a large extent by agaricomycete fungi. Genomic surveys have revealed a wide arsenal of enzymes involved in the degradation of cellulose, hemicellulose, and lignin, encoded in fungal genomes, and the composition of such enzymes has been linked to the growth substrate and decomposition target of the species. Here, we present ten newly sequenced genomes of fungi primarily of the families Marasmiaceae and Omphalotaceae (Agaricales), which, in combination with available data, represent a set of close",
    "url": "https://doi.org/10.1093/g3journal/jkag344",
@@ -5357,6 +5522,173 @@
    "hits": {
     "tech": [
      "satellite"
+    ]
+   }
+  },
+  {
+   "title": "Artificial Intelligence for Decision Support in Command and Control Systems",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18688v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "58f99fdcde8e4cba",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "artificial intelligence"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Who Gets the Better Model? Opportunity-Aware LLM Routing Under a Shared Premium Budget",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18560v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "2d067d80eb5c9a2d",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "llm"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "An Epistemic First-Order Modal Logic for Actual Causality",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18425v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "d2ca1698445d7aa7",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "Supply-side delivery risk changes the value of electric vehicle demand flexibility and vehicle-to-grid technology in Europe",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18443v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "6bae6b7d88d3dee0",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "grid"
+    ],
+    "industry": [
+     "vehicle"
+    ]
+   }
+  },
+  {
+   "title": "On Policy Gradient Dynamics in Linear Quadratic Games",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18251v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "681e940d1efd8d0e",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "Gradient"
+    ]
+   }
+  },
+  {
+   "title": "Event-Driven Operation Optimization of Off-Grid Hydrogen-Enabled Building Energy Systems from Natural-Language Announcements: An Agentic AI Framework",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18108v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "7e29dca2b64c39a2",
+   "feed": "arXiv Systems & Control",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "agentic",
+     "hydrogen",
+     "grid"
+    ],
+    "industry": [
+     "building"
+    ]
+   }
+  },
+  {
+   "title": "VGTT: Feed-Forward Visual Geometry Token Transmission for 6G Immersive Communication",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.18012v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "64e8142f5eba3989",
+   "feed": "arXiv Signal Processing (radar, 6G)",
+   "kind": "research",
+   "domain_hint": "Connectivity",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "6g"
+    ],
+    "industry": [
+     "transmission"
+    ]
+   }
+  },
+  {
+   "title": "Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.17940v1",
+   "date": "2026-12-11",
+   "source": "",
+   "id": "cdf87886778da4d3",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-14",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "quantum"
+    ],
+    "industry": [
+     "utility"
     ]
    }
   },
@@ -5671,70 +6003,6 @@
    }
   },
   {
-   "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.15411v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "e825cd2a1692b8ca",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "agentic"
-    ],
-    "industry": [
-     "retail"
-    ]
-   }
-  },
-  {
-   "title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.15362v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "d8901e97e97847e8",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum",
-     "fusion"
-    ],
-    "industry": [
-     "construction"
-    ]
-   }
-  },
-  {
-   "title": "LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.15196v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "2c607934b8005372",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "llm"
-    ],
-    "industry": [
-     "vehicle"
-    ]
-   }
-  },
-  {
    "title": "R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.14275v1",
@@ -5949,69 +6217,6 @@
    "hits": {
     "event": [
      "standard"
-    ]
-   }
-  },
-  {
-   "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.13637v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "913759a1029109ff",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 4,
-   "hits": {
-    "event": [
-     "factory"
-    ],
-    "industry": [
-     "factory"
-    ]
-   }
-  },
-  {
-   "title": "Mathematical and AI-Driven Methods for Bead Geometry Prediction in Additive Manufacturing and Cladding",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.13327v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "7e7387036082e635",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "additive manufacturing"
-    ],
-    "industry": [
-     "manufactur"
-    ]
-   }
-  },
-  {
-   "title": "Tri-Component Attention Profiling for Training-Time Backdoor Defense in Multimodal Large Language Models",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.13048v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "3d2c843424270457",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-09",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "large language model"
-    ],
-    "industry": [
-     "defense"
     ]
    }
   },
@@ -6305,45 +6510,6 @@
    }
   },
   {
-   "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.11662v1",
-   "date": "2026-12-07",
-   "source": "",
-   "id": "d934d8935aed7b2e",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-09",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "bus"
-    ]
-   }
-  },
-  {
-   "title": "Ultra-high-rate qLDPC codes with static qubits",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.11514v1",
-   "date": "2026-12-07",
-   "source": "",
-   "id": "9689b15e9300c51c",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-09",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Ultra"
-    ]
-   }
-  },
-  {
    "title": "When the Last Mile of the Electricity Grid Reaches Its Limits: Electrification, Electronification, Bidirectional Power Flow, and the Emerging Fragility of Power Distribution in the UK and Worldwide",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.09670v1",
@@ -6490,48 +6656,6 @@
    }
   },
   {
-   "title": "Parameterized-Action Reinforcement Learning for Supervisory Control of a Multimodal Dynamic-Inversion Autopilot",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.07020v1",
-   "date": "2026-12-04",
-   "source": "",
-   "id": "f3bc055958c1f6b2",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-07",
-   "score": 4,
-   "hits": {
-    "event": [
-     "pilot"
-    ],
-    "novelty": [
-     "pilot"
-    ]
-   }
-  },
-  {
-   "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.06821v1",
-   "date": "2026-12-04",
-   "source": "",
-   "id": "d2e1556a1172bfde",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-07",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "autonomous"
-    ],
-    "industry": [
-     "vehicle"
-    ]
-   }
-  },
-  {
    "title": "Anisotropic magnetotransport and optical response of the multiband low-carrier antiferromagnet DyPtSb",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.07675v1",
@@ -6570,24 +6694,6 @@
     ],
     "industry": [
      "manufactur"
-    ]
-   }
-  },
-  {
-   "title": "A Single Stage Current-Fed Dual-Active-Bridge Microinverter with Intrinsic Active Power Decoupling",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.08224v1",
-   "date": "2026-12-04",
-   "source": "",
-   "id": "aa85fc724654fffd",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-08",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Intrinsic"
     ]
    }
   },
@@ -6651,28 +6757,6 @@
     ],
     "novelty": [
      "prototype"
-    ]
-   }
-  },
-  {
-   "title": "Analysis and Characterization of the Energy Consumption in an Electric Bus Fleet",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.05539v1",
-   "date": "2026-12-03",
-   "source": "",
-   "id": "f576cdb4b69aef0c",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-04",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "electric bus"
-    ],
-    "industry": [
-     "bus",
-     "fleet"
     ]
    }
   },

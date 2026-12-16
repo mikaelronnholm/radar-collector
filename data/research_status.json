@@ -1,5 +1,5 @@
 {
- "run": "2026-12-14T20:45+00:00",
+ "run": "2026-12-16T00:19+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
@@ -14,7 +14,7 @@
    "type": "rss",
    "ok": true,
    "items": 80,
-   "new": 76,
+   "new": 75,
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 15,
+   "new": 34,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 27,
+   "new": 48,
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 2,
+   "new": 13,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 26,
+   "new": 60,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 15,
+   "new": 37,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 11,
+   "new": 24,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 4,
+   "new": 16,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 7,
+   "new": 24,
    "error": null
   },
   {
@@ -86,16 +86,16 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 3,
+   "new": 11,
    "error": null
   },
   {
    "source": "OpenAlex Nordic – sensing, connectivity, space",
    "type": "openalex",
-   "ok": true,
-   "items": 50,
+   "ok": false,
+   "items": 0,
    "new": 0,
-   "error": null
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "OpenAlex Nordic – health technology",
@@ -110,7 +110,7 @@
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 0,
+   "new": 3,
    "error": null
   },
   {
@@ -133,8 +133,8 @@
    "source": "medRxiv – health informatics",
    "type": "rxiv",
    "ok": true,
-   "items": 1,
-   "new": 1,
+   "items": 6,
+   "new": 5,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 4,
+   "new": 5,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "type": "rss",
    "ok": true,
    "items": 30,
-   "new": 22,
+   "new": 30,
    "error": null
   },
   {
@@ -162,8 +162,8 @@
    "error": null
   }
  ],
- "ok": 19,
- "failed": 1,
- "new_items": 299,
- "kept": 299
+ "ok": 18,
+ "failed": 2,
+ "new_items": 471,
+ "kept": 295
 }

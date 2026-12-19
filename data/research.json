@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T10:30+00:00",
- "count": 283,
+ "generated": "2026-12-19T09:59+00:00",
+ "count": 275,
  "items": [
   {
    "title": "$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
@@ -53,33 +53,6 @@
     ],
     "companies": [
      "LG Energy Solution"
-    ]
-   }
-  },
-  {
-   "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.05318v1",
-   "date": "2026-12-03",
-   "source": "",
-   "id": "0cfe8a9112fea042",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-04",
-   "score": 9,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ],
-    "novelty": [
-     "first"
     ]
    }
   },
@@ -263,37 +236,6 @@
     ],
     "geo": [
      "swedish"
-    ]
-   }
-  },
-  {
-   "title": "Heat recovery from mobile network stations for building heating: from prototype development to performance optimization",
-   "summary": "The widespread 5G telecommunication base stations (TBS) represent a widely distributed waste heat resource in urban areas which is yet unexploited. The low-grade waste heat at 30–45°C within TBS cabinets coincides with year-round building heat demands for Domestic Hot Water (DHW) circulation systems. The need for temperature upgrade and strict volume constraints of TBS cabinets create a critical research and development need for miniaturized, cabinet-integrated heat pump (HP) solutions. This paper presents a comprehensive “concept-to-deployment” investigation of such a waste heat recovery syst",
-   "url": "https://doi.org/10.1016/j.enconman.2026.122488",
-   "date": "2026-12-02",
-   "source": "Energy Conversion and Management",
-   "institutions": [
-    "KTH Royal Institute of Technology"
-   ],
-   "id": "c514c13fbb4c91e9",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-04",
-   "score": 8,
-   "hits": {
-    "event": [
-     "ban",
-     "prototype"
-    ],
-    "tech": [
-     "5g"
-    ],
-    "industry": [
-     "building"
-    ],
-    "novelty": [
-     "prototype"
     ]
    }
   },
@@ -926,30 +868,6 @@
    }
   },
   {
-   "title": "Self-report label bias in machine learning screening for undiagnosed diabetes: development, validation and offline on-device deployment of an interpretable HbA1c-anchored tool.",
-   "summary": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43033525/",
-   "date": "2027-02-01",
-   "source": "International journal of medical informatics",
-   "id": "81902a1b4885a1fb",
-   "feed": "PubMed – AI diagnostics and imaging",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "event": [
-     "deployment"
-    ],
-    "tech": [
-     "machine learning"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
    "title": "Phenazine-2,3,7,8-tetraamine-derived organic materials for battery applications with Zn metal anode",
    "summary": "A pyrazine/quinone-based organic cathode demonstrates stable proton storage through suppressed active material dissolution enabled by molecular engineering.",
    "url": "https://doi.org/10.1039/d6ta06413b",
@@ -977,6 +895,35 @@
     ],
     "novelty": [
      "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "Multi-criteria evaluation of explainable AI in health research: application to pain and psychological distress in young adults",
+   "summary": "Background Ensuring transparency and trustworthiness in machine learning models is essential in research. However, explanation quality remains difficult to assess due to the lack of standard evaluation practices. This study applies a unified, multi-criteria framework to systematically evaluate explanation quality across intrinsically interpretable and post-hoc explainability methods. Methods Using data from the Norwegian Students’ Health and Well-being Survey (SHoT2018; n = 34,469), three binary classification datasets were constructed representing chronic pain, psychological distress, and the",
+   "url": "https://doi.org/10.1186/s12911-026-03996-y",
+   "date": "2026-12-18",
+   "source": "BMC Medical Informatics and Decision Making",
+   "institutions": [
+    "Fonna Hospital Trust",
+    "Norwegian Institute of Public Health",
+    "Oslo University Hospital",
+    "OsloMet – Oslo Metropolitan University",
+    "University of Oslo",
+    "University of South-Eastern Norway"
+   ],
+   "id": "90ae3a3ace8041a9",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-19",
+   "score": 6,
+   "hits": {
+    "event": [
+     "standard"
+    ],
+    "tech": [
+     "machine learning"
     ]
    }
   },
@@ -3080,30 +3027,6 @@
    }
   },
   {
-   "title": "Multi-polar Order Engineering Enables Near-ideal Efficiency in Lead-free Energy Storage Perovskite",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.05652v1",
-   "date": "2026-12-03",
-   "source": "",
-   "id": "9c4703a9a0e293b6",
-   "feed": "arXiv Applied Physics",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "energy storage"
-    ],
-    "novelty": [
-     "efficiency"
-    ]
-   }
-  },
-  {
    "title": "A decade late: Sweden’s missing independent balancing service provider",
    "summary": "Swedish households hold gigawatts of flexibility in heat pumps, electric vehicles, and batteries, flexibility that would let the system absorb far more variable wind and solar. Very little of this reaches the market. The EU’s Electricity Balancing Guideline required Member States to establish an independent Balancing Service Provider (BSP) role by December 2020, so that flexibility could be sold into balancing markets without permission from the incumbent Balance Responsible Party (BRP) behind each customer. In Sweden, full implementation has now slipped to 2029. Drawing on interviews with 40 ",
    "url": "https://doi.org/10.66506/ed.61",
@@ -3133,91 +3056,6 @@
    }
   },
   {
-   "title": "Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Facilities: An Efficiency Analysis and Cost Assessment",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.04207v2",
-   "date": "2026-12-02",
-   "source": "",
-   "id": "6499a6d9b199e8ae",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "event": [
-     "plant"
-    ],
-    "tech": [
-     "quantum"
-    ],
-    "novelty": [
-     "efficiency"
-    ]
-   }
-  },
-  {
-   "title": "Data-driven physics-informed reduced-order modeling of water pit thermal energy storage",
-   "summary": "Water pit thermal energy storage (PTES) plays a key role in enhancing the flexibility of district heating systems. However, conventional physics-based models for PTES are often limited by the lack of accurate measurements, unknown parameters (e.g., soil properties), time-consuming calibration, high computational cost, and commercial software dependency. This study proposes a novel, lightweight physics-informed reduced-order modeling framework for PTES, comprising a water-domain model and a thermal boundary model. The water-domain model is developed using Proper Orthogonal Decomposition (POD)-G",
-   "url": "https://doi.org/10.1016/j.enconman.2026.122431",
-   "date": "2026-12-02",
-   "source": "Energy Conversion and Management",
-   "institutions": [
-    "Technical University of Denmark"
-   ],
-   "id": "f2c359fbc4543c07",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "energy storage",
-     "district heating"
-    ],
-    "novelty": [
-     "novel"
-    ]
-   }
-  },
-  {
-   "title": "Strong Ku‐band Altimetric Backscatter From Above the Waterline After Flooding on Antarctic Sea Ice",
-   "summary": "The interaction between Ku‐band radar waves and snow on sea ice is a key uncertainty in satellite‐derived sea ice thickness estimates. We present radar and snow/ice geophysical measurements from first‐year Antarctic sea ice before and after a snowfall‐induced flooding event that caused heavy wetting of the basal snow layer and masked the radar return from sea ice. Analysis of previous measurements collected from three other locations in the Arctic, and at the site before the flooding, indicates that backscatter from the wet snow is, on average, 2–25 times more than that of the non‐flooded ice ",
-   "url": "https://doi.org/10.1029/2026gl126356",
-   "date": "2026-12-02",
-   "source": "Geophysical Research Letters",
-   "institutions": [
-    "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung",
-    "British Antarctic Survey",
-    "Centre for Earth Observation Science",
-    "Centre for Polar Observation and Modelling",
-    "Cooperative Institute for Research in Environmental Sciences",
-    "National Snow and Ice Data Center"
-   ],
-   "id": "c9ddd79aa570767b",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "radar",
-     "satellite"
-    ],
-    "novelty": [
-     "first"
-    ]
-   }
-  },
-  {
    "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
    "summary": "Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations. These records provide far-reaching support for Arctic science, including sea-ice decline, ecosystem vulnerability, climate response and human activities. Despite the length of current records, they are limited to coarse spatial resolutions, and our ability to investigate fine-scale variability from passive-microwave observations has only been possible since 2002. Here we use conditional generative",
    "url": "https://arxiv.org/abs/2612.04572",
@@ -3243,96 +3081,6 @@
     ],
     "novelty": [
      "record"
-    ]
-   }
-  },
-  {
-   "title": "Novel High-Precision Sensing and Reconstruction of Full-Domain Temperature Fields for Lithium-Ion Batteries",
-   "summary": "Accurate sensing and reconstruction of full-domain temperature field of the lithium-ion battery is highly relevant for ensuring safe and stable operation of battery systems. However, existing methods in this field generally suffer from issues such as a reliance on excessive sensing nodes, insufficient algorithmic accuracy, and poor robustness. To address these challenges, this paper proposes a collaborative sensing and reconstruction framework for the full-domain temperature field of lithium-ion batteries integrating spatial topology optimization with physics-informed constraints. First, based",
-   "url": "https://doi.org/10.1016/j.eng.2026.11.015",
-   "date": "2026-12-01",
-   "source": "Engineering",
-   "institutions": [
-    "Aalto University",
-    "China Automotive Technology and Research Center",
-    "Hebei University of Technology",
-    "Southeast University"
-   ],
-   "id": "8bec019292d3fb1a",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "battery",
-     "lithium"
-    ],
-    "industry": [
-     "construction"
-    ],
-    "novelty": [
-     "first",
-     "novel"
-    ]
-   }
-  },
-  {
-   "title": "Interfacial water solvates electrons in narrow-band 2D materials",
-   "summary": "Interfaces between liquids and 2D materials are central to energy storage, nanofluidic and electrochemical systems. A liquid is usually assumed to act on a material's electrons only through static screening. Yet polar liquids such as water are far from static, hosting charge fluctuations at terahertz frequencies. Here, we show that water can solvate the frontier-orbital electrons of 2D materials, turning coherent band transport into correlated dynamics of \"hydropolarons\". Combining a field theory of the liquid-electron system with quantum embedding, we establish two solvation regimes. At stron",
-   "url": "https://arxiv.org/abs/2612.02177",
-   "date": "2026-12-01",
-   "source": "arXiv",
-   "institutions": [
-    "Bielefeld University",
-    "Department of Mathematical Sciences",
-    "Flatiron Health (United States)",
-    "Lund University",
-    "Radboud Institute for Molecular Life Sciences",
-    "Radboud University Medical Center"
-   ],
-   "id": "a8c5e650271e9358",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "energy storage"
-    ]
-   }
-  },
-  {
-   "title": "Statistical Study of Spatiotemporal Distributions of Electromagnetic Field Fluctuations in the Inner Magnetosphere During Substorms Based on the Arase Observations",
-   "summary": "Minute‐order Ultra‐low frequency waves are commonly observed in the Earth's inner magnetosphere during substorms, and their spatiotemporal distributions in magnetic and electric fields are key to revealing the characteristics of substorm development. In this study, we perform a statistical analysis to reveal the spatial and temporal distributions of electromagnetic field fluctuations with 40–250 s periods in the inner magnetosphere at L ∼ 4–8 during substorms. We analyzed a 6‐year data set from the Arase satellite covering 2,537 substorm events, focusing on the spatiotemporal distribution of t",
-   "url": "https://doi.org/10.1029/2026ja035501",
-   "date": "2026-12-01",
-   "source": "Journal of Geophysical Research Space Physics",
-   "institutions": [
-    "Data Analysis Center for Geomagnetism and Space Magnetism, Graduate School of Science, Kyoto University",
-    "Institute for Space-Earth Environmental Research, Nagoya University",
-    "Institute of Space and Astronautical Science",
-    "Japan Aerospace Exploration Agency",
-    "Kanazawa University",
-    "Kyung Hee University"
-   ],
-   "id": "96056dbfba49338d",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "companies": [
-     "Ultra"
     ]
    }
   },
@@ -3452,30 +3200,6 @@
    }
   },
   {
-   "title": "NeuroSim: a clinically informed multi-disorder EEG simulator with personalized pattern injection and AI-driven neurological modeling",
-   "summary": "Deep learning for electroencephalography (EEG) based neurodiagnostics is constrained by the limited availability of labeled clinical recordings. Datasets covering Alzheimers disease (AD), Parkinsons disease (PD), schizophrenia (SCZ), epilepsy (EPI), and frontotemporal dementia (FTD) are scarce, demographically narrow, and heterogeneous across acquisition sites, while privacy requirements restrict data sharing. Existing EEG simulators typically address a single disorder or trade biological interpretability for statistical fidelity. This study presents NeuroSim, a simulation framework that gener",
-   "url": "https://doi.org/10.64898/2026.11.19.767788",
-   "date": "2026-11-20",
-   "source": "biorxiv",
-   "id": "a6a458ffd792316d",
-   "feed": "bioRxiv – bioengineering and synthetic biology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-04",
-   "score": 6,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "diagnostic"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
    "title": "Artificial intelligence in diabetic retinopathy: From deep learning to foundation models, clinical translation, and real-world deployment.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42906863/",
@@ -3518,6 +3242,33 @@
     ],
     "industry": [
      "port"
+    ]
+   }
+  },
+  {
+   "title": "Visualizing Deacetylation Induced Surface Defects in Scalable Top-down Isolation of Chitin Nanocrystals",
+   "summary": "Precise defect engineering of crystalline nanomaterials is a mature field in solid-state chemistry. However, extending this control to biopolymer nanocrystals isolated top-down, such as chitin and cellulose nanocrystals, has been limited by an analytical gap. Ensembleaveraged and dry-state characterization tools cannot resolve the surface structure of these soft crystals. Consequently, the relationship between chemical processing and localized lattice disruptions remains largely unmapped, although these surface features govern colloidal behavior, assembly and adhesion. These materials also nee",
+   "url": "https://doi.org/10.26434/chemrxiv.15014355/v1",
+   "date": "2026-12-18",
+   "source": "ChemRxiv",
+   "institutions": [
+    "Aalto University",
+    "Kanazawa University",
+    "Life Science Institute",
+    "University of Helsinki"
+   ],
+   "id": "b55ce9085e32075d",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-19",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "solid-state"
+    ],
+    "novelty": [
+     "scalable"
     ]
    }
   },
@@ -3586,24 +3337,84 @@
    }
   },
   {
-   "title": "Using machine learning to predict relapse following orthodontic class II treatment",
-   "summary": "Relapse after Class II malocclusion correction remains a significant clinical challenge. Traditionally, class II relapse is linked to factors such as baseline overjet, skeletal change, and interincisal angle, but evidence is inconsistent, and prediction remains difficult. Therefore, this study aims to develop a machine learning model for predicting Class II relapse to improve long-term stability. This retrospective study included 300 treated Class II patients with clinical records at baseline, debond, and 2-year post-debond follow-up. Cephalometric variables (Björk analysis), overjet/overbite,",
-   "url": "https://doi.org/10.1186/s40510-026-00659-6",
+   "title": "Evaluating day-ahead forecasts of downwelling solar irradiance from NOAA’s HRRR v4 and RRFS v1 weather prediction models: Deterministic skill, ensemble spread, and steps forward",
+   "summary": "Short-term forecasting — from minutes to days ahead — is essential for electric power grid operations. Numerical weather prediction (NWP) models form the backbone of load and renewable generation forecasts used by grid operators. One of the most used NWP models by US grid operators is the National Oceanic and Atmospheric Administration (NOAA) High Resolution Rapid Refresh (HRRR) model. However, NOAA has been developing a next generation 3-km NWP model known as the Rapid Refresh Forecast System (RRFS). There is limited information available regarding the performance of RRFS for energy applicati",
+   "url": "https://doi.org/10.1016/j.egyr.2026.110013",
    "date": "2026-12-17",
-   "source": "Progress in Orthodontics",
+   "source": "Energy Reports",
    "institutions": [
-    "Aarhus University",
-    "Aarhus University Hospital"
+    "Cooperative Institute for Research in Environmental Sciences",
+    "Electric Power Research Institute",
+    "NOAA Global Systems Laboratory",
+    "University of Oslo"
    ],
-   "id": "7ef3d09848381367",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "id": "1b57c73ba9c87d6f",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
    "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-18",
+   "domain_hint": "Energy",
+   "collected": "2026-12-19",
    "score": 5,
    "hits": {
     "tech": [
-     "machine learning"
+     "grid"
+    ],
+    "industry": [
+     "power grid"
+    ]
+   }
+  },
+  {
+   "title": "Spring divergence and autumn synchrony in nocturnal bird migration timing at three radar sites in southern Norway",
+   "summary": "Southern Norway forms an important part of the East Atlantic Flyway, connecting Fennoscandian breeding areas with migration routes across the North Sea. However, regional variation in nocturnal migration phenology remains insufficiently documented. Contrasts in climate, migration routes and species composition may produce different seasonal patterns among sites. Using weather radar data from 2020 to 2024, we quantified nocturnal bird migration phenology at three sites in southwestern, south‐central and southeastern Norway. The sites are positioned along major migration corridors and gateways f",
+   "url": "https://doi.org/10.1111/ibi.70161",
+   "date": "2026-12-17",
+   "source": "Ibis",
+   "institutions": [
+    "Norwegian Institute for Nature Research",
+    "University of Amsterdam",
+    "Utrecht University"
+   ],
+   "id": "051363cd3f074c0c",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-19",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "radar"
+    ],
+    "industry": [
+     "port"
+    ],
+    "geo": [
+     "norway"
+    ]
+   }
+  },
+  {
+   "title": "Near‐surface investigation from train‐induced surface waves using distributed acoustic sensing along railway infrastructure: The Bolstadstrandi test site, Western Norway",
+   "summary": "Characterizing the shallow shear‐wave velocity (V S) structure beneath railways provides a baseline for monitoring spatial and temporal variations of the mechanical properties of the railway foundation and may, therefore, contribute to the early identification of potentially vulnerable sections along railway networks. In this study, we repurposed an existing telecommunications fibre‐optic cable as a continuous seismic sensor along a 320‐m section of the Bergen Line, Western Norway, using distributed acoustic sensing (DAS). Train‐induced surface waves were recorded along an existing trackside c",
+   "url": "https://doi.org/10.1002/nsg.70108",
+   "date": "2026-12-17",
+   "source": "Near Surface Geophysics",
+   "institutions": [
+    "NORCE Research AS",
+    "Politecnico di Torino",
+    "University of Bergen"
+   ],
+   "id": "d75d41c496a6d030",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-19",
+   "score": 5,
+   "hits": {
+    "industry": [
+     "rail"
+    ],
+    "geo": [
+     "norway"
     ],
     "novelty": [
      "record"
@@ -4589,6 +4400,27 @@
    }
   },
   {
+   "title": "Rational Design and Machine Learning-Guided Engineering of a Hypercompact, PAM-Independent TIGR-Tas For Versatile Genome Engineering and Gene Regulation",
+   "summary": "Programmable genome engineering remains constrained by targeting restrictions, delivery constraints, and limited functional versatility. To overcome these constraints, we engineered TIGR-ParTasR, a PAM-independent DNA-targeting system consisting of a 331-amino-acid protein and a 36-nucleotide guide RNA, into a multifunctional platform for genome editing and transcriptional control. Integrating structure-guided design with machine learning-assisted evolution, we developed engineered TasR (eTasR), engineered TIGR-mediated transcriptional interference (eTIGRi), and engineered TIGR-mediated transc",
+   "url": "https://doi.org/10.64898/2026.12.02.770881",
+   "date": "2026-12-05",
+   "source": "biorxiv",
+   "id": "31087016100d81fc",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-19",
+   "score": 5,
+   "hits": {
+    "event": [
+     "regulation"
+    ],
+    "tech": [
+     "machine learning"
+    ]
+   }
+  },
+  {
    "title": "Toward Enhanced Mean Sea Surface and Marine Geoid in a Coastal Testbed in Norway",
    "summary": "We develop enhanced mean sea surface (MSS) and regional marine geoid models for the Norwegian coast. NMBU23 combines CryoSat-2 and Sentinel-3A radar altimetry with ICESat-2 laser altimetry (2010.5–2023.7). It is provided at 1-km resolution along the Norwegian coast and at 100-m resolution as NMBU23S in the Sunnmøre testbed. A two-scale remove-compute-restore procedure uses Sentinel-3A for long wavelengths and CryoSat-2 and ICESat-2 for short wavelengths. NMBU23 improves standard deviation of differences to permanent tide gauges from 14.3 to 9.4 cm. ICESat-2 increases coverage in complex coasta",
    "url": "https://doi.org/10.1080/01490419.2026.2764091",
@@ -4640,48 +4472,6 @@
    }
   },
   {
-   "title": "A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.06025v1",
-   "date": "2026-12-03",
-   "source": "",
-   "id": "f7db9c4f55ba5226",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-04",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "llm"
-    ]
-   }
-  },
-  {
-   "title": "Quantum computer simulation of critical mean-field systems: Third-order exceptional point and Kibble-Zurek mechanism",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.05713v1",
-   "date": "2026-12-03",
-   "source": "",
-   "id": "55e64e1e258a5443",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-04",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "quantum"
-    ]
-   }
-  },
-  {
    "title": "Do satellite embeddings improve population estimation in deprived urban areas? A survey-informed evaluation across three cities",
    "summary": "Reliable small-area population estimates remain difficult in deprived urban areas (DUAs), where global gridded products can diverge substantially from local population conditions. We evaluate how different representations of the urban environment predict survey-informed bottom-up population estimates for DUAs in Nairobi, Lagos, and Buenos Aires. Eleven predictor representations combining Google Open Buildings footprint statistics, 2D morphometrics, 2.5D building height and volume, and AlphaEarth and TESSERA embeddings were evaluated using four regressors under nested spatial cross-validation a",
    "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-581-2026",
@@ -4729,90 +4519,6 @@
     ],
     "industry": [
      "port"
-    ]
-   }
-  },
-  {
-   "title": "Drone-based aeromagnetic survey of Kodal, Norway: Efficiently mapping mineral deposits",
-   "summary": "The Kodal deposit, located in the Permian Oslo Rift of southern Norway, hosts Fe-Ti-P mineralization with apatite and magnetite as the main ore minerals. In addition to phosphorus, an essential nutrient used extensively in the fertilizer industry, apatite contains rare earth elements (REEs), critical raw materials used in manufacturing permanent magnets. The deposit represents a possible source of fertilizer components and critical raw materials as defined by the European Union. The presence of magnetite within the ore body generates a distinct magnetic signature relative to the surrounding mo",
-   "url": "https://doi.org/10.1190/geo-2025-0545",
-   "date": "2026-12-02",
-   "source": "Geophysics",
-   "institutions": [
-    "Geological Survey of Norway",
-    "NTNU Samfunnsforskning"
-   ],
-   "id": "9f790fd2bee769dd",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-04",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "drone"
-    ],
-    "geo": [
-     "norway"
-    ]
-   }
-  },
-  {
-   "title": "The Latvian Version of the Glasgow Benefit Inventory with Five Factors (GBI-5F): Cross-Cultural Adaptation and Preliminary Psychometric Evaluation",
-   "summary": "Background/Objectives: The Glasgow Benefit Inventory with Five Factors (GBI-5F) is a 15-item post-intervention patient-reported outcome measure comprising five domains. This study aimed to cross-culturally adapt the GBI-5F into Latvian and preliminarily evaluate its psychometric properties. Methods: The adaptation included forward translation, reconciliation, back-translation, expert review, face validity and comprehensibility assessment, and pilot testing. Nine experts evaluated linguistic comprehensibility and consistency with the intended meaning of the original items; face validity was ass",
-   "url": "https://doi.org/10.3390/healthcare14234174",
-   "date": "2026-12-02",
-   "source": "Healthcare",
-   "institutions": [
-    "Daugavpils University",
-    "Istituti Clinici Scientifici Maugeri",
-    "Latvia University of Life Sciences and Technologies",
-    "Riga Stradiņš University",
-    "Stockholm School of Economics in Riga",
-    "Uppsala University"
-   ],
-   "id": "63cb42e4483143f1",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-04",
-   "score": 5,
-   "hits": {
-    "industry": [
-     "port"
-    ],
-    "geo": [
-     "latvia"
-    ],
-    "novelty": [
-     "pilot"
-    ]
-   }
-  },
-  {
-   "title": "Phase-center correction for VLBI observations of the ESA Genesis satellite",
-   "summary": "Precise realizations of terrestrial reference frames depend on well-defined ties between all contributing global space-geodetic observing techniques. The ESA Genesis satellite mission is planned to be launched in 2028 with the aim of improving the ties between GNSS, SLR, DORIS, and VLBI by co-locating these techniques in space. Of critical importance for the mission is the calibration of the instruments on the satellite with 1 mm or better accuracy. For VLBI observations, four frequency bands have been allocated in the radio spectrum. It is planned to emit these signals by a yet to be specifie",
-   "url": "https://doi.org/10.1186/s40623-026-02594-6",
-   "date": "2026-12-02",
-   "source": "Earth Planets and Space",
-   "institutions": [
-    "Astronomy and Space",
-    "Chalmers University of Technology",
-    "Federal Agency for Cartography and Geodesy",
-    "TU Wien"
-   ],
-   "id": "a5b46560de23a64d",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-04",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "satellite"
-    ],
-    "industry": [
-     "esa"
     ]
    }
   },
@@ -4990,27 +4696,6 @@
    }
   },
   {
-   "title": "Design of Screening Cardiometabolic Opportunities Using Transformative Echocardiography Artificial Intelligence (SCOUT-Echo-AI).",
-   "summary": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42896779/",
-   "date": "2027-02-01",
-   "source": "American heart journal",
-   "id": "617a40fd35bdbc9e",
-   "feed": "PubMed – AI diagnostics and imaging",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-04",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "artificial intelligence"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
    "title": "Rapid room-temperature fabrication of a robust and self-healing conductive hydrogel via lignin-Ag/Fe(3+) dual catalysis for wearable sensors.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43072684/",
@@ -5050,6 +4735,85 @@
     ],
     "novelty": [
      "pilot"
+    ]
+   }
+  },
+  {
+   "title": "Cardiovascular safety of combined androgen blockade vs. androgen deprivation therapy alone in Japanese acute-care hospitals: a multicentre cohort study",
+   "summary": "Background Combined androgen blockade (CAB), the addition of a first-generation antiandrogen to androgen deprivation therapy (ADT), remains widely used in Japan, but its cardiovascular safety at the population level is poorly documented. Methods We conducted a retrospective cohort study using the Medical Data Vision hospital-based administrative database (2010–2024). Men with prostate cancer who started castration were classified into four groups: ADT alone, ADT plus antiandrogen, surgical castration, or medical plus surgical castration. The primary outcome was a four-point major adverse cardi",
+   "url": "https://doi.org/10.3389/fcvm.2026.2010533",
+   "date": "2026-12-18",
+   "source": "Frontiers in Cardiovascular Medicine",
+   "institutions": [
+    "Ferring Pharmaceuticals (Denmark)"
+   ],
+   "id": "29fbf83008d4817f",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-19",
+   "score": 4,
+   "hits": {
+    "industry": [
+     "hospital"
+    ],
+    "geo": [
+     "japan"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "Right variability, wrong trend: satellite constraints on systematic biases in Antarctic surface mass balance simulated by polar regional climate models",
+   "summary": "Earth Observation (EO) data has long been used to assess ice sheet stability and hence impacts on sea level rise in the satellite era. However, for periods outside of the satellite era, climate and ice sheet models are required to make projections. Here, we use a combination of EO datasets to evaluate the performance of five high resolution regional climate models (RCMs) and the ERA5 reanalysis product over the Antarctic ice sheet at the present day. We use datasets of surface elevation change (SEC), and gravimetric mass balance (GMB) and solid ice discharge estimates over the grounding line a",
+   "url": "https://doi.org/10.5194/egusphere-2026-7567",
+   "date": "2026-12-18",
+   "source": "",
+   "institutions": [
+    "Aarhus University",
+    "British Antarctic Survey",
+    "Centre for Polar Observation and Modelling",
+    "DTU Space",
+    "Danish Meteorological Institute",
+    "Northumbria University"
+   ],
+   "id": "9c27c8215ac7ab5a",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-19",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "satellite",
+     "earth observation"
+    ]
+   }
+  },
+  {
+   "title": "A statistical survey of the winter dayside polar ionosphere on open and closed field lines observed by the EISCAT Svalbard Radar",
+   "summary": "The EISCAT Svalbard radar is well situated for observations of the dayside auroral ionosphere, both along open and closed geomagnetic field lines. Since its first light, a large and valuable data set covering more than 20 years has been built. Such observations are beneficial as stand-alone observations of phenomena related to the coupling between the solar wind, magnetosphere, and the ionosphere, as supplements to measurements from other ground-based or in-situ instrumentation, for deriving ionospheric quantities such as conductivities and for building ionospheric models. In this paper, we pr",
+   "url": "https://doi.org/10.5194/egusphere-2026-7926",
+   "date": "2026-12-18",
+   "source": "",
+   "institutions": [
+    "Swedish Institute of Space Physics",
+    "UiT The Arctic University of Norway"
+   ],
+   "id": "be8bcf3caebdc904",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-19",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "radar"
+    ],
+    "novelty": [
+     "first"
     ]
    }
   },
@@ -5234,6 +4998,54 @@
     ],
     "industry": [
      "nato"
+    ]
+   }
+  },
+  {
+   "title": "A hybrid scheduling model for hydropower, solar, wind, and battery energy storage systems",
+   "summary": "This article presents a hybrid scheduling model that extends short-term operational hydropower optimization to explicitly include floating solar power generation, wind power, battery energy storage, and state‑dependent reservoir evaporation. The method is implemented within an established hydro‑dominated scheduling tool and formulated as a mixed‑integer linear programming problem. A key methodological element is representing reservoir evaporation as a state‑dependent process that varies with both meteorological conditions and operational water levels. To incorporate this dependency without int",
+   "url": "https://doi.org/10.1016/j.mex.2026.104319",
+   "date": "2026-12-17",
+   "source": "MethodsX",
+   "institutions": [
+    "SINTEF Energy Research"
+   ],
+   "id": "991824b90b884b10",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-19",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "battery",
+     "energy storage"
+    ]
+   }
+  },
+  {
+   "title": "Dolphins Over the West Florida Shelf: Ranging, Habitat Use, and Dive Patterns",
+   "summary": "To address data gaps for dolphin ranging, diving, and habitat use over the West Florida Shelf, we deployed satellite‐linked tags on 23 dolphins. Fifteen were tagged during catch‐and‐release health assessments: five common bottlenose (Tursiops truncatus), nine Atlantic spotted (Stenella frontalis), and one rough‐toothed (Steno bredanensis). Eight more spotted dolphins were tagged remotely via a pole‐mounted tag attachment device. Ranges of spotted and bottlenose dolphins overlapped and were concentrated largely offshore of Tampa Bay—Charlotte Harbor. Spotted dolphins used habitats 25–146 km off",
+   "url": "https://doi.org/10.1111/mms.70304",
+   "date": "2026-12-17",
+   "source": "Marine Mammal Science",
+   "institutions": [
+    "Aarhus University",
+    "Brookfield Zoo Chicago",
+    "Cascadia Research Collective",
+    "Florida International University",
+    "Linköping University",
+    "Mote Marine Laboratory"
+   ],
+   "id": "e3b3c61b58003cc0",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-19",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "satellite"
     ]
    }
   },
@@ -6544,6 +6356,24 @@
    }
   },
   {
+   "title": "Systematic 360-fold downsizing of a 20-Mb chromosomal locus in human cells",
+   "summary": "Genome downsizing offers a powerful strategy to decipher genetic redundancy and advance rational cell engineering, yet scaling this approach to the human genome has remained challenging due to its sheer size, vast non-coding landscape, and regulatory complexity. Here we established a systematic framework for megabase-scale genome downsizing to achieve a 360-fold reduction of a 20-megabase (20-Mb) locus containing 109 protein-coding genes on the hemizygous chromosome X in human HCT116 cells. Our newly developed Dynamic Evaluation of Genome Essentiality for Cell Survival (DEGES) assay identified",
+   "url": "https://doi.org/10.64898/2026.12.04.770914",
+   "date": "2026-12-05",
+   "source": "biorxiv",
+   "id": "4cc5267617e8517b",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-19",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "Systematic"
+    ]
+   }
+  },
+  {
    "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.07933v1",
@@ -6666,48 +6496,6 @@
     ],
     "industry": [
      "port"
-    ]
-   }
-  },
-  {
-   "title": "GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.05237v1",
-   "date": "2026-12-03",
-   "source": "",
-   "id": "17a361d5e78e2c26",
-   "feed": "arXiv Computer Vision",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-04",
-   "score": 4,
-   "hits": {
-    "event": [
-     "prototype"
-    ],
-    "novelty": [
-     "prototype"
-    ]
-   }
-  },
-  {
-   "title": "Robust Site-Specific Learning for Cellular Positioning Using Digital Twins",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.04913v1",
-   "date": "2026-12-03",
-   "source": "",
-   "id": "65043de986d583b6",
-   "feed": "arXiv Signal Processing (radar, 6G)",
-   "kind": "research",
-   "domain_hint": "Connectivity",
-   "collected": "2026-12-04",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "digital twin"
-    ],
-    "industry": [
-     "bus"
     ]
    }
   },

@@ -1,7 +1,39 @@
 {
- "generated": "2026-12-19T09:59+00:00",
+ "generated": "2026-12-20T10:04+00:00",
  "count": 200,
  "items": [
+  {
+   "title": "[Korean Startup Weekly News #149] DeepX Draws Eximbank Money, Olix Takes USD 34M and Seoul Gets Its First Driverless Robotaxi - Wowtale",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WX1JqR1RKcnR1b05scmI4RVd1MGFhaTRTQ05aTDhhbmZrQlpLQU5yU2pZeFhKYkFseHowSTgwcFltQ3lqd1pRanFtNzE4QzdTczh3?oc=5",
+   "date": "2026-12-20",
+   "source": "Wowtale",
+   "id": "0e120214f05603ae",
+   "feed": "Google News: autonomous trucking OR robotaxi",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 9,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "robot",
+     "robotaxi"
+    ],
+    "industry": [
+     "bank"
+    ],
+    "geo": [
+     "korea"
+    ],
+    "companies": [
+     "DeepX",
+     "Olix"
+    ]
+   }
+  },
   {
    "title": "Anthropic, UK firm extend device standard to factory robotics - Interesting Engineering",
    "summary": "",
@@ -259,6 +291,34 @@
     ],
     "companies": [
      "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver - TIKR.com",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2QySThTWFk2U1ZyRm5ZWmd1VkJxVWNaS0p1WEVrQTdkWEFiLU56emdhd3BoX1p3c1NrUUpLSHR4aExva2VLblRHLW84NGgwSFkxRVltS1d6ZWdUMlNJcUliTHpYXzJrNXFJWlBNaTdOS1ZBdkpLY2MyNmx5YWM1bklGVXhxWlZaNW1KaG1WcnhfM014YVZ5MWNNeTRvRXB6cnViYUdwS3VSYWRQaE5wREJHR09VMlB4OVZ6Vzk1ajZiWHZDTGZv?oc=5",
+   "date": "2026-12-17",
+   "source": "TIKR.com",
+   "id": "51f7ee7dc838e90a",
+   "feed": "Google News: humanoid robot factory",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 8,
+   "hits": {
+    "event": [
+     "ban",
+     "bankrupt"
+    ],
+    "tech": [
+     "robot"
+    ],
+    "industry": [
+     "bank"
+    ],
+    "companies": [
+     "Tesla"
     ]
    }
   },
@@ -685,34 +745,6 @@
    }
   },
   {
-   "title": "Tesla Robotaxi Launches Driverless Rides in Miami With $5 Fare - Auto India Daily",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EQ29uY2N0bDJyY0VSeXBxNU84SDZwOEtQc04wVEFNUWJqeGZEd2RIcGtzSU40UzVvRU9zZHV1NmxMVVdOX19yWXY5MHgxSTBzdjduU1BnS3A5aWRxVTBHajExX0Y0MjhvTXl4SFAyUklxdGdpNWF2aXh0bzFYdw?oc=5",
-   "date": "2026-12-13",
-   "source": "Auto India Daily",
-   "id": "19b212b13df05028",
-   "feed": "Google News: autonomous trucking OR robotaxi",
-   "kind": "news",
-   "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 8,
-   "hits": {
-    "event": [
-     "launches"
-    ],
-    "tech": [
-     "robot",
-     "robotaxi"
-    ],
-    "geo": [
-     "india"
-    ],
-    "companies": [
-     "Tesla"
-    ]
-   }
-  },
-  {
    "title": "SANY Targets Europe’s Electric Truck Market with Broader Product Portfolio - Motorindia",
    "summary": "",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdTc3UXMtN3hCQUdNTnFJU0F4VUtJbGZlSEkxekJWcGtId21OTkRXeG1ZNWUzOGxLWjFuMkx3QmpRdVRhYjNDejlCODVjZTBHcmhqZWE0UVJ2c3JULXFvNnJjclE4V1dEai1PSHltQUttOFdDU24ya3hYX0FFZkFfWHpXbzZ1Ulg4STFnc3pJclR5dmttMHNsbUVtd3U5T1NoNktoODE0X2liUQ?oc=5",
@@ -737,6 +769,56 @@
     ],
     "companies": [
      "SANY"
+    ]
+   }
+  },
+  {
+   "title": "Uber Shares Break Record Nine-Day Losing Streak as Robotaxi Competition Raises Market Share Fears - Tekedia",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbTBIb2cybjlVYzZuY1F1a2hXWEhQRzJnZ1BXMTMxb01RUHNoWkozVzRyR3JPcXhkV2ZTYXp3NEtfUUttemhSQ2F2Y2dxUmFXOW4xVGVFZk0wSkJYc1RyWWVUclowOTVvZTRMNTRYODBXNWNMWDFfcE9kMHNiVWNEa0lvcjlLRVhBNnIzVkVvUElqd21GcWl0ZHUtTWxZZ284VUJiMnA1WFNnSEs1RHNkVy11Nk1MYS13T2h4SFpRMA?oc=5",
+   "date": "2026-12-18",
+   "source": "Tekedia",
+   "id": "11ef6165f07273c7",
+   "feed": "Google News: autonomous trucking OR robotaxi",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 7,
+   "hits": {
+    "event": [
+     "raises"
+    ],
+    "tech": [
+     "robot",
+     "robotaxi"
+    ],
+    "companies": [
+     "Uber"
+    ]
+   }
+  },
+  {
+   "title": "IL Deploys Humanoid Robot to Stack Auto Parts, Expands Physical AI - Seoul Economic Daily",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmxqMkJJVDJpOWJ3TnNpU09KTm5JanFpaDd2cDdwOTY2Rm9nODlTdF92REgxbE9zTlhLOXJ0RlpFRkUzNnBPMXZMSjJXY1F4VFVVRFJXNVBydERtWGZSYnkyYWVJYWUtam1mcWVxSUZlcG9vSXdKTWVIaXV3LW15aFlja01YeUpOZXBJQ0JlTktvbExwUG5BVzk0bi0?oc=5",
+   "date": "2026-12-18",
+   "source": "Seoul Economic Daily",
+   "id": "65d7cb644ef53de6",
+   "feed": "Google News: humanoid robot factory",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 7,
+   "hits": {
+    "event": [
+     "deploys"
+    ],
+    "tech": [
+     "robot",
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
     ]
    }
   },
@@ -861,6 +943,57 @@
     ],
     "companies": [
      "Samsung SDI"
+    ]
+   }
+  },
+  {
+   "title": "Tesla Blocks Robotaxi Service After Texas Cybercab Crash - Peradaban.id",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tNlRSSmoyOGxpd1RlUm40U0JXZGhndklCWU5DSGFYWVJlTnRXMXROcUNfVUMtTkZFWEZBRTQ2S1hVbEhGdUNaYXVFQzE2T3VIeHlrZjV0S1lkaE8tU1RJWU1pdDljUQ?oc=5",
+   "date": "2026-12-17",
+   "source": "Peradaban.id",
+   "id": "ebb11bab272b7f2f",
+   "feed": "Google News: autonomous trucking OR robotaxi",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 7,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "robot",
+     "robotaxi"
+    ],
+    "companies": [
+     "Tesla"
+    ]
+   }
+  },
+  {
+   "title": "Agility Robotics Shares Hit Record High as Humanoid Robot Orders Top $300 Million - BigGo Finance",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdS14N01wU0E2MGJZbkhEX2dHdk1KTnpvOWJhNnJBRVhYZENLVTFSaVZaQmczUjNZTG4wcG5kMU1FSVB2MHRkSDdPSU1MTFVnNmhWaC1GRHpDc0xUdlFyN2c1TVVuaVJ4bFAwUnQzbWtDelJBQnc?oc=5",
+   "date": "2026-12-17",
+   "source": "BigGo Finance",
+   "id": "d30d07a590870d52",
+   "feed": "Google News: humanoid robot factory",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 7,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "robot",
+     "humanoid"
+    ],
+    "companies": [
+     "Agility Robotics",
+     "Humanoid"
     ]
    }
   },
@@ -1431,55 +1564,105 @@
    }
   },
   {
-   "title": "SMIC co-founder says China's chipmaking now trails TSMC by five to six years - MLQ.ai",
+   "title": "U.S. Sanctions Korean Semiconductor Distributors in Export Crackdown - 조선일보",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEpmSDlhakxIYjJiNjFDaGNfbXRmcE9Jd096SmF1RXBra0tYdDZnZ09qYUFqT0dPYkhpUmtyYTdnOF9mZTNDb002TGk0MlBWdmtMSThoOGRvZUFfdm52SUhkTE1wS3lrWTlHcUhpQmtDS3pRWVlBVUdCN0tuX2hobDN6enVBZ2FpX1BOSGw4eHBPM1l5RG12Qy00aEw?oc=5",
-   "date": "2026-12-13",
-   "source": "MLQ.ai",
-   "id": "1aa46ed7aae233ad",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXkyZmJWWmRvN1lYQ04xYVFKZFBZRG1WLWNoc3NBNjF6RjVyMUJuQkFxc3lpZW5vWHZpYzRianJtbnFFM2JTMWxLdFQtUmVRWW1fcm9aT0QwOC12MjVGT3VOaGpKOW1HTzlldDg3cEJOUzFsMVBWQ1ZzejlmdFVWLWVSNjZURzB4?oc=5",
+   "date": "2026-12-20",
+   "source": "조선일보",
+   "id": "edb62a1cb648bcb4",
    "feed": "Google News: \"export controls\" OR sanctions semiconductors",
    "kind": "news",
    "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 7,
+   "collected": "2026-12-20",
+   "score": 6,
    "hits": {
+    "event": [
+     "sanction"
+    ],
     "tech": [
-     "chip"
+     "semiconductor"
     ],
     "industry": [
-     "rail"
+     "port"
     ],
     "geo": [
-     "china"
-    ],
-    "companies": [
-     "TSMC"
+     "korea"
     ]
    }
   },
   {
-   "title": "Rivian Unveils Uber-Exclusive Robotaxi as Elon Musk Promotes a Future of Universal Epic Income - Tekedia",
+   "title": "Solid Power to Invest 800 Billion Won in South Korea All-Solid-State Battery Hub - 매일경제",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQallhb2pWdXYwQW1uakR3NXhXWlBVMUdDTFNidUgySU1EZnVlV3NfOWRERjBQNjQzZTg2cWpoT2ktSEs5eHBxVjhrUGUtNTFwQXhFdWxiSVl3azRpd3JHNjRpWVZ2QU5xUERyYmtTOTB2VFFUNm5EREt2TkV0bWxndlZ3cU5GbzVXZV8yc05aQl9Eeko2dVRDRUZWN2JhMmxzS093UXQtRUNaMFhsRGlrWHZZT0xfU3ltOGdF?oc=5",
-   "date": "2026-12-13",
-   "source": "Tekedia",
-   "id": "df27410221869825",
-   "feed": "Google News: autonomous trucking OR robotaxi",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE53cGhUWW5EMW0zZzhCU2YzQzVPZ0lSSWR3aWRlWGZMYzlDaW0wTWdOQVV1NkF3cGxhWHV3UFFRZDI5d1BCWU9faEdONTdocV9uN1VR?oc=5",
+   "date": "2026-12-20",
+   "source": "매일경제",
+   "id": "a984fd592f3a1ca5",
+   "feed": "Google News: \"solid-state battery\"",
    "kind": "news",
    "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 7,
+   "collected": "2026-12-20",
+   "score": 6,
    "hits": {
-    "event": [
-     "unveils"
-    ],
     "tech": [
-     "robot",
-     "robotaxi"
+     "battery",
+     "solid-state"
+    ],
+    "geo": [
+     "korea"
     ],
     "companies": [
-     "Rivian",
-     "Uber"
+     "Solid Power"
+    ]
+   }
+  },
+  {
+   "title": "Solid Power CEO Plans Up to 800 Billion Won for South Korea Battery Hub - 매일경제",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wMF9nTHVtODVSNTduNm9XZVNmcWVIZXBIQkxQZTZVWTViWXoyVkJhUkFMNjJ1Z3Z0OTV0ODlhd2dhQWJUWXdGcU9CX1BZSGY2enEw?oc=5",
+   "date": "2026-12-20",
+   "source": "매일경제",
+   "id": "7ccbd4a661740ff1",
+   "feed": "Google News: \"solid-state battery\"",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "battery"
+    ],
+    "geo": [
+     "korea"
+    ],
+    "companies": [
+     "Solid Power"
+    ]
+   }
+  },
+  {
+   "title": "US Intensifies AI Chip Export Controls as China Smuggling Allegations Raise National Security Concerns - BBN Times",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdWdiRUdIckVBQjBwcENNZTNJem9INU9kRHlUc3FnU0U3eWs4QmduNlZjbnFQNGRzMWFtbTNZZnRRVTRnZFdNT21ZMEFtc3M0dHp4N0F6UXVXelJTbjVBMFBuVjZIanRRYkx1YUJNS21rdnlXTnVkbHJzbTRoaVNPVW9zUVJsaXZqbmJfLWNqM19GV1Z1eDNWaEVzN2U5Nm9CNGdwUlRZaENaVkVxR09LVVdGWkJtY3lVVk8tSEN0QUdERmY4Yk9IZ3hSWWFZQUw5RElXUi1BOHNJQQ?oc=5",
+   "date": "2026-12-19",
+   "source": "BBN Times",
+   "id": "d4f736b8e8d18d6e",
+   "feed": "Google News: \"export controls\" OR sanctions semiconductors",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 6,
+   "hits": {
+    "event": [
+     "export control"
+    ],
+    "tech": [
+     "chip"
+    ],
+    "industry": [
+     "port"
+    ],
+    "geo": [
+     "china"
     ]
    }
   },
@@ -1505,6 +1688,30 @@
     ],
     "companies": [
      "Tesla"
+    ]
+   }
+  },
+  {
+   "title": "What Could Brazil Export Curbs Mean For USA Rare Earth (USAR)? - Webull",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VbDl3aWttR0JxQ1FvU2FZeE5rNTV0SWtLdHpoaGRhajl0ektIWi11UjRiaFhldjF3NnJTdDc3UUlxcXNJeVZ2a1ZXU2lSdGE0N3c5ZHpiRG4?oc=5",
+   "date": "2026-12-18",
+   "source": "Webull",
+   "id": "00e79c1bc16ff1d7",
+   "feed": "Google News: \"rare earth\" OR \"critical minerals\" export",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "rare earth"
+    ],
+    "industry": [
+     "port"
+    ],
+    "companies": [
+     "USA Rare Earth"
     ]
    }
   },
@@ -1965,6 +2172,58 @@
     ],
     "geo": [
      "eu "
+    ]
+   }
+  },
+  {
+   "title": "Industry Insights: Boston Dynamics Stretch Scales in Autonomous Truck Unloading - A3 Association for Advancing Automation",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmU4dmJEekVKZVFNVldoQUFsZUhlOC1seWh0enFJa3AtdENlcy10aGFPNXpYS0N6UWRIYjdlQnNLN3BCOGE2THA0QksxbG0tQTdfTjRUU3JJOGxaVWtSZVhtU092WnRmTmNZTmEzdTZxVTgxb1FyTHhoMEMtaE1KdnBUemhZYkFkMXNMZTVtRWFaVFVDdTJsVVNzdEFqWTNGVU5pNF9DX1RKRjh3d3dOanZqeFBMUDB1RGc?oc=5",
+   "date": "2026-12-17",
+   "source": "A3 Association for Advancing Automation",
+   "id": "0aefffc52e79e079",
+   "feed": "Google News: autonomous trucking OR robotaxi",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "autonomous"
+    ],
+    "industry": [
+     "truck"
+    ],
+    "companies": [
+     "Boston Dynamics"
+    ]
+   }
+  },
+  {
+   "title": "MUFG, SMBC and Mizuho to become Japan's first bank-registered stablecoin dealers, report says - Cryptopolitan",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lQjVyVENVQ0xmZXNXbTJSU2hoa096TUVwVHQ2T2JMYWJkdHRld1Ywang5RUw4bnZLaDlRWW9NRDR0blFoV29qbjE0cnQ1WVBTNGVaQmJLZC0yWWJLM0k3dGNlYlpPSGtaMERtOWswMDNFNUVSb3phM1ozam4?oc=5",
+   "date": "2026-12-17",
+   "source": "Cryptopolitan",
+   "id": "b277fdf6fc34402a",
+   "feed": "Google News: \"digital euro\" OR stablecoin regulation",
+   "kind": "news",
+   "domain_hint": "",
+   "collected": "2026-12-20",
+   "score": 6,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "stablecoin"
+    ],
+    "industry": [
+     "port",
+     "bank"
+    ],
+    "geo": [
+     "japan"
     ]
    }
   },
@@ -4749,26 +5008,24 @@
    }
   },
   {
-   "title": "Greer defends tighter U.S. chip export controls despite China’s retaliation threats - TradingView",
+   "title": "China is developing 100 standards for humanoid robots. - Vietnam.vn",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTTY3WnVHNGlfNFp6ekczT3R0SXk0Zk50VURwSzltazRfNDNvMUFYeEEzdlRnTjFRaTdGVUNIQ1FyYmZHN09UdUJSQjdYanBTZlJWS3IyZEFqaHdxZWpNRl9DOWhpYWxWcGc1eVZTaW81b241cG5YY3NweTM4MGo3cWxCcjhJVFplUzd0VXZoVXhqZ0VMZjRDaTFNZ2t1bFBHR1pjdGhKMTJlWmxQUDZpSnRoRW1hd0s2MTlXR3pzT1ZkTkZ2bFdvaXdhYm9ySHJMSUt0Tk5OX1NBLVJLLVE?oc=5",
-   "date": "2026-12-13",
-   "source": "TradingView",
-   "id": "50cfc0f0dac4363e",
-   "feed": "Google News: \"export controls\" OR sanctions semiconductors",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWFsYTdxSk1BMWlFRG92elVSdHkzamdRWVJXaUZGV3l5SHhqYmpZeU1xS0UxeHN1RFZMRUxIN2JHdXpWZ0VnTmRXQ2k3WGZCdmtvdkR4OElFQzZjY0o3WlBVTHo3eC1XcnI1aTBzR1ZBaVRVdUxGYXo2OVB0bVhmUVhNTQ?oc=5",
+   "date": "2026-12-20",
+   "source": "Vietnam.vn",
+   "id": "5a5a87dfaf06ef53",
+   "feed": "Google News: humanoid robot factory",
    "kind": "news",
    "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
+   "collected": "2026-12-20",
+   "score": 5,
    "hits": {
     "event": [
-     "export control"
+     "standard"
     ],
     "tech": [
-     "chip"
-    ],
-    "industry": [
-     "port"
+     "robot",
+     "humanoid"
     ],
     "geo": [
      "china"
@@ -4776,158 +5033,70 @@
    }
   },
   {
-   "title": "US Tightens Export Controls on Quantum Computing Technology - KarloBag.eu",
+   "title": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTU1lcy10MWxab3RRM3NXT2pHTi0wcjFpNnJNbkc1WUszU1F1MnJEaFNSaEF5VnVhUWNaTmhDRHZIOUxkcmwyVXFNRi1sQld5RXZ0bEdaNHA3MU5WZUdjWUwtbEVmczQySGlIRW9wZU51dnhiSjJhVllmbVlEZ3F1ZmVZUDNGX0o4S281VlBGZmMzamdiS1g4SE9EY0hQZndQM1VNM0NkeDJOY2NXRXEtaHNTUk9reFByVk1Qa1F3?oc=5",
-   "date": "2026-12-13",
-   "source": "KarloBag.eu",
-   "id": "5c684d9138dab6d6",
+   "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/",
+   "date": "2026-12-19",
+   "source": "",
+   "id": "32cfaa1ae95c369d",
+   "feed": "Electrek",
+   "kind": "news",
+   "domain_hint": "Energy",
+   "collected": "2026-12-20",
+   "score": 5,
+   "hits": {
+    "event": [
+     "deploys",
+     "first ever"
+    ],
+    "tech": [
+     "battery"
+    ],
+    "industry": [
+     "bus"
+    ]
+   }
+  },
+  {
+   "title": "Taiwan to probe firms sanctioned by US over chip diversion - The Edge Singapore",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlRPOE84V2dwb0tBSk1IRFZIajFPcDlHTVhNOFBSRlY5Tm1Ka2N1bXhnemNqRFFXZlZtWlA0dWdPTEVUYmVzcnZ0dXNLcnpuaXJMWURDNm1kc0VBV2VER19NbE1SVnM5amFmVXZMVzNlMmp3a3FSMnlRMU9DWVZCWG04SXd4dWJpVzFoVE9EamZsUW04OWRZc3VteUJnUnNKLW8ydGhzSQ?oc=5",
+   "date": "2026-12-19",
+   "source": "The Edge Singapore",
+   "id": "7c453a1530ab4e02",
    "feed": "Google News: \"export controls\" OR sanctions semiconductors",
    "kind": "news",
    "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
+   "collected": "2026-12-20",
+   "score": 5,
    "hits": {
     "event": [
-     "export control"
+     "sanction"
     ],
     "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "port"
+     "chip"
     ],
     "geo": [
-     "eu "
+     "taiwan"
     ]
    }
   },
   {
-   "title": "India-Canada CEPA opens avenues for wider cooperation in critical minerals - Business Standard",
+   "title": "Tesla Stock Jumps Nearly 5% as Robotaxi Plans Gain Momentum: Can TSLA Cross $400? - TradingView",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaGtFSDZsd0xCVXdDTnBVWnU3RzZTNGRSdlQyOWtEaFpxekhSOTRzRF9tem10eDMwSFFBVENCQnh3RGp1VVRnejFsSFh1UjNVcC1JckRoRlFnMUhUR2pZRmtxZThvYlJmbUJvMGcyR0hyRGd5cFQwZ0FXbFV4Sl8tR2Vac185dTdDOXRwNnd3TmtnLVJZY0lQR296NF81RjdkU0szUXlaOWd2TmZxdG0weG9kR0M2dlVoekhYU05UVHktZHUtaXU0SVF5c3hjX2RES3QxR2pGMETSAd4BQVVfeXFMTVdYVkVxTGJZLTNzMHY2TzFtN1RYNm9aSFRGSGVWLUItQjdwSUFYRFNYSEVlQlV6RjQ0am1vV29LSmYyX1dfYjkzd3NMN19zeTNsT2FrZVZvd2JtZ1laLTRhdXFfejVfNnU3MF9PbjZvQzZmblRueDhJNWdiNGlEQVl3SW1vZDFZNExUYkFGRkhQUWI1eHluSWhuWGFxVWlVVzRYTUNZcEhPWFBIUHJQRVhVR2lVbEhES2QzNlJSTG95cXFmRVlheEkySVhjS1ltQ1RjbW50Vk9YWEhycFJR?oc=5",
-   "date": "2026-12-13",
-   "source": "Business Standard",
-   "id": "720c1214e550ec88",
-   "feed": "Google News: \"rare earth\" OR \"critical minerals\" export",
-   "kind": "news",
-   "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
-   "hits": {
-    "event": [
-     "standard"
-    ],
-    "tech": [
-     "critical mineral"
-    ],
-    "industry": [
-     "bus"
-    ],
-    "geo": [
-     "india"
-    ]
-   }
-  },
-  {
-   "title": "Elbit Systems Sells UK Drone Engine Factory - Israel Defense",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iZnpqWGhsaFdkcUxhalpGTXZiZF9MUEhLbWVWX2pxd19lbHBKaFN2RmRzYjFIbDRvOV9rZmNxNUJMclQybmhHLUIzcTdPWUxaWWRNbm9scXk?oc=5",
-   "date": "2026-12-13",
-   "source": "Israel Defense",
-   "id": "dc99f47261e2a745",
-   "feed": "Google News: factory investment OR gigafactory Europe",
-   "kind": "news",
-   "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
-   "hits": {
-    "event": [
-     "factory"
-    ],
-    "tech": [
-     "drone"
-    ],
-    "industry": [
-     "factory",
-     "defense"
-    ],
-    "geo": [
-     "uk "
-    ]
-   }
-  },
-  {
-   "title": "Critical minerals, energy to anchor proposed India-Canada trade pact: CRF - Business Standard",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeV9jY1dyRFJYRFpGcWhNM0RUOVpwMXFDWTFiZ0ZlMWM2WWVJdlVta2J4aW12SmwxUVQ1LXRLcFU4TjdPTFVzbGVmNTFaYTdlZ1VKTnRIbTkzV1FBR2U4V3hFVjF4SlZfbVRyd2RwQnZyUmpBRjlFMWZXV0JqWkh3aHZHNzM1YzZDV0l5Y1d6OVhqYWE1SUg5T0NYZmk5cDZaVG9kQjBTSWhFTjVlZ3l6cWROTWQ0OU11VVp6Tk9LWF80d0g0V01IdjJPUzRodG9BQ2k3aTBR0gHbAUFVX3lxTE51Y05Ob1o2SFRyeFFhbXVXVnQzOFhLQlpqbXdhTzY2bkhvN3lObWgwV0R6WnJ3Q1lSQTdmT01HYmNxNUxpRHphTE4zOFdJN2FTd3kxYnlGdGdfRDV6SzZReEpTbzZnUU9vUE9FV09jaWwtWVFMZjRiMGhITVpvWTZjUWVuaGtyYjdYT2pGUFZxdlk3ZFRkZHItd1o3QVlyQnZ1U3U3UUlkYmtFWV9kWjVhWDlEM2JIb3JoSFU2aE9ScUNGYzU0VTJRb3o1ZTlzNVpVMTl0a3ZNbnktOA?oc=5",
-   "date": "2026-12-12",
-   "source": "Business Standard",
-   "id": "a983fab635c98068",
-   "feed": "Google News: \"rare earth\" OR \"critical minerals\" export",
-   "kind": "news",
-   "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
-   "hits": {
-    "event": [
-     "standard"
-    ],
-    "tech": [
-     "critical mineral"
-    ],
-    "industry": [
-     "bus"
-    ],
-    "geo": [
-     "india"
-    ]
-   }
-  },
-  {
-   "title": "Nevada Transportation Authority Approves Up to 1,000 Uber Robotaxis Statewide as Las Vegas Drivers Voice Concerns - Nevada Globe",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOTc5OE9VbVdwWDc0SGNEYkpCeHE1UVlNYzVVVVRiQy1FRWpaTnVJV0J3Rzk1VXgtUldVRU4tUFJzeGJmLTV6MFk2aGZqdW4yaURNb0pzUkVZNkdSaXB0dUF1c0swbFZZUUV0NnBtbUlWV3VzYjhWUl9lTVRDYWowMDZhLU5pOUY1NFNIekFPeUJTMUl5akJSVmJRUlEtUTkxMjJtX0ZsVmxJcVFCOFJCZTFsN3lGV1dFcVhhbDdNTmVpWWlidGY1Qi1NckhhWjQySmJLY1FaOWlrSWdTNHBNOTFVRQ?oc=5",
-   "date": "2026-12-12",
-   "source": "Nevada Globe",
-   "id": "b66bdb3808f153e9",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSGpqWUtRZmJwQW5hMDk1SmlFYnpkM2dscFF1X2lpcURZWFlCblF5VzFEZmk5MnY3OEhJYnZBWXlJcWx3ZHQwMzhHMTk3ZVlVSFowNzh1TFJBWXhEazhva3JKcHpldGk4ZGxxdDhZRmxyN3F1TUZqbE1JMFJ2SUFOMkY5N1ZaUmJWZlcwZXZGemdVU25HUEZoeG0xdEVpWGtad0lTVDhWd1JtOXZGUWhvaGlhOS14NlBGNmpWOV9xNzdLUGdPRnFRRW1aWi1XQ3gxZFE?oc=5",
+   "date": "2026-12-19",
+   "source": "TradingView",
+   "id": "ba604b4de4dc9533",
    "feed": "Google News: autonomous trucking OR robotaxi",
    "kind": "news",
    "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
+   "collected": "2026-12-20",
+   "score": 5,
    "hits": {
     "tech": [
      "robot",
      "robotaxi"
-    ],
-    "industry": [
-     "port"
-    ],
-    "companies": [
-     "Uber"
-    ]
-   }
-  },
-  {
-   "title": "Volk Consulting's Ilya Movshovich Outlines Miami Business Opportunities as Tesla Launches Cybercab Rides - The Des Moines Register",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbGNpeHNFeS1KTFFpWEs1ejVuWnFBLVNkSC1BMndkUF9jODlPUGNRbmNQT1Z0R0dPMnJENDM2aGFTa2d1TWN4Y19fUElvTkJ1OGtFVkxhR1NjenJOeU9TeUlZcFJCR1VYY2xtd1BkdU1CUzdBVi1ycHpFV1laRlM0M1lJd3c4VGNSOGVxclBMOWYzYTdrQ2RnaFQ2YVI4QzNublpKSTVnVDZhMzJKYy1fZ2ZoTEQ1aFNRTXpYQ05zek1pVDNpUWdERVBJdHh6eWwyQ2tuSnBOV2xjWmtCT1lBYTNMcHZ1ZGs0YzlBMU8xMmY1V05zUkZacQ?oc=5",
-   "date": "2026-12-11",
-   "source": "The Des Moines Register",
-   "id": "ac4fc6836177501f",
-   "feed": "Google News: autonomous trucking OR robotaxi",
-   "kind": "news",
-   "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
-   "hits": {
-    "event": [
-     "launches"
-    ],
-    "industry": [
-     "bus",
-     "port"
     ],
     "companies": [
      "Tesla"
@@ -4935,52 +5104,50 @@
    }
   },
   {
-   "title": "Humanoid robots are not yet ready to replace humans in automobile manufacturing. - Vietnam.vn",
+   "title": "Toyota’s Robotics Ambitions: From Factory Floor to Commercialization - AI Insider",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeHhIWmtKcnZRRm85UjJKN3A1bmFvbURWTEotXzhBRjhsY2ZDODhVV3ZHdDZsWWVrb3BJbEhIY012dlBFaWVFUmlZbkhTaVhScHJ1b2VLZ1otdlRsZ3BlQ0xWbTJUdE1ZaE1STXJHYzc3cnV2XzFJeGFSQ3M5MXItV3dKalFld1lFSWkzd0FqMVVQQ1FH?oc=5",
-   "date": "2026-12-10",
-   "source": "Vietnam.vn",
-   "id": "709230565412f550",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmZVc0t3anp0Zi1iMjBzSGZUM1BVZjFweTF1TmY1S05nTllhb0NXMVJpNDZSQndhQmotcXZCbkVoUFBRX0d4VW9rckRKR0s2MzBnY3Bvd2VzLVc2Y2I4YTdHSkk2V2lwWkdKc20zdzVXYmdxdFhiaGNxUGVua29iNnJpSHBGYlpBTDQwWC1kMnlDSE8xSmVTSUVQQUdoY0lDZmJrdlYzOA?oc=5",
+   "date": "2026-12-19",
+   "source": "AI Insider",
+   "id": "c24b7281b74c0401",
    "feed": "Google News: humanoid robot factory",
    "kind": "news",
    "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
+   "collected": "2026-12-20",
+   "score": 5,
    "hits": {
+    "event": [
+     "factory"
+    ],
     "tech": [
-     "robot",
-     "humanoid"
+     "robot"
     ],
     "industry": [
-     "manufactur"
-    ],
-    "companies": [
-     "Humanoid"
+     "factory"
     ]
    }
   },
   {
-   "title": "Humanoid robot soldier wows China air show - Sharjah24",
+   "title": "U.S. Bank completes first stablecoin-enabled fund subscription - NewsBreak: Local News & Alerts",
    "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FNGwwYU9LN3hnTDFmcVVjWG5LRFNmU2N3RGpvb3JFWE1xWGYta1JQNHZ1T3pEUzlyMldUUExyNzB4VEtxT2pzdGVOc2xNZENldGdmdzYyQ2FvZ0o1VFE?oc=5",
-   "date": "2026-12-10",
-   "source": "Sharjah24",
-   "id": "74a03a6c6b348389",
-   "feed": "Google News: humanoid robot factory",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV2F5dzJCRzZEZGZsY1VUQ0E4cnRKU0RpRUw4SDdZTlZGa1l1TzA5QXpwUHBOUHVJSGVURUJKUXJvYlc0cFBoYWoxaHBIYW96MlYwNXN2aUpQV1hfTWVuanhrSUcyWWlJcGlVY0dNSmZXOFk1SkU1cVkwYWlQWGFrYUdmT1lXYnFoYXdUX0tvNDdaZGlYZnFsRDhPZXJpbm9xYTUyekN4UHo1V0x5YWVoYkRvNXhiSkpSWllvTnNXcWxHTi02RzJiWmZoWHlBS2t2?oc=5",
+   "date": "2026-12-19",
+   "source": "NewsBreak: Local News & Alerts",
+   "id": "b7419a40e76baa26",
+   "feed": "Google News: \"digital euro\" OR stablecoin regulation",
    "kind": "news",
    "domain_hint": "",
-   "collected": "2026-12-13",
-   "score": 6,
+   "collected": "2026-12-20",
+   "score": 5,
    "hits": {
+    "event": [
+     "ban"
+    ],
     "tech": [
-     "robot",
-     "humanoid"
+     "stablecoin"
     ],
-    "geo": [
-     "china"
-    ],
-    "companies": [
-     "Humanoid"
+    "industry": [
+     "bank"
     ]
    }
   },
@@ -5031,173 +5198,24 @@
    }
   },
   {
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "title": "MP Materials Is Down 60% and USA Rare Earth Is Down 80%. Only 1 Stock Is a Buy. - Nasdaq",
    "summary": "",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHBVUFRaOW5ZNGdBbmI1SzRGUE1QMmdPcXA3aGJDaGNINmxuc0l3cTB1TFlWZ3l0b2xJSV8zZEtmaEM5cDJMcS0xOWZtOUFrU2F0NC11ZzlrOXBIcUlRMlAzTlpKNGQ3bVJ1a0gwV1k0c0g1MW5lbGV5aXVwSUp6dUVZZ0RXVzBDbUpvSzM3alEyclhiVHhjOFVIalY?oc=5",
    "date": "2026-12-18",
-   "source": "",
-   "id": "1cb0e410a9149e9e",
-   "feed": "TechCrunch",
+   "source": "Nasdaq",
+   "id": "bd3648c1b95f1d23",
+   "feed": "Google News: \"rare earth\" OR \"critical minerals\" export",
    "kind": "news",
    "domain_hint": "",
-   "collected": "2026-12-19",
-   "score": 5,
-   "hits": {
-    "event": [
-     "launches"
-    ],
-    "companies": [
-     "Google"
-    ]
-   }
-  },
-  {
-   "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-   "summary": "",
-   "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "21db1ba266eca341",
-   "feed": "The Robot Report",
-   "kind": "news",
-   "domain_hint": "AI",
-   "collected": "2026-12-19",
-   "score": 5,
-   "hits": {
-    "event": [
-     "pilot"
-    ],
-    "companies": [
-     "Boston Dynamics"
-    ]
-   }
-  },
-  {
-   "title": "Lyten opens European battery R&D and testing center to industry",
-   "summary": "",
-   "url": "https://www.eenewseurope.com/en/lyten-opens-european-battery-rd-and-testing-center-to-industry/",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "6f43cd182080163f",
-   "feed": "eeNews Europe",
-   "kind": "news",
-   "domain_hint": "Compute",
-   "collected": "2026-12-19",
+   "collected": "2026-12-20",
    "score": 5,
    "hits": {
     "tech": [
-     "battery"
+     "rare earth"
     ],
     "companies": [
-     "Lyten"
-    ]
-   }
-  },
-  {
-   "title": "Indonesia's MettaDC partners with local real estate firm for two data center projects",
-   "summary": "",
-   "url": "https://www.datacenterdynamics.com/en/news/indonesias-mettadc-partners-with-local-real-estate-firm-for-two-data-center-projects/",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "d6180dbc5b1e9d45",
-   "feed": "Data Center Dynamics",
-   "kind": "news",
-   "domain_hint": "Compute",
-   "collected": "2026-12-19",
-   "score": 5,
-   "hits": {
-    "event": [
-     "partners with"
-    ],
-    "tech": [
-     "data center"
-    ],
-    "industry": [
-     "real estate"
-    ]
-   }
-  },
-  {
-   "title": "Deutsche Telekom to carry on with Huawei in 5G upgrade",
-   "summary": "TH_DT.png",
-   "url": "https://www.lightreading.com/5g/deutsche-telekom-to-carry-on-with-huawei-in-5g-upgrade",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "52ff2d3374a89500",
-   "feed": "Light Reading",
-   "kind": "news",
-   "domain_hint": "Connectivity",
-   "collected": "2026-12-19",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "5g"
-    ],
-    "companies": [
-     "Deutsche Telekom"
-    ]
-   }
-  },
-  {
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "summary": "",
-   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "7165643fe0f7546d",
-   "feed": "SecurityWeek",
-   "kind": "news",
-   "domain_hint": "Cybersecurity",
-   "collected": "2026-12-19",
-   "score": 5,
-   "hits": {
-    "event": [
-     "breach"
-    ],
-    "companies": [
-     "Google"
-    ]
-   }
-  },
-  {
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "summary": "",
-   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "f4db1eef7b843521",
-   "feed": "SecurityWeek",
-   "kind": "news",
-   "domain_hint": "Cybersecurity",
-   "collected": "2026-12-19",
-   "score": 5,
-   "hits": {
-    "event": [
-     "outage"
-    ],
-    "companies": [
-     "Microsoft"
-    ]
-   }
-  },
-  {
-   "title": "Dürr and UniverCell test dry coating for battery cells",
-   "summary": "",
-   "url": "https://www.electrive.com/2026/12/18/durr-and-univercell-test-dry-coating-for-battery-cells/",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "b25d415db1946dc2",
-   "feed": "electrive",
-   "kind": "news",
-   "domain_hint": "Energy",
-   "collected": "2026-12-19",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "battery"
-    ],
-    "companies": [
-     "Dürr"
+     "MP Materials",
+     "USA Rare Earth"
     ]
    }
   }

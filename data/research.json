@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T09:59+00:00",
- "count": 275,
+ "generated": "2026-12-20T10:04+00:00",
+ "count": 269,
  "items": [
   {
    "title": "$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
@@ -83,6 +83,35 @@
     ],
     "geo": [
      "finland"
+    ]
+   }
+  },
+  {
+   "title": "ScaleUWB: Ultra-Wideband Localization via Incremental Anchor Self-Calibration",
+   "summary": "Accurate anchor positions are critical for ultra-wideband (UWB) localization, yet measuring them is time-consuming and becomes impractical in the real world once the network range exceeds the coverage of surveying tools such as a total station. In this work, we present ScaleUWB, a scalable UWB localization framework that autonomously expands and calibrates its anchor network through incremental anchor discovery and online calibration without requiring surveyed anchor coordinates or auxiliary sensors. ScaleUWB consists of three parts: (1) an efficient time-division signal schedule that discover",
+   "url": "https://arxiv.org/abs/2612.26277",
+   "date": "2026-12-16",
+   "source": "arXiv",
+   "institutions": [
+    "Aalto University",
+    "Chinese University of Hong Kong, Shenzhen",
+    "Finnish Geospatial Research Institute"
+   ],
+   "id": "4e531448991aa47d",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2026-12-20",
+   "score": 8,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "companies": [
+     "Ultra"
+    ],
+    "novelty": [
+     "scalable"
     ]
    }
   },
@@ -899,6 +928,34 @@
    }
   },
   {
+   "title": "HydroWitness: Out of Band Dual Channel Cyber Physical Verification and Adaptive Hydraulic Time to Trouble for Small Drinking Water Utilities",
+   "summary": "Small community drinking water utilities serving 3,300 or fewer residents comprise 81% to 84% of U.S. community water systems yet operate without dedicated cybersecurity staff, federal AWIA Section 2013 assessment mandates, or calibrated hydraulic digital twins. HydroWitness is an open core, strictly read only cyber physical verification and hydraulic resilience system pairing an external clamp on dual channel Witness Node (zero PLC wiring) with seven deterministic SCADA consistency rules, a latching Green/Amber/Red trust engine, a SHA256 hash chained evidence log, and an adaptive 20 psi Time ",
+   "url": "https://doi.org/10.5281/zenodo.25427978",
+   "date": "2026-12-19",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "institutions": [
+    "DM-STAT (United States)",
+    "Equinor (Norway)"
+   ],
+   "id": "e4b85a036f99f86a",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-20",
+   "score": 6,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "cybersecurity"
+    ],
+    "industry": [
+     "utilities"
+    ]
+   }
+  },
+  {
    "title": "Multi-criteria evaluation of explainable AI in health research: application to pain and psychological distress in young adults",
    "summary": "Background Ensuring transparency and trustworthiness in machine learning models is essential in research. However, explanation quality remains difficult to assess due to the lack of standard evaluation practices. This study applies a unified, multi-criteria framework to systematically evaluate explanation quality across intrinsically interpretable and post-hoc explainability methods. Methods Using data from the Norwegian Students’ Health and Well-being Survey (SHoT2018; n = 34,469), three binary classification datasets were constructed representing chronic pain, psychological distress, and the",
    "url": "https://doi.org/10.1186/s12911-026-03996-y",
@@ -924,6 +981,37 @@
     ],
     "tech": [
      "machine learning"
+    ]
+   }
+  },
+  {
+   "title": "Are foundation models useful for financial distress prediction?",
+   "summary": "Foundation models show promise in finance, yet their effectiveness for predicting financial distress remains unevaluated against standard methods. Leveraging a dataset of over one million company-year records from four Visegrád Group economies (2006–2021), described by 131 ratios, to the best of our knowledge, we provide one of the first evaluations that systematically benchmarks foundation models, Llama 3.3 and TabPFN, against standard machine learning baselines. XGBoost and CatBoost generally outperform foundation models across most prediction horizons, although foundation models demonstrate",
+   "url": "https://doi.org/10.37190/ord/247024",
+   "date": "2026-12-18",
+   "source": "Badania Operacyjne i Decyzje/Operations Research and Decisions",
+   "institutions": [
+    "Opera Software (Norway)",
+    "Wrocław University of Science and Technology"
+   ],
+   "id": "0d926df2af47db0b",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-20",
+   "score": 6,
+   "hits": {
+    "event": [
+     "standard"
+    ],
+    "tech": [
+     "foundation model"
+    ],
+    "novelty": [
+     "demonstrat",
+     "first",
+     "record",
+     "outperform"
     ]
    }
   },
@@ -2846,52 +2934,6 @@
    }
   },
   {
-   "title": "How researchers are making self-driving vehicles safer in severe weather",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-vehicles-safer-severe-weather.html",
-   "date": "2026-12-04",
-   "source": "",
-   "id": "8c11a2c5aae90043",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-05",
-   "score": 6,
-   "hits": {
-    "event": [
-     "researchers"
-    ],
-    "tech": [
-     "self-driving"
-    ],
-    "industry": [
-     "vehicle"
-    ]
-   }
-  },
-  {
-   "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
-   "date": "2026-12-04",
-   "source": "",
-   "id": "a2a77fa31ba45c91",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-05",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "robot",
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
    "title": "Green bottom-up synthesis of crystalline carbon dots and their application as electrochemical performance enhancers",
    "summary": "We report a rapid, sustainable sonochemical route to carbon dots (CDs) bearing ordered, few-layer graphitic domains, synthesized from plant-derived pigments under mild, benchtop conditions. TEM, HR-TEM, XRD, XPS, FTIR, and Raman spectroscopy establish sub-3 nm particles (2.21 nm) with an ordered sp 2 core and a predominantly oxygen-functionalized surface, presenting a degree of ordering uncommon among bottom-up, green-synthesized CDs, which are typically more amorphous. Drop-cast onto low-cost paper-based screen-printed electrodes (SPEs), the CDs increased the electroactive area by 70% and the",
    "url": "https://doi.org/10.1016/j.mseb.2026.120045",
@@ -2948,33 +2990,6 @@
    }
   },
   {
-   "title": "Robot task sequencing on moving lines via sparse time-expanded networks",
-   "summary": "In the automotive industry, continuously moving assembly lines are used to increase throughput, but they lead to challenging optimization problems in task sequencing and collision-free motion planning for robotic arms. This paper proposes a novel, sparse, large-scale time-expanded network that models robot poses at task locations over discrete time steps, along with transitions between poses, allowing for billions of motions. A multi-start Variable Neighborhood Descent (VND) method with memory is developed to solve a generalized traveling salesman problem (GTSP) defined on this network. For ea",
-   "url": "https://doi.org/10.1186/s13362-026-00191-6",
-   "date": "2026-12-04",
-   "source": "Journal of Mathematics in Industry",
-   "institutions": [
-    "Fraunhofer Chalmers Research Centre for Industrial Mathematics"
-   ],
-   "id": "943806812e1a8ca1",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-06",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "robot"
-    ],
-    "industry": [
-     "automotive"
-    ],
-    "novelty": [
-     "novel"
-    ]
-   }
-  },
-  {
    "title": "A reduced-order physical digital twin of an HTST pasteurization pilot plant for industrial maintenance and control training: experimental identification and fault detection with automatic shutdown",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.07605v1",
@@ -3023,94 +3038,6 @@
     ],
     "tech": [
      "satellite"
-    ]
-   }
-  },
-  {
-   "title": "A decade late: Sweden’s missing independent balancing service provider",
-   "summary": "Swedish households hold gigawatts of flexibility in heat pumps, electric vehicles, and batteries, flexibility that would let the system absorb far more variable wind and solar. Very little of this reaches the market. The EU’s Electricity Balancing Guideline required Member States to establish an independent Balancing Service Provider (BSP) role by December 2020, so that flexibility could be sold into balancing markets without permission from the incumbent Balance Responsible Party (BRP) behind each customer. In Sweden, full implementation has now slipped to 2029. Drawing on interviews with 40 ",
-   "url": "https://doi.org/10.66506/ed.61",
-   "date": "2026-12-03",
-   "source": "Energy Demand",
-   "institutions": [
-    "Mälardalen University",
-    "Uppsala University"
-   ],
-   "id": "082fdda613eb5827",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-05",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "heat pump"
-    ],
-    "industry": [
-     "vehicle"
-    ],
-    "geo": [
-     "sweden",
-     "swedish"
-    ]
-   }
-  },
-  {
-   "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
-   "summary": "Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations. These records provide far-reaching support for Arctic science, including sea-ice decline, ecosystem vulnerability, climate response and human activities. Despite the length of current records, they are limited to coarse spatial resolutions, and our ability to investigate fine-scale variability from passive-microwave observations has only been possible since 2002. Here we use conditional generative",
-   "url": "https://arxiv.org/abs/2612.04572",
-   "date": "2026-12-02",
-   "source": "arXiv",
-   "institutions": [
-    "Norwegian Meteorological Institute",
-    "University of Oslo"
-   ],
-   "id": "b01d81b4df0bd673",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-06",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "generative ai",
-     "satellite"
-    ],
-    "industry": [
-     "port"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
-   "title": "ERA26-RES-2470 Real-world clinical profile, treatment patterns, and outcomes associated with C3G and primary IC-MPGN: insights from the UK RaDaR registry",
-   "summary": "Background and aims Complement 3 glomerulopathy (C3G) and primary immune-complex membranoproliferative glomerulonephritis (IC-MPGN) are rare kidney diseases driven by dysregulation of the complement system. Patients (pts) with C3G or primary IC-MPGN have a poor prognosis based on progressive loss of kidney function, compounded by limited efficacy of current standard of care (SoC) treatments and kidney failure in approximately 50% of pts. To better understand these unmet needs, this study aimed to describe the pt demographics, disease characteristics, treatment patterns and clinical outcomes as",
-   "url": "https://doi.org/10.1093/ndt/gfag160.036",
-   "date": "2026-12-01",
-   "source": "Nephrology Dialysis Transplantation",
-   "institutions": [
-    "Kidney Care UK",
-    "Newcastle upon Tyne Hospitals NHS Foundation Trust",
-    "Swedish Orphan Biovitrum (Sweden)",
-    "University College London"
-   ],
-   "id": "afb16f93b13171e7",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-05",
-   "score": 6,
-   "hits": {
-    "event": [
-     "regulation"
-    ],
-    "tech": [
-     "radar"
-    ],
-    "geo": [
-     "uk "
     ]
    }
   },
@@ -3418,6 +3345,35 @@
     ],
     "novelty": [
      "record"
+    ]
+   }
+  },
+  {
+   "title": "COMAP Galactic science II: Observations of spinning-dust emission at 30 GHz in the Eagle and Omega nebulae",
+   "summary": "We present observations of the Eagle (M16) and Omega (M17) nebulae with the CO Mapping Array Project (COMAP) in eight bands between 26 and 34 GHz, together with hydrogen radio recombination lines (RRLs). Combining the 4.5 arcmin COMAP continuum maps with ancillary radio-to-infrared data, we investigate spinning dust in regions dominated by free-free emission. Spinning dust accounts for about 28 per cent of the modelled 30 GHz flux density in M16 and 16 per cent in M17. The corresponding bootstrap significances are $>3.62σ$ and $2.44σ$. The spinning-dust brightness per unit dust optical depth i",
+   "url": "https://arxiv.org/abs/2612.28771",
+   "date": "2026-12-17",
+   "source": "arXiv",
+   "institutions": [
+    "California Institute of Technology",
+    "Infrared Processing and Analysis Center",
+    "Instituto de Astrofísica de Canarias",
+    "Jet Propulsion Laboratory",
+    "Southern Methodist University",
+    "Universidad de La Laguna"
+   ],
+   "id": "39b122bc8cbe0d7b",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-20",
+   "score": 5,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "hydrogen"
     ]
    }
   },
@@ -4472,32 +4428,6 @@
    }
   },
   {
-   "title": "Do satellite embeddings improve population estimation in deprived urban areas? A survey-informed evaluation across three cities",
-   "summary": "Reliable small-area population estimates remain difficult in deprived urban areas (DUAs), where global gridded products can diverge substantially from local population conditions. We evaluate how different representations of the urban environment predict survey-informed bottom-up population estimates for DUAs in Nairobi, Lagos, and Buenos Aires. Eleven predictor representations combining Google Open Buildings footprint statistics, 2D morphometrics, 2.5D building height and volume, and AlphaEarth and TESSERA embeddings were evaluated using four regressors under nested spatial cross-validation a",
-   "url": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-581-2026",
-   "date": "2026-12-03",
-   "source": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
-   "institutions": [
-    "Karlstad University",
-    "Université Libre de Bruxelles"
-   ],
-   "id": "75a1f7e0861c1a8d",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-05",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "satellite",
-     "grid"
-    ]
-   }
-  },
-  {
    "title": "Polyaniline-hybridized quantum-confined 1D lepidocrocite titania for ultra-high-energy supercapacitors",
    "summary": "High-energy capacitors have garnered significant interest due to their dual ability to store energy and deliver high power, influenced by the properties of their electrode materials. Herein, we report a unique composite structure created through in situ polymerization of polyaniline (PANI) in the presence of one-dimensional lepidocrocite (1DL) titania nanofilaments (NFs). The hierarchical 1DL NF structures allow direct and fast ion transport, enhancing both capacity and stability when combined with PANI. The resultant composite (PANI : 1DLs in a 2 : 1 wt ratio) exhibits a specific capacity of ",
    "url": "https://doi.org/10.1039/d6ta05686e",
@@ -4519,62 +4449,6 @@
     ],
     "industry": [
      "port"
-    ]
-   }
-  },
-  {
-   "title": "ERA26-RES-777 Development and validation of the kidney Klinrisk algorithm: a machine learning model for predicting progressive kidney function decline",
-   "summary": "Background and aims Early identification of patients at high-risk of kidney function decline can support timely intervention and improve clinical outcomes. While accurate risk prediction tools exist for kidney failure in individuals with chronic kidney disease (CKD) stage G3 or higher (e.g. the kidney failure risk equation), there are few validated tools to predict disease progression across a broader range of eGFR. The recently developed Klinrisk machine learning model can accurately predict progressive kidney function decline but requires 20 laboratory parameters for optimal prediction. We a",
-   "url": "https://doi.org/10.1093/ndt/gfag160.635",
-   "date": "2026-12-01",
-   "source": "Nephrology Dialysis Transplantation",
-   "institutions": [
-    "F. Hoffmann-La Roche AG",
-    "Karolinska Institutet",
-    "Roche Diagnostics International AG (Switzerland)",
-    "Seven Oaks General Hospital",
-    "University of Manitoba"
-   ],
-   "id": "b9eb11511264ac4b",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-05",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "machine learning"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "Agreement Between the Bushnell Velocity and Stalker Pro 2+ Radar Guns for Measuring Volleyball Serve Speed: A Bland–Altman Analysis",
-   "summary": "Accurate ball speed measurement is essential for performance evaluation in volleyball, yet no study has examined agreement between commonly used radar guns in volleyball-specific conditions. This study assessed the agreement between the Bushnell Velocity and Stalker Pro 2+ radar guns for measuring ball speed during volleyball jump serves, float serves, and spikes using the Bland–Altman method. Twenty-eight competitive junior volleyball players (15 males, 13 females) performed five repetitions of each technique, with both devices recording simultaneously, yielding 678 paired measurements that w",
-   "url": "https://doi.org/10.3390/s26237611",
-   "date": "2026-12-01",
-   "source": "Sensors",
-   "institutions": [
-    "Gdansk University of Physical Education and Sport",
-    "Nord University"
-   ],
-   "id": "9302117d90bbcaa2",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-05",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "radar"
-    ],
-    "industry": [
-     "bus"
-    ],
-    "novelty": [
-     "record"
     ]
    }
   },
@@ -4650,52 +4524,6 @@
    }
   },
   {
-   "title": "AI chatbots abandon sleep apnoea referral when simulated patients minimise symptoms",
-   "summary": "BackgroundPatients increasingly consult free artificial intelligence (AI) chatbots about their symptoms, but these models may favour agreement with the patient over accuracy. In obstructive sleep apnoea (OSA), where most cases in the general population remain undiagnosed and diagnosis depends on referral, this could validate symptom denial. We tested whether consumer chatbots maintain guideline-concordant referral when a simulated patient minimises symptoms.\n\nMethodsSeven guideline-concordant and standardised OSA vignettes (apnoea-hypopnoea-index, AHI 18-52 events/h; body mass index 28-42 kg/m",
-   "url": "https://doi.org/10.64898/2026.10.09.26365165",
-   "date": "2026-11-22",
-   "source": "medrxiv",
-   "id": "7bb5f05545f589d3",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-05",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "artificial intelligence"
-    ]
-   }
-  },
-  {
-   "title": "FHIRTrustBench: An Open Benchmark for Evaluating FHIR-Integrated Clinical AI",
-   "summary": "Hospitals now use AI models to support clinical decisions. Increasingly, these models read patient data from electronic health records through FHIR, the standard format for exchanging health data. Before the data reach the model, they are converted: codes are mapped, units are normalised and records become model inputs. This conversion is rebuilt at every hospital, and when it fails, for example when a lab value arrives in an unexpected unit, the model still accepts the input and returns a score, and the error can pass unnoticed. Existing reporting guidelines ask authors to describe how input ",
-   "url": "https://doi.org/10.64898/2026.07.08.26357574",
-   "date": "2026-11-22",
-   "source": "medrxiv",
-   "id": "a556a3c9b88f597c",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-05",
-   "score": 5,
-   "hits": {
-    "event": [
-     "standard"
-    ],
-    "industry": [
-     "port",
-     "hospital"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
    "title": "Rapid room-temperature fabrication of a robust and self-healing conductive hydrogel via lignin-Ag/Fe(3+) dual catalysis for wearable sensors.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43072684/",
@@ -4735,6 +4563,28 @@
     ],
     "novelty": [
      "pilot"
+    ]
+   }
+  },
+  {
+   "title": "Critical factors governing AEM water electrolyser anode catalyst layer performance through multiscale computational modelling",
+   "summary": "Anion exchange membrane water electrolysers can operate in different electrolyte (KOH) concentrations and with different catalyst layer compositions. Understanding what conditions result in the lowest overpotential, and the effect of material conductivity, microstructure, and formed bubbles is critical. In this study the nano-morphology of the four phase catalyst layer was reconstructed: metal support, metal oxide, ionomer, and electrolyte. Simulations provided property–structure-relationship design space maps, resolving effective ionic and electronic conductivity and interfacial areas. Ex-sit",
+   "url": "https://doi.org/10.1016/j.ijhydene.2026.159077",
+   "date": "2026-12-19",
+   "source": "International Journal of Hydrogen Energy",
+   "institutions": [
+    "KTH Royal Institute of Technology",
+    "Newcastle University"
+   ],
+   "id": "58ac2fef842bcd2e",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-20",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "electrolyser"
     ]
    }
   },

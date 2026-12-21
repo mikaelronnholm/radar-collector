@@ -1,12 +1,12 @@
 {
- "run": "2026-12-20T10:04+00:00",
+ "run": "2026-12-21T11:44+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
    "type": "rss",
    "ok": true,
    "items": 80,
-   "new": 0,
+   "new": 80,
    "error": null
   },
   {
@@ -14,7 +14,7 @@
    "type": "rss",
    "ok": true,
    "items": 80,
-   "new": 0,
+   "new": 73,
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 26,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 33,
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 3,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 40,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 0,
+   "new": 15,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 0,
+   "new": 11,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 6,
+   "new": 5,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 11,
+   "new": 1,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 3,
+   "new": 1,
    "error": null
   },
   {
@@ -110,30 +110,30 @@
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 1,
+   "new": 3,
    "error": null
   },
   {
    "source": "PubMed – surgical robotics and devices",
    "type": "pubmed",
-   "ok": true,
-   "items": 40,
-   "new": 1,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "bioRxiv – bioengineering and synthetic biology",
    "type": "rxiv",
    "ok": true,
-   "items": 8,
-   "new": 8,
+   "items": 7,
+   "new": 7,
    "error": null
   },
   {
    "source": "medRxiv – health informatics",
    "type": "rxiv",
    "ok": true,
-   "items": 4,
+   "items": 5,
    "new": 4,
    "error": null
   },
@@ -148,22 +148,22 @@
   {
    "source": "Phys.org Technology",
    "type": "rss",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+   "ok": true,
+   "items": 30,
+   "new": 30,
+   "error": null
   },
   {
    "source": "Tech Xplore",
    "type": "rss",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 30,
    "new": 0,
-   "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
+   "error": null
   }
  ],
- "ok": 18,
- "failed": 2,
- "new_items": 36,
- "kept": 269
+ "ok": 19,
+ "failed": 1,
+ "new_items": 334,
+ "kept": 273
 }

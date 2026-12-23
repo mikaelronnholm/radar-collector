@@ -1,5 +1,5 @@
 {
- "run": "2026-12-22T11:29+00:00",
+ "run": "2026-12-23T11:26+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
@@ -22,7 +22,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 39,
+   "new": 13,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 57,
+   "new": 23,
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 5,
+   "new": 3,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 60,
+   "new": 49,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 24,
+   "new": 11,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 26,
+   "new": 12,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 14,
+   "new": 8,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 13,
+   "new": 26,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 9,
+   "new": 10,
    "error": null
   },
   {
@@ -101,7 +101,7 @@
    "source": "OpenAlex Nordic – health technology",
    "type": "openalex",
    "ok": true,
-   "items": 6,
+   "items": 8,
    "new": 1,
    "error": null
   },
@@ -110,7 +110,7 @@
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 0,
+   "new": 3,
    "error": null
   },
   {
@@ -125,16 +125,16 @@
    "source": "bioRxiv – bioengineering and synthetic biology",
    "type": "rxiv",
    "ok": true,
-   "items": 1,
-   "new": 1,
+   "items": 5,
+   "new": 5,
    "error": null
   },
   {
    "source": "medRxiv – health informatics",
    "type": "rxiv",
    "ok": true,
-   "items": 0,
-   "new": 0,
+   "items": 3,
+   "new": 3,
    "error": null
   },
   {
@@ -142,7 +142,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 10,
+   "new": 3,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "type": "rss",
    "ok": true,
    "items": 30,
-   "new": 19,
+   "new": 13,
    "error": null
   },
   {
@@ -164,6 +164,6 @@
  ],
  "ok": 19,
  "failed": 1,
- "new_items": 441,
- "kept": 286
+ "new_items": 346,
+ "kept": 288
 }

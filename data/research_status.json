@@ -1,5 +1,5 @@
 {
- "run": "2026-12-23T11:26+00:00",
+ "run": "2026-12-24T11:26+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
@@ -14,7 +14,7 @@
    "type": "rss",
    "ok": true,
    "items": 80,
-   "new": 73,
+   "new": 75,
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 3,
+   "new": 1,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 49,
+   "new": 38,
    "error": null
   },
   {
@@ -54,7 +54,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 11,
+   "new": 17,
    "error": null
   },
   {
@@ -62,7 +62,7 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 12,
+   "new": 13,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 8,
+   "new": 6,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 26,
+   "new": 18,
    "error": null
   },
   {
@@ -86,7 +86,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 10,
+   "new": 5,
    "error": null
   },
   {
@@ -94,7 +94,7 @@
    "type": "openalex",
    "ok": true,
    "items": 50,
-   "new": 10,
+   "new": 4,
    "error": null
   },
   {
@@ -102,7 +102,7 @@
    "type": "openalex",
    "ok": true,
    "items": 8,
-   "new": 1,
+   "new": 0,
    "error": null
   },
   {
@@ -110,7 +110,7 @@
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 3,
+   "new": 1,
    "error": null
   },
   {
@@ -124,18 +124,18 @@
   {
    "source": "bioRxiv – bioengineering and synthetic biology",
    "type": "rxiv",
-   "ok": true,
-   "items": 5,
-   "new": 5,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 500: Internal Server Error"
   },
   {
    "source": "medRxiv – health informatics",
    "type": "rxiv",
-   "ok": true,
-   "items": 3,
-   "new": 3,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 500: Internal Server Error"
   },
   {
    "source": "ScienceDaily Technology",
@@ -150,7 +150,7 @@
    "type": "rss",
    "ok": true,
    "items": 30,
-   "new": 13,
+   "new": 12,
    "error": null
   },
   {
@@ -162,8 +162,8 @@
    "error": null
   }
  ],
- "ok": 19,
- "failed": 1,
- "new_items": 346,
- "kept": 288
+ "ok": 17,
+ "failed": 3,
+ "new_items": 309,
+ "kept": 274
 }

@@ -1,7 +1,34 @@
 {
- "generated": "2026-12-24T11:26+00:00",
- "count": 274,
+ "generated": "2026-12-25T11:29+00:00",
+ "count": 279,
  "items": [
+  {
+   "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.41243v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "074f85ef05987556",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 9,
+   "hits": {
+    "event": [
+     "demonstrat"
+    ],
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ],
+    "novelty": [
+     "demonstrat"
+    ]
+   }
+  },
   {
    "title": "$Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
    "summary": "",
@@ -168,31 +195,6 @@
    }
   },
   {
-   "title": "Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.14487v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "e2eeadbcf71df16d",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 8,
-   "hits": {
-    "event": [
-     "regulation"
-    ],
-    "tech": [
-     "robot",
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
    "title": "Development of a 3D-printed Polymeric Heart Valve Structures: From Material Screening to Valve Prototype Evaluation",
    "summary": "The development of personalized heart valve prostheses remains challenging due to the need to combine anatomical adaptability, suitable material properties, and biological compatibility. To address these limitations, this study investigated the feasibility of developing three-dimensional (3D)-printed polymeric valve prototypes and their biofunctionalization with low-molecular-weight fucoidan (LMWF) and recombinant human vascular endothelial growth factor 165 (rhVGEF165) to support endothelial colonization.\n\nThe aim of this study was to evaluate the feasibility of 3D-printing polymeric valve pr",
    "url": "https://doi.org/10.64898/2026.11.23.768508",
@@ -216,6 +218,33 @@
     ],
     "novelty": [
      "prototype"
+    ]
+   }
+  },
+  {
+   "title": "Performance assessment of concentrated solar heat and power (CSHP) plant, solar PV-driven water electrolysis, and hydrogen storage to support continuous pyrolysis oil-based sustainable aviation fuel (SAF) production",
+   "summary": "Considering geopolitical instability and the persistent global reliance on fossil fuels highlight the urgent need to transition to renewable energy-based fuels. This study investigates the production and storage of the renewable energy-based process utilities (heat, power and hydrogen) required to support the continuous operation of a 100 kt/year Biomass-to-SAF process plant, across three European locations. Operation of standalone heliostat-based concentrating solar power (CSP) plant at three geographical locations (France, Austria, and Sweden) and one France-based independent photovoltaic (P",
+   "url": "https://doi.org/10.1016/j.enconman.2026.122554",
+   "date": "2026-12-24",
+   "source": "Energy Conversion and Management",
+   "institutions": [
+    "Aalto University"
+   ],
+   "id": "29b858b8fd803d23",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-25",
+   "score": 7,
+   "hits": {
+    "event": [
+     "plant"
+    ],
+    "tech": [
+     "hydrogen"
+    ],
+    "industry": [
+     "port"
     ]
    }
   },
@@ -759,39 +788,6 @@
    }
   },
   {
-   "title": "Daily life recordings with a multi‐sensor wearable in children with attention‐deficit/hyperactivity disorder",
-   "summary": "AIM: To develop and cross-validate a multi-sensor wearable system for assessing daily life contexts in children with attention-deficit/hyperactivity disorder (ADHD), combined with machine-learning-based extraction of clinically interpretable motor metrics. METHOD: This was a case-control study of 50 children, 20 with ADHD and 30 typically developing as a control group, which were measured at school and at home using a novel multi-sensor wearable system during seated lessons, active classes, and screen time. The measured movement data were used to derive 80 transparent data-driven motor metrics",
-   "url": "https://doi.org/10.1111/dmcn.70628",
-   "date": "2026-12-09",
-   "source": "Developmental Medicine & Child Neurology",
-   "institutions": [
-    "Aalto University",
-    "Deutsches Zentrum für Psychische Gesundheit",
-    "Heidelberg University",
-    "Hospital District of Helsinki and Uusimaa",
-    "University Hospital Heidelberg",
-    "University of Helsinki"
-   ],
-   "id": "e1f440636b961b5e",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 7,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "sensor"
-    ],
-    "novelty": [
-     "record",
-     "novel"
-    ]
-   }
-  },
-  {
    "title": "Machine Learning–Based Estimation of Peatland Ecosystem Condition Using Remote Sensing and Geospatial Data",
    "summary": "International and European policies increasingly emphasise the need to reverse biodiversity loss and protect ecosystem integrity. In particular, the EU Nature Restoration Regulation sets ambitious targets for habitat restoration and requires measures to prevent further ecosystem degradation. In Finland, peatlands are among the key ecosystems in need of restoration. However, the development of comprehensive and cost-efficient approaches for assessing their ecosystem condition remains a challenge. This study investigates the potential of machine learning and remote sensing data to model and asse",
    "url": "https://doi.org/10.31223/x5qc13",
@@ -848,33 +844,115 @@
    }
   },
   {
-   "title": "Phenazine-2,3,7,8-tetraamine-derived organic materials for battery applications with Zn metal anode",
-   "summary": "A pyrazine/quinone-based organic cathode demonstrates stable proton storage through suppressed active material dissolution enabled by molecular engineering.",
-   "url": "https://doi.org/10.1039/d6ta06413b",
-   "date": "2027-01-01",
-   "source": "Journal of Materials Chemistry A",
-   "institutions": [
-    "Alistore",
-    "Leibniz Institute of Polymer Research",
-    "National Institute of Chemistry",
-    "University of Ljubljana",
-    "University of Turku"
-   ],
-   "id": "7d1c634ff9480cbe",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "title": "PPATO: Whole-Body Trajectory Optimization with a Tracking-Policy Prior for Humanoid-Object Interaction",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.41247v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "43f454319e268d37",
+   "feed": "arXiv Robotics",
    "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-10",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
    "score": 6,
    "hits": {
-    "event": [
-     "demonstrat"
-    ],
     "tech": [
-     "battery"
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.41209v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "1962328d3414625f",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.40767v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "ebc43d882e2b0428",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "robot",
+     "humanoid",
+     "autonomous"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.40758v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "86991e650702263d",
+   "feed": "arXiv Robotics",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "humanoid"
+    ],
+    "companies": [
+     "Humanoid"
+    ]
+   }
+  },
+  {
+   "title": "Domain generalisation via Neuro-symbolic AI for complex construction scene point cloud segmentation",
+   "summary": "Semantic segmentation of indoor construction point clouds is essential for generating geometric digital twins for progress monitoring and clash detection. However, manually annotating 3D data for deep learning-based segmentation is labour-intensive and expertise-driven. Labelled data generated from Building Information Models (BIM) offers a scalable alternative, but models trained on idealised geometries suffer from a domain gap when transferred to real-world scans. To address this gap, we investigate a domain generalisation strategy that uses physics-motivated spatial augmentation, Category-l",
+   "url": "https://doi.org/10.1016/j.isprsjprs.2026.12.011",
+   "date": "2026-12-24",
+   "source": "ISPRS Journal of Photogrammetry and Remote Sensing",
+   "institutions": [
+    "Aalto University"
+   ],
+   "id": "e1171a7aba77f3c6",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 6,
+   "hits": {
+    "tech": [
+     "digital twin"
+    ],
+    "industry": [
+     "construction"
     ],
     "novelty": [
-     "demonstrat"
+     "scalable"
     ]
    }
   },
@@ -1014,6 +1092,34 @@
     "tech": [
      "robot",
      "sensor"
+    ]
+   }
+  },
+  {
+   "title": "Quantum Printing and Erasure: Structured-Light Manipulation of Skyrmions",
+   "summary": "Light-matter interaction imprints optical spin (SAM) and orbital angular momentum (OAM) onto the magnetic order, nucleating skyrmions even in the absence of chiral interactions. This process exemplifies quantum printing, a general framework in which coherent optical information is imprinted into matter. We show that this process is fully reversible. Reversing the optical SAM completely erases the imprinted textures and restores the initial ordered state, a mechanism we term quantum erasure. Furthermore, by combining quantum printing and erasure and exploiting OAM, we generate complex topologic",
+   "url": "https://arxiv.org/abs/2612.38747",
+   "date": "2026-12-23",
+   "source": "arXiv",
+   "institutions": [
+    "KTH Royal Institute of Technology",
+    "Nordic Institute for Theoretical Physics",
+    "Norwegian University of Science and Technology",
+    "Stockholm University",
+    "University of Connecticut"
+   ],
+   "id": "db40ae61776edbac",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 6,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "tech": [
+     "quantum"
     ]
    }
   },
@@ -1481,69 +1587,6 @@
    }
   },
   {
-   "title": "UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.34636v1",
-   "date": "2026-12-21",
-   "source": "",
-   "id": "a6f3fef3cd6da443",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-22",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.34555v1",
-   "date": "2026-12-21",
-   "source": "",
-   "id": "7c8a208840f1e58e",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-22",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "SemMimic: Language as the Reference for Humanoid Control",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.34482v1",
-   "date": "2026-12-21",
-   "source": "",
-   "id": "80ee1f3f2d9133d7",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-22",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
    "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.35246v1",
@@ -1914,28 +1957,6 @@
      "first",
      "record",
      "outperform"
-    ]
-   }
-  },
-  {
-   "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.31359v1",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "ae64754701cd317a",
-   "feed": "arXiv Robotics",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-21",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "agentic",
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
     ]
    }
   },
@@ -3021,126 +3042,6 @@
    }
   },
   {
-   "title": "FAIRER: False-Negative Mining with Representation-based Classifiers and Raw-signal Priors for Multi-sensor Time Series Contrastive Learning",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.15171v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "b457d0e5d20e5e3f",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 6,
-   "hits": {
-    "event": [
-     "series c"
-    ],
-    "tech": [
-     "sensor"
-    ],
-    "industry": [
-     "mining"
-    ]
-   }
-  },
-  {
-   "title": "SRCE: Sensor-Relative Context Encoding for Ultra-Sparse LiDAR Object Detection",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.14576v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "389cc7f34c047bf7",
-   "feed": "arXiv Computer Vision",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "lidar",
-     "sensor"
-    ],
-    "companies": [
-     "Ultra"
-    ]
-   }
-  },
-  {
-   "title": "From a Rider's Manual to Riding Like a Pro: Skill-Retaining Reinforcement Learning for a Humanoid on a Self-Balancing Wheel",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.14151v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "2e72e9a86629ac81",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-10",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "humanoid"
-    ],
-    "companies": [
-     "Humanoid"
-    ]
-   }
-  },
-  {
-   "title": "A Fair Dynamic Distribution Grid Tariff",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.13944v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "0ba963e7b09b7133",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-10",
-   "score": 6,
-   "hits": {
-    "event": [
-     "tariff"
-    ],
-    "tech": [
-     "grid"
-    ],
-    "industry": [
-     "distribution grid"
-    ]
-   }
-  },
-  {
-   "title": "Performance of the Norwegian Trauma Triage Criteria: A Nationwide Cohort Study Employing a Composite Definition of Severe Injury",
-   "summary": "INTRODUCTION: Prehospital trauma team activation (TTA) is guided by standardized triage criteria intended to identify severely injured patients. The Norwegian trauma triage protocol is based on Centers for Disease Control and Prevention (CDC) Field Triage Guidelines. The aim of this study was to validate findings from previous studies, which have reported suboptimal overtriage and undertriage rates, highlighting the need for large-scale validation. MATERIALS AND METHODS: We conducted a nationwide registry-based observational cohort study using data from the National Trauma Registry during the ",
-   "url": "https://doi.org/10.1002/wjs.70725",
-   "date": "2026-12-08",
-   "source": "World Journal of Surgery",
-   "institutions": [
-    "Oslo University Hospital",
-    "Stavanger University Hospital",
-    "University of Bergen"
-   ],
-   "id": "e3134476dfbc214f",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-10",
-   "score": 6,
-   "hits": {
-    "event": [
-     "standard"
-    ],
-    "industry": [
-     "hospital"
-    ],
-    "geo": [
-     "norwegian"
-    ]
-   }
-  },
-  {
    "title": "Artificial intelligence in diabetic retinopathy: From deep learning to foundation models, clinical translation, and real-world deployment.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42906863/",
@@ -3187,28 +3088,152 @@
    }
   },
   {
-   "title": "Traversability-informed path planning with adaptive mobility strategies for autonomous mining trucks",
+   "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
    "summary": "",
-   "url": "https://doi.org/10.1016/j.conengprac.2026.107403",
-   "date": "2026-12-23",
-   "source": "Control Engineering Practice",
-   "institutions": [
-    "KTH Royal Institute of Technology",
-    "Shanghai Jiao Tong University"
-   ],
-   "id": "e47a66580d6a0288",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "url": "https://arxiv.org/abs/2612.41344v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "7b1bc7f52d25ff49",
+   "feed": "arXiv AI",
    "kind": "research",
    "domain_hint": "AI",
-   "collected": "2026-12-24",
+   "collected": "2026-12-25",
+   "score": 5,
+   "hits": {
+    "event": [
+     "pilot"
+    ],
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "pilot"
+    ]
+   }
+  },
+  {
+   "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.41316v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "796507a385287b8b",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
    "score": 5,
    "hits": {
     "tech": [
-     "autonomous"
+     "agentic"
     ],
     "industry": [
-     "truck",
-     "mining"
+     "pharma"
+    ],
+    "novelty": [
+     "scalable"
+    ]
+   }
+  },
+  {
+   "title": "Bandwidth Overshoot in Quantum Feature Maps Under Distribution Shift",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.41253v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "6b38f195f99dfca6",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-25",
+   "score": 5,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "tech": [
+     "quantum"
+    ]
+   }
+  },
+  {
+   "title": "Advances in Recycling Processes for NCM and LFP Li‐Ion Batteries: From Pretreatment to Material Recovery",
+   "summary": "Rapid growth in the market for electric vehicles and portable electronics has led to a surge in the production of Li‐ion batteries (LIBs) and an impending wave of end‐of‐life batteries. Recycling these batteries can mitigate environmental risks and enable the recovery of valuable materials. This article comprehensively reviews state‐of‐the‐art LIB recycling processes, focusing on the development of pretreatment techniques for diverse cathode chemistries. The chemistry‐specific nature of LIB recycling is emphasized, with nickel–cobalt–manganese (NCM) systems relying mainly on high‐value Ni and ",
+   "url": "https://doi.org/10.1002/sus2.70122",
+   "date": "2026-12-24",
+   "source": "SusMat",
+   "institutions": [
+    "Chalmers University of Technology",
+    "Chung-Ang University",
+    "Handong Global University",
+    "Universität Innsbruck"
+   ],
+   "id": "87a2722874673dfb",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-25",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "recycling"
+    ],
+    "industry": [
+     "vehicle",
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Supramolecular Hardening of Ultrasoft Colloids into Polymer Capsules",
+   "summary": "Ultra-low cross-linked (ULC) microgels stand out among colloidal particles due to their extreme deformability. We show here that ULC-microgels based on poly N-isopropylacrylamide (PNIPAM) rearrange into polymer capsules upon addition of the polyphenol tannic acid (TA). TA physically crosslinks PNIPAM by hydrogen bonding interactions, inducing deformation of the fuzzy core-shell microgels into spherical capsules characterized by a hollow, polymer-depleted core and a high-density shell, as evidenced by scattering and electron microscopy experiments. These TA/PNIPAM capsules are found to be kinet",
+   "url": "https://doi.org/10.1002/smll.77275",
+   "date": "2026-12-24",
+   "source": "Small",
+   "institutions": [
+    "Ernst Ruska Centre",
+    "Forschungszentrum Jülich",
+    "Lund University",
+    "MAX IV Laboratory",
+    "RWTH Aachen University"
+   ],
+   "id": "6ef37ed1eb6c4e0c",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-25",
+   "score": 5,
+   "hits": {
+    "companies": [
+     "Ultra"
+    ]
+   }
+  },
+  {
+   "title": "Battery storage management for a solar-powered residential community and an electric vehicle charging station under variable electricity demand",
+   "summary": "Battery storage is a key component for reducing grid reliance in photovoltaic (PV)-powered residential and electric vehicle (EV) charging systems, especially when electricity demand varies with household use and stochastic EV arrivals. This study evaluates the operational role of battery storage and the grid-cost savings enabled by storage control in a simulated community energy system in Texas, USA. The system includes ten residential homes supplied by rooftop PV generation and a shared 200 kWh lithium-ion battery, together with a modeled public EV charging station equipped with a 270 kW PV s",
+   "url": "https://doi.org/10.1016/j.est.2026.126534",
+   "date": "2026-12-24",
+   "source": "Journal of Energy Storage",
+   "institutions": [
+    "Aalto University",
+    "University of Vaasa",
+    "University of Virginia"
+   ],
+   "id": "8e233132f9751b53",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-25",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "battery",
+     "charging",
+     "grid"
+    ],
+    "industry": [
+     "vehicle"
     ]
    }
   },
@@ -3230,6 +3255,33 @@
     ],
     "tech": [
      "battery"
+    ]
+   }
+  },
+  {
+   "title": "Cyanoacrylate vapor deposition and optical scanning for evaluation of print quality in tomographic volumetric additive manufacturing",
+   "summary": "Tomographic Volumetric Additive Manufacturing (TVAM) enables manufacturing of complex three-dimensional geometries through volumetric photopolymerization. However, evaluation of print quality remains challenging because transparent and highly reflective components produced by TVAM are difficult to digitize using optical scanners, while CT scanning is time-consuming and costly. In this study, a novel coating method based on cyanoacrylate (CA) vapor deposition is presented that enables optical scanning of components produced by TVAM without the need for anti-reflective scan sprays. Two represent",
+   "url": "https://doi.org/10.1016/j.addlet.2026.100437",
+   "date": "2026-12-23",
+   "source": "Additive Manufacturing Letters",
+   "institutions": [
+    "Technical University of Denmark"
+   ],
+   "id": "55462eef6909a568",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-25",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "additive manufacturing"
+    ],
+    "industry": [
+     "manufactur"
+    ],
+    "novelty": [
+     "novel"
     ]
    }
   },
@@ -4124,6 +4176,30 @@
    }
   },
   {
+   "title": "Multimodal, At-home Sleep Monitoring in Children: Feasibility, Cross-modal Agreement, and Complementary Measures of Sleep and Rest-Activity Rhythms using Consumer Devices",
+   "summary": "Study ObjectivesConsumer devices designed for adults afford opportunities to study childrens sleep. This pilot study evaluated the feasibility of concurrent home monitoring with consumer actigraphy, a wearable electroencephalography (EEG) headband and an electronic sleep diary in school-aged children, and agreement between them.\n\nMethodsThirty children aged 7-13 years were enrolled in a seven-day (eight-night) home study using a Fitbit Inspire 3, a Muse-S EEG headband and an electronic diary. Feasibility was assessed from device wear, data yield and family feedback; agreement was assessed with",
+   "url": "https://doi.org/10.64898/2026.12.09.26369851",
+   "date": "2026-12-11",
+   "source": "medrxiv",
+   "id": "3a115b5ef689db8d",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-25",
+   "score": 5,
+   "hits": {
+    "event": [
+     "pilot"
+    ],
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "pilot"
+    ]
+   }
+  },
+  {
    "title": "Distributed learning-based contraction observer for interconnected autonomous nonlinear systems",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.16833v1",
@@ -4204,77 +4280,6 @@
     ],
     "tech": [
      "quantum"
-    ]
-   }
-  },
-  {
-   "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.15221v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "ed598a372b94fdc7",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "large language model"
-    ]
-   }
-  },
-  {
-   "title": "Dipolar Ising coupling between electron and hole spin qubits in ambipolar SiMOS quantum dots",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.14119v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "56a909ebb64c8b35",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-10",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ipo"
-    ],
-    "tech": [
-     "quantum"
-    ]
-   }
-  },
-  {
-   "title": "Evaluating satellite limb measurements of nitrous oxide",
-   "summary": "As of the early 2000s, multiple contemporaneous global and vertically resolved nitrous oxide (N 2 O) datasets have become available from a suite of limb-viewing satellite instruments. Together, these datasets provide a 23-year and counting continuous N 2 O record. Due to its long lifetime, N 2 O is a valuable tracer of atmospheric transport, and a reliable long-term record therefore allows the examination of changes in stratospheric circulation as a result of climate change. In order to combine results from different satellite datasets for these purposes, it is necessary to account for their b",
-   "url": "https://doi.org/10.5194/amt-19-8285-2026",
-   "date": "2026-12-09",
-   "source": "Atmospheric measurement techniques",
-   "institutions": [
-    "Chalmers University of Technology",
-    "Jet Propulsion Laboratory",
-    "Karlsruhe Institute of Technology",
-    "NSF National Center for Atmospheric Research",
-    "Nello Carrara Institute of Applied Physics",
-    "University of Toronto"
-   ],
-   "id": "79cb985b0e8cc4f3",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-10",
-   "score": 5,
-   "hits": {
-    "tech": [
-     "satellite"
-    ],
-    "novelty": [
-     "record"
     ]
    }
   },
@@ -4455,6 +4460,266 @@
     ],
     "novelty": [
      "pilot"
+    ]
+   }
+  },
+  {
+   "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.41397v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "d8311da1e7620fe7",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "llm"
+    ],
+    "novelty": [
+     "novel"
+    ]
+   }
+  },
+  {
+   "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.40874v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "2b6e0e01e249a439",
+   "feed": "arXiv AI",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "self-driving"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "Which Building Geometry Matters? Multiband Outdoor-to-Indoor Channel Characterization and Geometry-Coupled Modeling from 2.9 to 15 GHz",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.40470v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "3048bc612a8f6dc2",
+   "feed": "arXiv Signal Processing (radar, 6G)",
+   "kind": "research",
+   "domain_hint": "Connectivity",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "event": [
+     "ban"
+    ],
+    "industry": [
+     "building"
+    ]
+   }
+  },
+  {
+   "title": "Building fault-tolerant quantum computers: a systems roadmap",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.40529v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "64c81f2455bc346d",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "quantum"
+    ],
+    "industry": [
+     "building"
+    ]
+   }
+  },
+  {
+   "title": "Fast and robust implementation of three-qubit quantum gates via an auxiliary level of Rydberg atoms",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.40177v1",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "c1c2237b86c0b85a",
+   "feed": "arXiv Quantum hardware",
+   "kind": "research",
+   "domain_hint": "Compute",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "quantum"
+    ],
+    "industry": [
+     "bus"
+    ]
+   }
+  },
+  {
+   "title": "Galvani Potential Difference and Ion Pairing Boost the Voltage of a Proof-of-Concept Microemulsion-Based Flow Battery",
+   "summary": "A Galvani potential difference Δowϕ between immiscible electrolytes can add up to several hundred millivolts to a battery voltage. We exploit it in a proof-of-concept flow battery whose oil-in-water microemulsion negolyte contains decamethylferrocene (DMFc) and the potential-determining salt (PDS) lithium tetrakis(pentafluorophenyl)borate (LiTB). Raising the PDS concentration from 10 to about 353 mM increases the battery voltage from 0.195 to 0.925 V. Cyclic voltammetry attributes 344 mV of this gain to ion pairing of TB– with DMFc+, dominant below 160 mM LiTB, and 386 mV to the Galvani potent",
+   "url": "https://doi.org/10.1021/acs.jpclett.6c03746",
+   "date": "2026-12-24",
+   "source": "The Journal of Physical Chemistry Letters",
+   "institutions": [
+    "Aalto University",
+    "Polish Academy of Sciences",
+    "Universitat de València",
+    "University of Turku"
+   ],
+   "id": "6dfa6542a282383c",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "battery"
+    ]
+   }
+  },
+  {
+   "title": "Optimisation of the performance of sodium borohydride, a highly efficient hydrogen carrier, by using skeletal Raney-type Fe,Co,Ni-based materials as catalysts",
+   "summary": "Sodium borohydride (NaBH 4 ) is an outstanding hydrogen carrier as it provides more than 200 g H 2 /kg NaBH 4 , is safe for storage, transportation and use, and offers controllable rates of hydrogen supply. However, practical utilisation of NaBH 4 -based systems requires the use of efficient and inexpensive catalysts capable of providing rapid hydrogen release under strongly alkaline solutions needed to stabilise NaBH 4 . In this work, skeletal Ni–Co–Fe-based catalysts with controlled compositions (Ni, Co, Fe, Ni Co, Ni Fe, Co Fe, and Ni–Co–Fe) were synthesized by selective leaching of alumini",
+   "url": "https://doi.org/10.1016/j.est.2026.126503",
+   "date": "2026-12-24",
+   "source": "Journal of Energy Storage",
+   "institutions": [
+    "Department of Physical Chemistry of Fossil Fuels of the Institute of Physical-Organic Chemistry and Coal Chemistry named after L. M. Lytvynenko of the National Academy of Sciences of Ukraine",
+    "G.V. Karpenko Physical-Mechanical Institute",
+    "Institute for Energy Technology",
+    "Lviv Polytechnic National University",
+    "Norwegian University of Science and Technology"
+   ],
+   "id": "37e27dcef8026ca0",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "hydrogen"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "3D printing for middle ear prostheses: Tensile characterization and finite element assessment of nano-hydroxyapatite-coated resin and cast PMMA/nHAp composites",
+   "summary": "",
+   "url": "https://doi.org/10.1016/j.bprint.2026.e00515",
+   "date": "2026-12-24",
+   "source": "Bioprinting",
+   "institutions": [
+    "Laboratory of Mechanics Physics of Materials",
+    "University of Oulu",
+    "Université Djilali de Sidi Bel Abbès"
+   ],
+   "id": "c74380f0e8352c5a",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "3d printing"
+    ]
+   }
+  },
+  {
+   "title": "Everyday Executive Functioning Difficulties in Young Adults with Childhood-Diagnosed Neurodevelopmental Disorders: A 10-Year Follow-Up Study",
+   "summary": "Background: This 10-year follow-up study examined whether everyday executive functioning (EEF) problems persist into young adulthood among individuals diagnosed in childhood with Tourette’s syndrome (TS), Attention-Deficit/Hyperactivity Disorder (ADHD), or Autism Spectrum Disorder (ASD), compared with neurotypical controls (NC). Methods: The baseline sample included 179 participants (19 TS, 76 ADHD, 34 ASD, 50 NC; M age =11.8 years, 65% male). Childhood EEF problems were assessed with the Behavior Rating Inventory of Executive Function (BRIEF). At follow-up, 133 participants were retained (16 ",
+   "url": "https://doi.org/10.21203/rs.3.rs-10495792/v1",
+   "date": "2026-12-24",
+   "source": "Research Square",
+   "institutions": [
+    "Innlandet Hospital Trust",
+    "University of Inland Norway",
+    "University of Oslo"
+   ],
+   "id": "33b0bb36aedb823e",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "event": [
+     "order"
+    ]
+   }
+  },
+  {
+   "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-openai-altman-ai-urges-stronger.html",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "b405917e4d941c9c",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "OpenAI"
+    ]
+   }
+  },
+  {
+   "title": "OpenAI reveals details on virtual wedding arranged by agents",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-openai-reveals-virtual-agents.html",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "259059860fe28788",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "companies": [
+     "OpenAI"
+    ]
+   }
+  },
+  {
+   "title": "First-order logic offers a new way to evaluate open-ended AI responses",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-logic-ai-responses.html",
+   "date": "2026-12-24",
+   "source": "",
+   "id": "b2efce1342995de2",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "event": [
+     "order"
+    ],
+    "novelty": [
+     "first"
     ]
    }
   },
@@ -4726,6 +4991,72 @@
    }
   },
   {
+   "title": "Equilibrium Adaptation of Foundation Models for MRI Reconstruction",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.39993v1",
+   "date": "2026-12-23",
+   "source": "",
+   "id": "cc268534069eeee7",
+   "feed": "arXiv Computer Vision",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "foundation model"
+    ],
+    "industry": [
+     "construction"
+    ]
+   }
+  },
+  {
+   "title": "The hydrogen-deuterium isotope effect in the silicon T center: Microscopic mechanisms from first principles",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.39890v1",
+   "date": "2026-12-23",
+   "source": "",
+   "id": "1db5fc053b4feb1a",
+   "feed": "arXiv Materials (batteries, magnets, catalysts)",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "hydrogen"
+    ],
+    "novelty": [
+     "first"
+    ]
+   }
+  },
+  {
+   "title": "ExTraction: A novel method for characterising arbitrarily shaped in-situ traction fields in delamination experiments",
+   "summary": "Understanding delamination in laminated fibre-reinforced polymer composites is essential for improving material utilisation and service life of key structural components in the aerospace, automotive, and wind energy industries. This paper introduces ExTraction, a method for characterising the cohesive traction field and crack-tip shielding effect associated with fibre bridging. The traction field is identified by minimising the difference between the strain field from a finite element model and digital image correlation measurements. By representing the traction field using weighted basis func",
+   "url": "https://doi.org/10.1016/j.compscitech.2026.111974",
+   "date": "2026-12-23",
+   "source": "Composites Science and Technology",
+   "institutions": [
+    "Aalborg University"
+   ],
+   "id": "1812c1fc030dde1f",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "industry": [
+     "automotive"
+    ],
+    "novelty": [
+     "novel"
+    ]
+   }
+  },
+  {
    "title": "OpenAI offers some partners advanced AI models unavailable to public",
    "summary": "",
    "url": "https://techxplore.com/news/2026-12-openai-partners-advanced-ai-unavailable.html",
@@ -4956,41 +5287,23 @@
    }
   },
   {
-   "title": "Where to Look: Gradient-Guided Visual Token Allocation in Vision-Language Models",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.35462v1",
-   "date": "2026-12-21",
-   "source": "",
-   "id": "e3cc12c65fa8dd37",
-   "feed": "arXiv AI",
+   "title": "Fabrication of symmetric LiFePO4-Li7La3Zr2O12-LiFePO4 structures by tape casting and infiltration",
+   "summary": "Garnet-type Li 7 La 3 Zr 2 O 12 (LLZO) is a promising solid electrolyte for solid-state batteries, but fabrication of low-resistance interfaces with cathode active materials remains challenging. Here, tri-layered Al-doped LLZO scaffolds, comprising a dense central electrolyte and hierarchical porous outer layers, were produced by tape casting, lamination, debinding, and sintering. The resulting porous layers exhibited approximately 45-50 vol% porosity and a median pore radius of 15.6 μm. Carbon-coated LiFePO 4 (LFP) particles were subsequently introduced by repeated suspension infiltration und",
+   "url": "https://doi.org/10.1016/j.ceramint.2026.156017",
+   "date": "2026-12-22",
+   "source": "Ceramics International",
+   "institutions": [
+    "SINTEF Industry"
+   ],
+   "id": "343bbfc50a19355c",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
    "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-22",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Gradient"
-    ]
-   }
-  },
-  {
-   "title": "Fusion.BiTab: Scalable Integration of Bi-dimensional Tables",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.35320v1",
-   "date": "2026-12-21",
-   "source": "",
-   "id": "1a92e1a03f1a6544",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-22",
+   "domain_hint": "Energy",
+   "collected": "2026-12-25",
    "score": 4,
    "hits": {
     "tech": [
-     "fusion"
-    ],
-    "novelty": [
-     "scalable"
+     "solid-state"
     ]
    }
   },
@@ -5125,24 +5438,6 @@
    }
   },
   {
-   "title": "OpenAI says it cut off an experimental AI model that prioritized self-selected goals",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-openai-experimental-ai-prioritized-goals.html",
-   "date": "2026-12-21",
-   "source": "",
-   "id": "0c1f877e604ec555",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-22",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "OpenAI"
-    ]
-   }
-  },
-  {
    "title": "Attack-Resilient Control of Autonomous Ground Vehicles Under Malicious FDI Attacks",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.35927v1",
@@ -5242,32 +5537,6 @@
     ],
     "novelty": [
      "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "Multifunctional photocatalytic nanofiltration membrane for in situ hydrogen peroxide generation and photo-fenton degradation of the retained contaminants",
-   "summary": "The increasing occurrence of contaminants of emerging concern in water resources demands advanced treatment technologies that combine efficient contaminant removal with reduced chemical consumption and minimal waste generation. In this work, we propose a multifunctional photocatalytic nanofiltration concept, which simultaneously exploits three complementary processes: (i) in situ H₂O₂ generation by a photocatalytic active layer under UV or sunlight irradiation, (ii) retention and concentration of contaminants and photo-Fenton reagents by a tight nanofiltration membrane, and (iii) contaminant d",
-   "url": "https://doi.org/10.1016/j.seppur.2026.141407",
-   "date": "2026-12-21",
-   "source": "Separation and Purification Technology",
-   "institutions": [
-    "Aalborg University",
-    "Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas",
-    "Consejo Superior de Investigaciones Científicas",
-    "Instituto de Tecnología Química",
-    "National and Kapodistrian University of Athens",
-    "Universitat Politècnica de València"
-   ],
-   "id": "8c1facd3812eca34",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-24",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "hydrogen"
     ]
    }
   },
@@ -5495,27 +5764,6 @@
     ],
     "industry": [
      "port"
-    ]
-   }
-  },
-  {
-   "title": "Floating data center will operate off Norway to show how offshore wind could power AI",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-center-norway-offshore-power-ai.html",
-   "date": "2026-12-18",
-   "source": "",
-   "id": "47c3219cd0794a38",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-21",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "data center"
-    ],
-    "geo": [
-     "norway"
     ]
    }
   },
@@ -6049,48 +6297,6 @@
    }
   },
   {
-   "title": "Low dimensional constructions to superadditivity of classical communication over quantum channels",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.22733v1",
-   "date": "2026-12-14",
-   "source": "",
-   "id": "a9a23d7819589806",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-16",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "construction"
-    ]
-   }
-  },
-  {
-   "title": "Demonstration of low-overhead logical operations on a bivariate bicycle code",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.22522v1",
-   "date": "2026-12-14",
-   "source": "",
-   "id": "c50693358d1dd3be",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-16",
-   "score": 4,
-   "hits": {
-    "event": [
-     "demonstrat"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
    "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.22908v1",
@@ -6238,6 +6444,27 @@
    }
   },
   {
+   "title": "Predicting Complex Hospital Admissions: A Comparative Analysis of Machine Learning Models Using ICD-10-CM versus ICD-10-CM Plus SNOMED CT",
+   "summary": "BackgroundICD-10-CM is widely used for predicting hospital outcomes but lacks granularity to capture early clinical manifestations. SNOMED CT offers a richer representation of patient history through detailed encoding of health problems from signs and symptoms to diagnostics.\n\nObjectiveTo assess whether incorporating SNOMED CT medical history improves the prediction of complex hospital admissions compared to ICD-10-CM-based models alone.\n\nMethodsA retrospective study was conducted on 4,369 adult hospital episodes from Hospital Clinic de Barcelona. Complexity was defined as hospital stay [&ge;]",
+   "url": "https://doi.org/10.64898/2026.12.09.26370055",
+   "date": "2026-12-11",
+   "source": "medrxiv",
+   "id": "186b4a28ad37c753",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-25",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "industry": [
+     "hospital"
+    ]
+   }
+  },
+  {
    "title": "Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.16474v1",
@@ -6294,108 +6521,6 @@
     ],
     "industry": [
      "transmission"
-    ]
-   }
-  },
-  {
-   "title": "R2V-LiDARGen: Cross-Embodiment LiDAR Generation from Roadside Infrastructure to Vehicles",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.14275v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "fa757a92cf4f977b",
-   "feed": "arXiv Computer Vision",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "lidar"
-    ],
-    "industry": [
-     "vehicle"
-    ]
-   }
-  },
-  {
-   "title": "Magnetocrystalline anisotropy and Néel vector reorientation driven by first-order spin-orbit splitting in p-type altermagnetic $α$-MnTe",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.15045v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "771c38ba9754ac5f",
-   "feed": "arXiv Materials (batteries, magnets, catalysts)",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "novelty": [
-     "first"
-    ]
-   }
-  },
-  {
-   "title": "Gradient recovery at tissue interfaces: a source of variation in transcranial magnetic stimulation electric-field modeling",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.15009v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "4c5dc1677dc841cc",
-   "feed": "arXiv Applied Physics",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Gradient"
-    ]
-   }
-  },
-  {
-   "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.13899v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "6351d5794fe31ad5",
-   "feed": "arXiv Computer Vision",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "robot"
-    ],
-    "industry": [
-     "bus"
-    ]
-   }
-  },
-  {
-   "title": "Interpretable Machine Learning and First-Principles Design of Single-Atom MXene Electrocatalysts for Selective Methane-to-Methanol Conversion",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.13789v1",
-   "date": "2026-12-08",
-   "source": "",
-   "id": "a594a2399b3358c9",
-   "feed": "arXiv Materials (batteries, magnets, catalysts)",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-10",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "machine learning"
-    ],
-    "novelty": [
-     "first"
     ]
    }
   },

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T11:29+00:00",
- "count": 279,
+ "generated": "2026-12-26T10:56+00:00",
+ "count": 270,
  "items": [
   {
    "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
@@ -757,64 +757,6 @@
    }
   },
   {
-   "title": "Direct Interfacial Delamination of Spent Lithium-Ion Battery Electrodes in Organic Acid and the Atmosphere-Dependent Effects of Thermal Pre-Treatment on Coating Separation",
-   "summary": "Conventional roasting in lithium-ion battery recycling imposes substantial energy demands, generates hazardous emissions, and damages current collectors. We demonstrate a roastingfree aqueous chemical pre-treatment for selective liberation and metal recycling from spent electric vehicle electrodes: lithium nickel manganese cobalt oxide (NMC622) cathodes with polyvinylidene fluoride (PVDF) on 14 µm aluminium foils, and graphite anodes with carboxymethyl cellulose and styrene-butadiene rubber (CMC/SBR) on 12 µm copper foils. Untreated electrodes were benchmarked against specimens thermally pre-t",
-   "url": "https://doi.org/10.26434/chemrxiv.15013712/v1",
-   "date": "2026-12-10",
-   "source": "ChemRxiv",
-   "institutions": [
-    "Aalborg University",
-    "Czech Technical University in Prague",
-    "University of Chemistry and Technology, Prague"
-   ],
-   "id": "b902809bf5710b60",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-11",
-   "score": 7,
-   "hits": {
-    "event": [
-     "demonstrat"
-    ],
-    "tech": [
-     "battery",
-     "lithium",
-     "recycling"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "Machine Learning–Based Estimation of Peatland Ecosystem Condition Using Remote Sensing and Geospatial Data",
-   "summary": "International and European policies increasingly emphasise the need to reverse biodiversity loss and protect ecosystem integrity. In particular, the EU Nature Restoration Regulation sets ambitious targets for habitat restoration and requires measures to prevent further ecosystem degradation. In Finland, peatlands are among the key ecosystems in need of restoration. However, the development of comprehensive and cost-efficient approaches for assessing their ecosystem condition remains a challenge. This study investigates the potential of machine learning and remote sensing data to model and asse",
-   "url": "https://doi.org/10.31223/x5qc13",
-   "date": "2026-12-09",
-   "source": "EarthArXiv (California Digital Library)",
-   "institutions": [
-    "Tampere University"
-   ],
-   "id": "78fd4332e7dc4a22",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-11",
-   "score": 7,
-   "hits": {
-    "event": [
-     "regulation"
-    ],
-    "tech": [
-     "machine learning"
-    ],
-    "geo": [
-     "eu "
-    ]
-   }
-  },
-  {
    "title": "Single-Call versus Multi-Agent Large Language Models for Differential Diagnosis Across Clinical Input Types: An Offline Diagnostic Evaluation",
    "summary": "ObjectiveMulti-agent large language model (LLM) systems are increasingly proposed for diagnostic support. We asked whether multi-agent prompting improves differential-diagnosis recall over a single model call, which components explain any gain, and whether gains transfer from curated cases to uncurated first-contact clinical text.\n\nMaterials and MethodsThree prompting architectures--a single direct call (Ax1), five personas in one shared context (P), and five isolated roles with moderator synthesis (MDT)-- were compared across 1,649 cases spanning three curated corpora and two disjoint emergen",
    "url": "https://doi.org/10.64898/2026.09.24.26363897",
@@ -1427,6 +1369,34 @@
     ],
     "tech": [
      "satellite"
+    ]
+   }
+  },
+  {
+   "title": "What governs soil degradation of plant fibre composites? An explainable machine learning answer",
+   "summary": "Plant fibre composites are positioned as biodegradable alternatives to petroleum derived plastics. Yet the property that determines their environmental fate, the rate at which they break down in soil, has resisted quantitative prediction because the published literature reports degradation in fragmented, non-comparable units. Here we show that a Gaussian Process Regression on physically motivated descriptors, built on 62 composites curated from 35 published burial studies (40 in the final training set after outlier screening) and unified onto a common kinetic axis of first order and Hixson-Cro",
+   "url": "https://doi.org/10.1016/j.matdes.2026.117887",
+   "date": "2026-12-22",
+   "source": "Materials & Design",
+   "institutions": [
+    "Islamic University of Technology",
+    "Technical University of Denmark"
+   ],
+   "id": "13f8b851ecde333c",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-26",
+   "score": 6,
+   "hits": {
+    "event": [
+     "plant"
+    ],
+    "tech": [
+     "machine learning"
+    ],
+    "novelty": [
+     "first"
     ]
    }
   },
@@ -2939,81 +2909,6 @@
    }
   },
   {
-   "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.16947v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "f4b9180b586f84d6",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-11",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "large language model"
-    ],
-    "companies": [
-     "Systematic"
-    ]
-   }
-  },
-  {
-   "title": "Asymptotically Optimal Sampling Grids for Bilinear Control Systems with Application to Open Quantum Systems",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.16753v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "fc0e49a96efb13a0",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-11",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "quantum",
-     "grid"
-    ],
-    "companies": [
-     "Quantum Systems"
-    ]
-   }
-  },
-  {
-   "title": "Demonstration of the continuous glassy fiber spinnability of lunar regolith melts",
-   "summary": "The sustainability of deep-space exploration relies on in situ resource utilization (ISRU), with lunar regolith as the primary feedstock for construction on the Moon. Yet, despite extensive predictions based on simulants, the fiber spinnability of authentic lunar regolith has never been experimentally validated. Of the 1,731 g of lunar regolith returned by the Chang'e-5 mission, only 0.50 g was allocated for this study, far below the gram-scale minimum for conventional melt-drawing. Here we show that 0.15–0.20 g of lunar regolith can be continuously drawn into glassy fibers using a self-develo",
-   "url": "https://doi.org/10.26434/chemrxiv.15013740/v1",
-   "date": "2026-12-10",
-   "source": "ChemRxiv",
-   "institutions": [
-    "Aalborg University",
-    "Chinese Academy of Sciences",
-    "Donghua University",
-    "Peking University",
-    "SAIC-GM (China)",
-    "Shanghai Institute of Ceramics"
-   ],
-   "id": "bcbfea97da8c14e8",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-11",
-   "score": 6,
-   "hits": {
-    "event": [
-     "demonstrat"
-    ],
-    "industry": [
-     "construction"
-    ],
-    "novelty": [
-     "demonstrat"
-    ]
-   }
-  },
-  {
    "title": "From specialised chips to European resilience: VTT scales up its semiconductor capabilities",
    "summary": "From specialised chips to European resilience: VTT scales up its semiconductor capabilities Europe’s semiconductor challenge is not simply to manufacture more chips. It is to ensure that European companies can design, develop, pilot and scale up specialised chips on which future industries depend. VTT is strengthening that capacity by expanding its cleanrooms, European pilot line capabilities and industrial partnerships. Semiconductors underpin artificial intelligence (AI), 5G and 6G communications, electrified transport, industrial automation, healthcare, defence, space systems and quantum co",
    "url": "https://doi.org/10.66233/innp-028-30463",
@@ -3084,6 +2979,35 @@
     ],
     "industry": [
      "port"
+    ]
+   }
+  },
+  {
+   "title": "Hierarchical topology-aware planning and control of underwater vehicle–manipulator systems in confined environments",
+   "summary": "This paper addresses autonomous intervention with an underwater vehicle–manipulator system (UVMS) in confined, cluttered, and partially known environments, where narrow passages and uncertain execution may cause the robot to enter unrecoverable regions. We propose MANTA , a three-layer hierarchical planning-and-control framework coupling passage accessibility, manipulation feasibility, and closed-loop execution. The first layer performs global connectivity reasoning in a conservative reduced base space to extract traversable corridor candidates. The second refines base paths and optimizes arm ",
+   "url": "https://doi.org/10.1016/j.oceaneng.2026.130289",
+   "date": "2026-12-25",
+   "source": "Ocean Engineering",
+   "institutions": [
+    "Norwegian University of Science and Technology",
+    "Polytechnic University of Bari",
+    "University of Padua"
+   ],
+   "id": "e47c46e44821e94b",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-26",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "autonomous"
+    ],
+    "industry": [
+     "vehicle"
+    ],
+    "novelty": [
+     "first"
     ]
    }
   },
@@ -3234,6 +3158,35 @@
     ],
     "industry": [
      "vehicle"
+    ]
+   }
+  },
+  {
+   "title": "Barriers and Pathways for Hydrogen Refuelling Station Deployment: Expert Insights on Economic, Sociotechnical, and Policy Challenges",
+   "summary": "Hydrogen refuelling stations (HRSs) are essential to the transition towards a hydrogen-based energy system, yet their deployment faces interconnected economic, technical, social, and regulatory challenges. This study analyses an international expert survey through quantitative and qualitative methods to assess implementation barriers, perceived safety risks, resolution progress, and mitigation strategies. High capital and operational costs, limited fuel cell vehicle demand, regulatory complexity, and inadequate government subsidies and initiatives emerged as the main barriers. Insufficient veh",
+   "url": "https://doi.org/10.1016/j.ijhydene.2026.159448",
+   "date": "2026-12-24",
+   "source": "International Journal of Hydrogen Energy",
+   "institutions": [
+    "Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas",
+    "Chinese Academy of Sciences",
+    "Institute of Geographic Sciences and Natural Resources Research",
+    "Institute of Materials and Systems for Sustainability, Nagoya University",
+    "Institutes of Innovation for Future Society, Nagoya University",
+    "Nagoya University"
+   ],
+   "id": "bdf6aff871b6467e",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-26",
+   "score": 5,
+   "hits": {
+    "event": [
+     "deployment"
+    ],
+    "tech": [
+     "hydrogen"
     ]
    }
   },
@@ -4200,111 +4153,6 @@
    }
   },
   {
-   "title": "Distributed learning-based contraction observer for interconnected autonomous nonlinear systems",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.16833v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "274c09d94a6a57a3",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "event": [
-     "contract"
-    ],
-    "tech": [
-     "autonomous"
-    ]
-   }
-  },
-  {
-   "title": "Edge-mediated quantum state transfer in Su-Schrieffer-Heeger chains: Resonance, scalability, and disorder compensation",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.17290v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "bb9e71081bff6060",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "quantum"
-    ]
-   }
-  },
-  {
-   "title": "Braiding eigenvalues around a third-order exceptional point on superconducting quantum computers",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.16927v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "9f7c265e90172867",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "quantum"
-    ]
-   }
-  },
-  {
-   "title": "Banana codes: High-Rate Planar Quantum Error Correction",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.16538v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "f487b7548784b83f",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "quantum"
-    ]
-   }
-  },
-  {
-   "title": "Optimal regulation of quantum gate fidelity with linear-quadratic-Gaussian control",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.15901v1",
-   "date": "2026-12-09",
-   "source": "",
-   "id": "f3a0bd3db5656686",
-   "feed": "arXiv Systems & Control",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "event": [
-     "regulation"
-    ],
-    "tech": [
-     "quantum"
-    ]
-   }
-  },
-  {
    "title": "A Multimuscle Surface EMG Study Relating Perceived Fatigue and Clinician-Rated Muscle Tightness During Isometric Contraction",
    "summary": "Muscle fatigue lacks a universally accepted assessment standard; while commonly used approaches, such as self-report or clinician palpation, are subjective and episodic for continuous monitoring. Surface electromyography (sEMG) provides objective, real-time information but remains underutilized due to poor interpretability, leaving a gap between sensor-derived measures and clinical practice. To address this, we collected high-quality sEMG signals from nine upper-limb muscles in 40 participants performing an isometric task, with fatigue evaluated by both clinicians and participants. First, by c",
    "url": "https://doi.org/10.64898/2026.12.09.26368929",
@@ -4399,28 +4247,6 @@
    }
   },
   {
-   "title": "How many large language models does title-abstract screening need? Theory, two replications and an evaluation at real prevalence",
-   "summary": "Background and ObjectivesResearchers increasingly combine large language models (LLMs) to screen titles and abstracts, assuming that more models make screening safer. We estimated how many models a screening ensemble needs, given correlated errors, and tested the answer on independent reviews and at real prevalence.\n\nMethodsWe modelled correlated votes with a beta-binomial model and estimated, by bootstrap, the smallest ensemble capturing 95% of the net-benefit gain attainable over the best single model, accounting for human reading time and machine cost. Eleven LLMs from four developers voted",
-   "url": "https://doi.org/10.64898/2026.11.25.26369001",
-   "date": "2026-11-27",
-   "source": "medrxiv",
-   "id": "dd5fbe2bbbdcff4a",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-11",
-   "score": 5,
-   "hits": {
-    "event": [
-     "researchers"
-    ],
-    "tech": [
-     "large language model",
-     "llm"
-    ]
-   }
-  },
-  {
    "title": "Rapid room-temperature fabrication of a robust and self-healing conductive hydrogel via lignin-Ag/Fe(3+) dual catalysis for wearable sensors.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43072684/",
@@ -4460,6 +4286,60 @@
     ],
     "novelty": [
      "pilot"
+    ]
+   }
+  },
+  {
+   "title": "Thymol- and Carvacrol-Derived Hydrazones Incorporating Azole and Pyrrolidine Motifs: DFT-Supported Stereochemical Analysis with Antimicrobial and Anticancer Evaluation",
+   "summary": "As naturally occurring monoterpenoids, thymol and carvacrol serve as valuable bioactive scaffolds for the development of new therapeutic compounds through chemical modification. In the present study, we designed and synthesized a series of novel thymol- and carvacrol-based hydrazones featuring azole (pyrazole, imidazole, triazole, and benzimidazole) and pyrrolidine moieties as potential antimicrobial and anticancer agents. The final hydrazones were obtained through the condensation of thymol- and carvacrol-derived hydrazides with in-house synthesized benzaldehydes bearing the corresponding nit",
+   "url": "https://doi.org/10.1021/acsomega.6c09936",
+   "date": "2026-12-25",
+   "source": "ACS Omega",
+   "institutions": [
+    "Atatürk University",
+    "Erciyes University",
+    "Hacettepe University",
+    "Oslo University Hospital",
+    "University of Belgrade",
+    "University of Oslo"
+   ],
+   "id": "9a437d6a14f2a10b",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-26",
+   "score": 4,
+   "hits": {
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "novel"
+    ]
+   }
+  },
+  {
+   "title": "Rapid design and manufacturing of custom multimaterial freeform lenses",
+   "summary": "This paper presents a rapid process for custom multimaterial freeform optics using inkjet-based additive manufacturing (AM). The workflow integrates optical design (via Anax Hyperion™ software), prototyping, and measurements with a feedback loop to produce custom freeform lenses. Two freeform lenses were fabricated: a flat-top lens generating a uniform square illumination pattern and a logo lens. A dual-material printing strategy – using optical ink and absorbing ink for simultaneous embedded absorber and support fabrication – improved geometric fidelity, eliminated stray light, and enhanced o",
+   "url": "https://doi.org/10.1051/jeos/2026072",
+   "date": "2026-12-25",
+   "source": "Journal of the European Optical Society Rapid Publications",
+   "institutions": [
+    "Keio University",
+    "University of Eastern Finland"
+   ],
+   "id": "8c98b7285f66f6bd",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "kind": "research",
+   "domain_hint": "Materials",
+   "collected": "2026-12-26",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "additive manufacturing"
+    ],
+    "industry": [
+     "manufactur"
     ]
    }
   },
@@ -4724,6 +4604,33 @@
    }
   },
   {
+   "title": "The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging",
+   "summary": "Traffic uncertainty poses a particular challenge for electric vehicle routing, where travel-time fluctuations interact with customer time windows, battery constraints, and recharging operations. Historical traffic data can improve routing reliability, but richer traffic representations do not necessarily lead to better operational decisions. This paper investigates which characteristics of traffic uncertainty are worth learning and how their operational value depends on the flexibility of routing decisions and the stage at which traffic information is incorporated into the planning process. Us",
+   "url": "https://arxiv.org/abs/2612.41342",
+   "date": "2026-12-24",
+   "source": "arXiv",
+   "institutions": [
+    "Eindhoven University of Technology",
+    "Norwegian University of Science and Technology",
+    "Sapienza University of Rome"
+   ],
+   "id": "1f30b65d91d54668",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-26",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "battery",
+     "charging"
+    ],
+    "industry": [
+     "vehicle"
+    ]
+   }
+  },
+  {
    "title": "Co-Evolving Large Language Model with Vehicle Routing Solver: An LLM-Evolved Hybrid Genetic Search",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.39417v1",
@@ -4904,35 +4811,6 @@
     ],
     "novelty": [
      "scalable"
-    ]
-   }
-  },
-  {
-   "title": "FRIDA: Finding Rotation In ultra-Diffuse gAlaxies",
-   "summary": "Gas-rich ultra-diffuse galaxies (UDGs) provide powerful and novel tests of galaxy formation models at low stellar surface densities. However, the structure of their neutral atomic hydrogen (H I) reservoirs remains poorly constrained, despite H I being their dominant baryonic component, hampering our understanding of this population. We present the Finding Rotation In ultra-Diffuse gAlaxies (FRIDA) programme, a 250 h MeerKAT programme complemented by existing Very Large Array data, providing high-resolution H I imaging of 12 gas-rich UDGs. By expanding the number of UDGs with high-resolution H ",
-   "url": "https://doi.org/10.1051/0004-6361/202663521",
-   "date": "2026-12-23",
-   "source": "Astronomy and Astrophysics",
-   "institutions": [
-    "Arcetri Astrophysical Observatory",
-    "Ghent University",
-    "Indiana University",
-    "Leiden Observatory",
-    "Leiden University",
-    "Netherlands Institute for Radio Astronomy"
-   ],
-   "id": "4f143d288664a952",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-24",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "hydrogen"
-    ],
-    "novelty": [
-     "novel"
     ]
    }
   },
@@ -5287,23 +5165,31 @@
    }
   },
   {
-   "title": "Fabrication of symmetric LiFePO4-Li7La3Zr2O12-LiFePO4 structures by tape casting and infiltration",
-   "summary": "Garnet-type Li 7 La 3 Zr 2 O 12 (LLZO) is a promising solid electrolyte for solid-state batteries, but fabrication of low-resistance interfaces with cathode active materials remains challenging. Here, tri-layered Al-doped LLZO scaffolds, comprising a dense central electrolyte and hierarchical porous outer layers, were produced by tape casting, lamination, debinding, and sintering. The resulting porous layers exhibited approximately 45-50 vol% porosity and a median pore radius of 15.6 μm. Carbon-coated LiFePO 4 (LFP) particles were subsequently introduced by repeated suspension infiltration und",
-   "url": "https://doi.org/10.1016/j.ceramint.2026.156017",
+   "title": "Remote cognitive assessment and plasma p‐tau217 for preclinical Alzheimer’s disease risk stratification in the real AD study",
+   "summary": "Background Early identification of individuals at risk for Alzheimer’s disease (AD) in the general population is important for timely disease‐modifying interventions. Plasma p‐tau217 is a well‐validated blood‐based biomarker (BBM) of AD pathology, and unsupervised, remotely administered digital cognitive assessments (DCAs) offer a scalable method for evaluating cognitive function. In this study, we assessed a fully remote approach combining plasma p‐tau217 with a DCA (neotiv Remote Digital Memory Composite, RDMC) to explore a two‐dimensional risk stratification framework. Methods A total of N ",
+   "url": "https://doi.org/10.1002/alz71973_012698",
    "date": "2026-12-22",
-   "source": "Ceramics International",
+   "source": "Alzheimer's & Dementia",
    "institutions": [
-    "SINTEF Industry"
+    "Eli Lilly (United States)",
+    "German Center for Neurodegenerative Diseases",
+    "Institut für Schlaganfall- und Demenzforschung",
+    "Ludwig-Maximilians-Universität München",
+    "Lund University",
+    "Munich Cluster for Systems Neurology"
    ],
-   "id": "343bbfc50a19355c",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "id": "195e9ccc38459b8c",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
    "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-25",
+   "domain_hint": "Materials",
+   "collected": "2026-12-26",
    "score": 4,
    "hits": {
-    "tech": [
-     "solid-state"
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "scalable"
     ]
    }
   },
@@ -6461,66 +6347,6 @@
     ],
     "industry": [
      "hospital"
-    ]
-   }
-  },
-  {
-   "title": "Alloy Engineering of Chiral-Anomaly Transport Signatures into a Group-IV Semiconductor",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.16474v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "f0918afe120d134e",
-   "feed": "arXiv Materials (batteries, magnets, catalysts)",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-11",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "semiconductor"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "Mechanical and Structural Properties of Ultra-Low-Density Silica Aerogels Prepared by a Thermally Assisted One-Step TMOS Route",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.16396v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "39f731288856d3d2",
-   "feed": "arXiv Materials (batteries, magnets, catalysts)",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-11",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Ultra"
-    ]
-   }
-  },
-  {
-   "title": "A dual elastic network model of stress transmission in disordered fiber-matrix composites",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.16232v1",
-   "date": "2026-12-10",
-   "source": "",
-   "id": "73330483a1bdc11d",
-   "feed": "arXiv Applied Physics",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-11",
-   "score": 4,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "industry": [
-     "transmission"
     ]
    }
   },

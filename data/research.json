@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-26T10:56+00:00",
- "count": 270,
+ "generated": "2026-12-27T11:07+00:00",
+ "count": 264,
  "items": [
   {
    "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
@@ -697,62 +697,6 @@
     ],
     "novelty": [
      "efficiency"
-    ]
-   }
-  },
-  {
-   "title": "Integrative machine learning and network biology approaches for structural and functional analysis of Mycobacterium tuberculosis β-carbonic anhydrase 3",
-   "summary": "Mycobacterium tuberculosis β-carbonic anhydrase 3 (β-CA3) is a potential antimicrobial target, and human-target interactions are relevant to inhibitor selectivity. We developed SEQ-Eclipse (https://seqeclipse.streamlit.app/), a Python-based web server that connects sequence and structural characterisation with small-molecule analysis. Its tools cover physicochemical properties, phosphorylation, disorder, functional classification, BLAST, multiple sequence alignment, protein-interaction mapping and structure prediction. Phylogenetic analysis indicated conservation across bacterial species, whil",
-   "url": "https://doi.org/10.1007/s13721-026-00929-7",
-   "date": "2026-12-11",
-   "source": "Network Modeling Analysis in Health Informatics and Bioinformatics",
-   "institutions": [
-    "Tampere University"
-   ],
-   "id": "902f30b67dabe377",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-12",
-   "score": 7,
-   "hits": {
-    "tech": [
-     "machine learning"
-    ],
-    "companies": [
-     "Eclipse"
-    ]
-   }
-  },
-  {
-   "title": "Towards genuine coexistence: Per-satellite emission and radiation limits to protect radio astronomy and geodetic VLBI at 1–14 GHz from satellite constellations",
-   "summary": "To meet its science goals, the radio astronomy service (RAS) relies on opportunistic access to spectrum allocated mostly to other services, with few bands protected on a primary basis. The unprecedented proliferation of non-geostationary satellite orbit (NGSO) constellations threatens this mode of operation. Geodetic very long baseline interferometry (VLBI) is a vulnerable application of RAS: it provides the fundamental link between the celestial and terrestrial reference frames and is the only technique that uniquely determines UT1 minus − $-$ UTC. The next-generation geodetic VLBI Global Obs",
-   "url": "https://doi.org/10.1017/pasa.2026.10283",
-   "date": "2026-12-11",
-   "source": "Publications of the Astronomical Society of Australia",
-   "institutions": [
-    "California Institute of Technology",
-    "Chalmers University of Technology",
-    "Commonwealth Scientific and Industrial Research Organisation",
-    "Federal Agency for Cartography and Geodesy",
-    "Max Planck Institute for Radio Astronomy",
-    "Netherlands Institute for Radio Astronomy"
-   ],
-   "id": "6265490c6d920434",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-12",
-   "score": 7,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "satellite"
-    ],
-    "industry": [
-     "port"
     ]
    }
   },
@@ -2713,51 +2657,6 @@
    }
   },
   {
-   "title": "US to impose export controls on quantum computing technology",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-impose-export-quantum-technology.html",
-   "date": "2026-12-12",
-   "source": "",
-   "id": "83329737af4b6704",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-12",
-   "score": 6,
-   "hits": {
-    "event": [
-     "export control"
-    ],
-    "tech": [
-     "quantum"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
-   "title": "OpenAI launches new model amid growing calls to slow AI race",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-openai-ai.html",
-   "date": "2026-12-12",
-   "source": "",
-   "id": "832c165968a7c302",
-   "feed": "Phys.org Technology",
-   "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-12",
-   "score": 6,
-   "hits": {
-    "event": [
-     "launches"
-    ],
-    "companies": [
-     "OpenAI"
-    ]
-   }
-  },
-  {
    "title": "Lead Time Uncertainty and Hydrogen Infrastructure Investment: A System Dynamics Analysis of Capacity Expansion, Demand Foresight, and Market Effects",
    "summary": "This study examines how uncertainty in infrastructure construction lead times affects the cost, performance, and resilience of Sweden’s hydrogen transition using system dynamics modeling. A comprehensive uncertainty analysis was performed, combining five investment planning scenarios with 64 lead time combinations for hydrogen production facilities, electricity grid reinforcement, and hydrogen pipeline infrastructure. To assess the influence of investment behavior, the study compared three capacity expansion strategies: Baseline, Reactive, and Proactive. Two additional scenarios examined the e",
    "url": "https://doi.org/10.3390/en19246078",
@@ -2784,36 +2683,6 @@
     ],
     "geo": [
      "sweden"
-    ]
-   }
-  },
-  {
-   "title": "Exploring Traffic-Enhanced New Particle Formation Events through Machine Learning and Explainable Artificial Intelligence",
-   "summary": "New particle formation (NPF) is a major source of atmospheric aerosol particles and a key contributor to particle-number concentrations in urban environments. Here, we predict NPF at two urban sites in central Europe using machine learning (ML) applied to chemical ionization mass spectrometry (CIMS) signals. To identify the best representation of oxygenated organic vapors for ML prediction, we evaluated models using individual compound concentrations and signals grouped into volatility classes or positive matrix factorization factors. The results reveal that post-preprocessing CIMS signals imp",
-   "url": "https://doi.org/10.1021/acs.est.6c13489",
-   "date": "2026-12-11",
-   "source": "Environmental Science & Technology",
-   "institutions": [
-    "Aalto University",
-    "King Abdulaziz University",
-    "Leibniz Institute for Tropospheric Research",
-    "Munich Center for Machine Learning",
-    "Tampere University",
-    "Technical University of Munich"
-   ],
-   "id": "308a87a8b8503b9a",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-12",
-   "score": 6,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "artificial intelligence",
-     "machine learning"
     ]
    }
   },
@@ -2909,34 +2778,6 @@
    }
   },
   {
-   "title": "From specialised chips to European resilience: VTT scales up its semiconductor capabilities",
-   "summary": "From specialised chips to European resilience: VTT scales up its semiconductor capabilities Europe’s semiconductor challenge is not simply to manufacture more chips. It is to ensure that European companies can design, develop, pilot and scale up specialised chips on which future industries depend. VTT is strengthening that capacity by expanding its cleanrooms, European pilot line capabilities and industrial partnerships. Semiconductors underpin artificial intelligence (AI), 5G and 6G communications, electrified transport, industrial automation, healthcare, defence, space systems and quantum co",
-   "url": "https://doi.org/10.66233/innp-028-30463",
-   "date": "2026-12-10",
-   "source": "The Innovation Platform",
-   "institutions": [
-    "VTT Technical Research Centre of Finland"
-   ],
-   "id": "0da6453a4de02986",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-12",
-   "score": 6,
-   "hits": {
-    "tech": [
-     "semiconductor",
-     "chip"
-    ],
-    "industry": [
-     "manufactur"
-    ],
-    "novelty": [
-     "pilot"
-    ]
-   }
-  },
-  {
    "title": "Artificial intelligence in diabetic retinopathy: From deep learning to foundation models, clinical translation, and real-world deployment.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42906863/",
@@ -2959,26 +2800,75 @@
    }
   },
   {
-   "title": "The effect of IL confinement on the micro-interface environment of composite solid-state electrolytes",
-   "summary": "This study investigates the role of IL-confined thickness on SiO 2 fillers, revealing that an optimal thickness balances salt dissociation and ion crowding to enhance Li + transport and cycling stability.",
-   "url": "https://doi.org/10.1039/d6im00183a",
-   "date": "2027-01-01",
-   "source": "Industrial Chemistry and Materials",
-   "institutions": [
-    "Luleå University of Technology"
-   ],
-   "id": "798e4ccab60f976b",
-   "feed": "OpenAlex Nordic – materials and manufacturing",
+   "title": "The emerging role of artificial intelligence in cardiac transplantation.",
+   "summary": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242701/",
+   "date": "2027-02-01",
+   "source": "Current opinion in organ transplantation",
+   "id": "98424798e65fec3a",
+   "feed": "PubMed – AI diagnostics and imaging",
    "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-12",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-27",
+   "score": 5,
+   "hits": {
+    "event": [
+     "plant"
+    ],
+    "tech": [
+     "artificial intelligence"
+    ]
+   }
+  },
+  {
+   "title": "Comparative life cycle assessment of a novel modular molten salt thermal energy storage system for industrial heat decarbonisation",
+   "summary": "Decarbonisation of industrial heat supply is critical for achieving climate targets, yet the environmental performance of flexible power-to-heat systems remains insufficiently assessed at the system level. This study presents a cradle-to-grave life cycle assessment of a novel modular molten-salt-based power-to-heat system for medium-temperature industrial steam generation. Six alternative configurations are considered, including natural gas boilers, direct electric boilers (with and without storage), and parabolic trough concentrating solar thermal systems. Technology-specific sizing and hourl",
+   "url": "https://doi.org/10.1016/j.enconman.2026.122566",
+   "date": "2026-12-26",
+   "source": "Energy Conversion and Management",
+   "institutions": [
+    "KTH Royal Institute of Technology"
+   ],
+   "id": "e793c86fdc1816cc",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-27",
    "score": 5,
    "hits": {
     "tech": [
-     "solid-state"
+     "energy storage"
+    ],
+    "novelty": [
+     "novel"
+    ]
+   }
+  },
+  {
+   "title": "Electrification of construction sites with industrial BEVs: Flexibility market participation and solar PV matching through smart charging and V2G",
+   "summary": "Electrification is expanding across several end-use sectors, including construction, where industrial battery electric vehicles are emerging as an alternative to conventional diesel-powered machinery. While construction-site electrification can reduce local emissions, it also introduces new challenges for the power grid, particularly in terms of increased electricity demand, peak loads, and interaction with intermittent renewable generation. At the same time, the large battery capacities of industrial electric vehicles create opportunities for smart charging, vehicle-to-grid (V2G) operation, e",
+   "url": "https://doi.org/10.1016/j.enconman.2026.122530",
+   "date": "2026-12-26",
+   "source": "Energy Conversion and Management",
+   "institutions": [
+    "Mälardalen University",
+    "Tianjin University of Commerce",
+    "Uppsala University"
+   ],
+   "id": "1b1a8aeba9804b79",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-27",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "battery",
+     "charging"
     ],
     "industry": [
-     "port"
+     "vehicle",
+     "construction"
     ]
    }
   },
@@ -4037,52 +3927,23 @@
    }
   },
   {
-   "title": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
-   "summary": "",
-   "url": "https://techxplore.com/news/2026-12-maryland-state-declare-emergency-cyberattacks.html",
-   "date": "2026-12-12",
-   "source": "",
-   "id": "d64f82fcd6b2627b",
-   "feed": "Phys.org Technology",
+   "title": "Serial Acquisition of radiofrequency pulse MOdes (SAMO) to mitigate B1+ inhomogeneity in diffusion MRI at 7T",
+   "summary": "The non-uniform distribution of the transmit radiofrequency (RF) or B1+ field remains a technical challenge limiting the use of diffusion MRI at ultra-high field. The aim of this study was to investigate a simple and pragmatic technique for mitigating B1+ inhomogeneity in diffusion MRI at 7T, using serial acquisition of radiofrequency pulse modes (SAMO). Eleven healthy participants were scanned on a 7T MRI scanner. Two sets of diffusion MRI data were acquired serially with the RF transmit coil set to two distinct phase modes: one with a 45-degree phase increment (circularly polarised or CP mod",
+   "url": "https://doi.org/10.64898/2026.12.07.771235",
+   "date": "2026-12-13",
+   "source": "biorxiv",
+   "id": "97bc83313947c87f",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
    "kind": "research",
-   "domain_hint": "",
-   "collected": "2026-12-12",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-27",
    "score": 5,
    "hits": {
     "event": [
-     "cyberattack"
+     "acquisition"
     ],
-    "industry": [
-     "government"
-    ],
-    "novelty": [
-     "first"
-    ]
-   }
-  },
-  {
-   "title": "Improving vineyard fractional vegetation cover estimation through phenology-based endmember calibration integrating satellite and UAV imagery",
-   "summary": "Satellite and unmanned aerial vehicle (UAV) remote sensing enables monitoring of vineyard spatio-temporal variability through vegetation indices (VIs) and canopy metrics. Fractional vegetation cover (Fc) is particularly relevant in vertically trained vineyards, where incomplete soil coverage results in mixed satellite pixels. Conventional relative abundance (RA) approaches rely on static vegetation endmembers, overlooking their phenological variability and the absence of fully vegetated 10 m pixels. This study aimed to advance NDVI-based abundance models by redefining the upper vegetation endm",
-   "url": "https://doi.org/10.1016/j.compag.2026.112798",
-   "date": "2026-12-11",
-   "source": "Computers and Electronics in Agriculture",
-   "institutions": [
-    "Aarhus University",
-    "University of Palermo"
-   ],
-   "id": "47cfaedae19e6294",
-   "feed": "OpenAlex Nordic – sensing, connectivity, space",
-   "kind": "research",
-   "domain_hint": "Sensing",
-   "collected": "2026-12-12",
-   "score": 5,
-   "hits": {
     "tech": [
-     "satellite",
-     "uav"
-    ],
-    "industry": [
-     "vehicle"
+     "fusion"
     ]
    }
   },
@@ -4223,51 +4084,6 @@
    }
   },
   {
-   "title": "Recovering Missing Regulations by Multiplex Graph Aggregation of GRN Predictions (Technical Report)",
-   "summary": "Gene regulatory networks (GRNs) capture the complex gene interactions underlying biological systems. However, existing GRN inference models face technical challenges in recovering faithful GRNs from single-cell RNA sequencing data in an unsupervised setting. GRN aggregation has been proposed to leverage the wisdom of different GRN models and improve overall performance, but aggregation methods either train on ground-truth edges, overlook the network nature of GRNs, or are computationally expensive. To bridge this gap, we propose MuxGRN, a novel GRN aggregation method that leverages multiplex l",
-   "url": "https://doi.org/10.64898/2026.11.16.767195",
-   "date": "2026-11-28",
-   "source": "biorxiv",
-   "id": "058c1f793536a6a3",
-   "feed": "bioRxiv – bioengineering and synthetic biology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-12",
-   "score": 5,
-   "hits": {
-    "event": [
-     "regulation"
-    ],
-    "industry": [
-     "port"
-    ],
-    "novelty": [
-     "novel"
-    ]
-   }
-  },
-  {
-   "title": "Rapid room-temperature fabrication of a robust and self-healing conductive hydrogel via lignin-Ag/Fe(3+) dual catalysis for wearable sensors.",
-   "summary": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43072684/",
-   "date": "2027-01-01",
-   "source": "International journal of biological macromolecules",
-   "id": "3fa5cb1dadf08ab3",
-   "feed": "PubMed – surgical robotics and devices",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-12",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "sensor"
-    ],
-    "industry": [
-     "bus"
-    ]
-   }
-  },
-  {
    "title": "Feasibility of Longitudinal Home Monitoring of Nocturnal Transcutaneous CO(2) and Relationship to Standard Respiratory Measures in Patients With ALS: A Pilot Cohort Study.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42954000/",
@@ -4286,6 +4102,31 @@
     ],
     "novelty": [
      "pilot"
+    ]
+   }
+  },
+  {
+   "title": "Hybrid Microgrid Systems for Energy Resilience in Fully Automated Industrial Logistics Centres",
+   "summary": "The transition to resilient, low-carbon energy systems is increasingly important for automated industrial facilities facing rising energy costs and supply risks. This study evaluates the techno-economic performance and resilience potential of hybrid microgrids at IKEA’s Malacky Packaging & Distribution Centre in Slovakia. Using reported HOMER results, a grid-only baseline is compared over 25 years with photovoltaic generation and battery energy storage (PV+BESS), and photovoltaic generation, battery energy storage and wind power (PV+BESS+Wind). Grid-only supply has no upfront on-site generatio",
+   "url": "https://doi.org/10.5281/zenodo.25652318",
+   "date": "2026-12-26",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "institutions": [
+    "Blekinge Institute of Technology"
+   ],
+   "id": "b9a9677c0cbc3c3e",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-27",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "grid"
+    ],
+    "industry": [
+     "logistics",
+     "port"
     ]
    }
   },
@@ -4340,6 +4181,58 @@
     ],
     "industry": [
      "manufactur"
+    ]
+   }
+  },
+  {
+   "title": "Investigating Inductive Biases for Machine Learning Emulation of Sudden Stratospheric Warmings in Idealized Isca Simulations",
+   "summary": "Machine‐learning emulators are increasingly used for weather prediction and have the potential to extend skill on subseasonal‐to‐seasonal timescales by learning dynamically important sources of predictability. A key challenge is whether the models can exploit predictability anchors, such as stratospheric variability, that influence tropospheric circulation beyond short lead times. We test how architectural inductive bias affects emulation of sudden stratospheric warming (SSW) dynamics using paired idealized Isca simulations that differ only in an imposed wave‐2 heating perturbation. Across con",
+   "url": "https://doi.org/10.1029/2026gl125017",
+   "date": "2026-12-25",
+   "source": "Geophysical Research Letters",
+   "institutions": [
+    "Technical University of Denmark",
+    "University of Cambridge",
+    "University of Exeter"
+   ],
+   "id": "aa9fd5520e5a4b99",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-27",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "machine learning"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
+   "title": "Disease-specific survival in patients with hypopharyngeal squamous cell carcinoma: a machine learning model",
+   "summary": "Background: Management of hypopharyngeal squamous cell carcinoma (HSCC) remains challenging due to late-stage diagnosis, functional morbidity, and poor prognosis. Objectives: The objectives of this exploratory study are to: (i) develop a machine learning (ML) model using multiparametric input variables (patient-, tumor-, and treatment-related variables) obtained from the Surveillance, Epidemiology, and End Results (SEER) program, ii) compare disease-specific survival (DSS) across the distinct anatomic hypopharyngeal subsites, and iii) explore the prognostic contribution of the input variables ",
+   "url": "https://doi.org/10.1080/00016489.2026.2777134",
+   "date": "2026-12-25",
+   "source": "Acta Oto-Laryngologica",
+   "institutions": [
+    "Helsinki University Hospital",
+    "Karolinska Institutet",
+    "Karolinska University Hospital",
+    "Libyan Authority for Scientific Research",
+    "University of Helsinki",
+    "University of Turku"
+   ],
+   "id": "0b7076e7fda3d82c",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2026-12-27",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "machine learning"
     ]
    }
   },
@@ -4449,58 +4342,6 @@
    }
   },
   {
-   "title": "Galvani Potential Difference and Ion Pairing Boost the Voltage of a Proof-of-Concept Microemulsion-Based Flow Battery",
-   "summary": "A Galvani potential difference Δowϕ between immiscible electrolytes can add up to several hundred millivolts to a battery voltage. We exploit it in a proof-of-concept flow battery whose oil-in-water microemulsion negolyte contains decamethylferrocene (DMFc) and the potential-determining salt (PDS) lithium tetrakis(pentafluorophenyl)borate (LiTB). Raising the PDS concentration from 10 to about 353 mM increases the battery voltage from 0.195 to 0.925 V. Cyclic voltammetry attributes 344 mV of this gain to ion pairing of TB– with DMFc+, dominant below 160 mM LiTB, and 386 mV to the Galvani potent",
-   "url": "https://doi.org/10.1021/acs.jpclett.6c03746",
-   "date": "2026-12-24",
-   "source": "The Journal of Physical Chemistry Letters",
-   "institutions": [
-    "Aalto University",
-    "Polish Academy of Sciences",
-    "Universitat de València",
-    "University of Turku"
-   ],
-   "id": "6dfa6542a282383c",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-25",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "battery"
-    ]
-   }
-  },
-  {
-   "title": "Optimisation of the performance of sodium borohydride, a highly efficient hydrogen carrier, by using skeletal Raney-type Fe,Co,Ni-based materials as catalysts",
-   "summary": "Sodium borohydride (NaBH 4 ) is an outstanding hydrogen carrier as it provides more than 200 g H 2 /kg NaBH 4 , is safe for storage, transportation and use, and offers controllable rates of hydrogen supply. However, practical utilisation of NaBH 4 -based systems requires the use of efficient and inexpensive catalysts capable of providing rapid hydrogen release under strongly alkaline solutions needed to stabilise NaBH 4 . In this work, skeletal Ni–Co–Fe-based catalysts with controlled compositions (Ni, Co, Fe, Ni Co, Ni Fe, Co Fe, and Ni–Co–Fe) were synthesized by selective leaching of alumini",
-   "url": "https://doi.org/10.1016/j.est.2026.126503",
-   "date": "2026-12-24",
-   "source": "Journal of Energy Storage",
-   "institutions": [
-    "Department of Physical Chemistry of Fossil Fuels of the Institute of Physical-Organic Chemistry and Coal Chemistry named after L. M. Lytvynenko of the National Academy of Sciences of Ukraine",
-    "G.V. Karpenko Physical-Mechanical Institute",
-    "Institute for Energy Technology",
-    "Lviv Polytechnic National University",
-    "Norwegian University of Science and Technology"
-   ],
-   "id": "37e27dcef8026ca0",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-25",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "hydrogen"
-    ],
-    "industry": [
-     "port"
-    ]
-   }
-  },
-  {
    "title": "3D printing for middle ear prostheses: Tensile characterization and finite element assessment of nano-hydroxyapatite-coated resin and cast PMMA/nHAp composites",
    "summary": "",
    "url": "https://doi.org/10.1016/j.bprint.2026.e00515",
@@ -4600,33 +4441,6 @@
     ],
     "novelty": [
      "first"
-    ]
-   }
-  },
-  {
-   "title": "The Operational Value of Learned Traffic Information in Electric Vehicle Routing and Recharging",
-   "summary": "Traffic uncertainty poses a particular challenge for electric vehicle routing, where travel-time fluctuations interact with customer time windows, battery constraints, and recharging operations. Historical traffic data can improve routing reliability, but richer traffic representations do not necessarily lead to better operational decisions. This paper investigates which characteristics of traffic uncertainty are worth learning and how their operational value depends on the flexibility of routing decisions and the stage at which traffic information is incorporated into the planning process. Us",
-   "url": "https://arxiv.org/abs/2612.41342",
-   "date": "2026-12-24",
-   "source": "arXiv",
-   "institutions": [
-    "Eindhoven University of Technology",
-    "Norwegian University of Science and Technology",
-    "Sapienza University of Rome"
-   ],
-   "id": "1f30b65d91d54668",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-26",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "battery",
-     "charging"
-    ],
-    "industry": [
-     "vehicle"
     ]
    }
   },
@@ -6242,6 +6056,28 @@
     ],
     "industry": [
      "nato"
+    ]
+   }
+  },
+  {
+   "title": "Fabrication of a Heart-on-a-Chip Platform for Scalable Cardiomyocyte Functional Analysis",
+   "summary": "The development of scalable and cost-efficient in vitro cardiac models remains a central challenge for translational disease modelling and drug screening. Here, we present a modular, low-cost Heart-on-a-Chip platform that integrates microfluidic chip fabrication strategies and controlled electrical stimulation for functional arrhythmia research. The system is based on a multilayer architecture fabricated using laser-cut PMMA, pressure-sensitive adhesive bonding, and sputter-deposited electrodes, enabling rapid prototyping, reproducible manufacturing, and automated liquid handling. A single chi",
+   "url": "https://doi.org/10.64898/2026.12.08.772190",
+   "date": "2026-12-13",
+   "source": "biorxiv",
+   "id": "0b250e711bccdea0",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2026-12-27",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "chip"
+    ],
+    "novelty": [
+     "scalable",
+     "low-cost"
     ]
    }
   },

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T11:07+00:00",
- "count": 264,
+ "generated": "2026-12-28T12:59+00:00",
+ "count": 265,
  "items": [
   {
    "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
@@ -497,36 +497,6 @@
     ],
     "novelty": [
      "demonstrat"
-    ]
-   }
-  },
-  {
-   "title": "A Review of Machine Learning for Solid-Adsorbent-Based CO2 Capture: From Material Discovery to Process Deployment",
-   "summary": "Solid adsorbents, including metal−organic frameworks (MOFs), zeolites, porous carbons, and amine-functionalized materials, are leading candidates for post-combustion CO2 capture and for direct air capture, but their development is slowed by two linked bottlenecks: the size of the candidate material space and the cost of evaluating each material inside a working separation process. Machine learning has become a practical way to address both. This review is organized around the pipeline that a real capture technology must traverse, from material discovery through property and dynamics prediction",
-   "url": "https://doi.org/10.1021/acs.energyfuels.6c04998",
-   "date": "2026-12-14",
-   "source": "Energy & Fuels",
-   "institutions": [
-    "Aalborg University",
-    "SINTEF Industry",
-    "Technical University of Denmark",
-    "University of Edinburgh"
-   ],
-   "id": "ad185447265c0825",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-13",
-   "score": 7,
-   "hits": {
-    "event": [
-     "deployment"
-    ],
-    "tech": [
-     "machine learning"
-    ],
-    "industry": [
-     "bus"
     ]
    }
   },
@@ -2821,6 +2791,55 @@
    }
   },
   {
+   "title": "Multiscale and Multiphysics Modelling of Structural Battery Full Cells",
+   "summary": "Batteries and systems operating today have been designed as to fulfil separate energy storage and load-bearing functions, strictly serving as monofunctional materials. This approach bounds the materials and components to being dedicated to individual purposes, limiting their ability to contribute to multiple functionalities simultaneously. Since batteries are integrated into systems solely for the purpose of energy storage, they introduceadditional weight, reducing the overall weight efficiency and limiting the potential for lightweight structural design. Structural battery composites present ",
+   "url": "https://research.chalmers.se/en/publication/555835",
+   "date": "2027-01-01",
+   "source": "Chalmers Research (Chalmers University of Technology)",
+   "institutions": [
+    "Chalmers University of Technology"
+   ],
+   "id": "94c91b33d838ca75",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2026-12-28",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "battery",
+     "energy storage"
+    ],
+    "novelty": [
+     "efficiency"
+    ]
+   }
+  },
+  {
+   "title": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
+   "summary": "",
+   "url": "https://techxplore.com/news/2026-12-uk-telecommunications-company-vodafone-digital.html",
+   "date": "2026-12-28",
+   "source": "",
+   "id": "caa24ec134e372af",
+   "feed": "Phys.org Technology",
+   "kind": "research",
+   "domain_hint": "",
+   "collected": "2026-12-28",
+   "score": 5,
+   "hits": {
+    "event": [
+     "cyberattack"
+    ],
+    "industry": [
+     "bus"
+    ],
+    "geo": [
+     "uk "
+    ]
+   }
+  },
+  {
    "title": "Comparative life cycle assessment of a novel modular molten salt thermal energy storage system for industrial heat decarbonisation",
    "summary": "Decarbonisation of industrial heat supply is critical for achieving climate targets, yet the environmental performance of flexible power-to-heat systems remains insufficiently assessed at the system level. This study presents a cradle-to-grave life cycle assessment of a novel modular molten-salt-based power-to-heat system for medium-temperature industrial steam generation. Six alternative configurations are considered, including natural gas boilers, direct electric boilers (with and without storage), and parabolic trough concentrating solar thermal systems. Technology-specific sizing and hourl",
    "url": "https://doi.org/10.1016/j.enconman.2026.122566",
@@ -4131,31 +4150,25 @@
    }
   },
   {
-   "title": "Thymol- and Carvacrol-Derived Hydrazones Incorporating Azole and Pyrrolidine Motifs: DFT-Supported Stereochemical Analysis with Antimicrobial and Anticancer Evaluation",
-   "summary": "As naturally occurring monoterpenoids, thymol and carvacrol serve as valuable bioactive scaffolds for the development of new therapeutic compounds through chemical modification. In the present study, we designed and synthesized a series of novel thymol- and carvacrol-based hydrazones featuring azole (pyrazole, imidazole, triazole, and benzimidazole) and pyrrolidine moieties as potential antimicrobial and anticancer agents. The final hydrazones were obtained through the condensation of thymol- and carvacrol-derived hydrazides with in-house synthesized benzaldehydes bearing the corresponding nit",
-   "url": "https://doi.org/10.1021/acsomega.6c09936",
-   "date": "2026-12-25",
-   "source": "ACS Omega",
+   "title": "Bioeconomic modeling and economic valuation of black soldier fly, Hermetia illucens (Diptera: Stratiomyidae) traits under a tropical production system",
+   "summary": "Production of larvae from the black soldier fly (BSF, Hermetia illucens) is emerging as an alternative source of protein in animal and aquaculture feeds by recycling diverse organic wastes in the Global South, where demand for sustainable and non-food-competing protein substitutes for animal feed is rapidly increasing. Despite growing adoption in tropical regions, economic values (EVs) of biological traits remain unquantified. We developed a deterministic bioeconomic model of a Ugandan commercial facility with a fixed harvest target of 3,750 kg wet larvae per 12-day production cycle. Biologica",
+   "url": "https://doi.org/10.1093/jee/toag363",
+   "date": "2026-12-26",
+   "source": "Journal of Economic Entomology",
    "institutions": [
-    "Atatürk University",
-    "Erciyes University",
-    "Hacettepe University",
-    "Oslo University Hospital",
-    "University of Belgrade",
-    "University of Oslo"
+    "Aarhus University",
+    "Makerere University",
+    "University of Nairobi"
    ],
-   "id": "9a437d6a14f2a10b",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "id": "bca7f43a3ddc4e65",
+   "feed": "OpenAlex Nordic – materials and manufacturing",
    "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-26",
+   "domain_hint": "Materials",
+   "collected": "2026-12-28",
    "score": 4,
    "hits": {
-    "industry": [
-     "port"
-    ],
-    "novelty": [
-     "novel"
+    "tech": [
+     "recycling"
     ]
    }
   },

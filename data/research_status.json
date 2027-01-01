@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31T12:15+00:00",
+ "run": "2027-01-01T12:44+00:00",
  "sources": [
   {
    "source": "arXiv Robotics",
@@ -14,7 +14,7 @@
    "type": "rss",
    "ok": true,
    "items": 80,
-   "new": 75,
+   "new": 77,
    "error": null
   },
   {
@@ -22,7 +22,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 8,
+   "new": 14,
    "error": null
   },
   {
@@ -30,7 +30,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 16,
+   "new": 37,
    "error": null
   },
   {
@@ -38,7 +38,7 @@
    "type": "rss",
    "ok": true,
    "items": 60,
-   "new": 8,
+   "new": 5,
    "error": null
   },
   {
@@ -62,79 +62,79 @@
    "type": "rss",
    "ok": true,
    "items": 50,
-   "new": 17,
+   "new": 12,
    "error": null
   },
   {
    "source": "OpenAlex Nordic – batteries, hydrogen, grid",
    "type": "openalex",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 50,
+   "new": 18,
+   "error": null
   },
   {
    "source": "OpenAlex Nordic – AI, robotics, autonomy",
    "type": "openalex",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 50,
+   "new": 26,
+   "error": null
   },
   {
    "source": "OpenAlex Nordic – materials and manufacturing",
    "type": "openalex",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 50,
+   "new": 19,
+   "error": null
   },
   {
    "source": "OpenAlex Nordic – sensing, connectivity, space",
    "type": "openalex",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 50,
+   "new": 10,
+   "error": null
   },
   {
    "source": "OpenAlex Nordic – health technology",
    "type": "openalex",
-   "ok": false,
-   "items": 0,
-   "new": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "items": 10,
+   "new": 2,
+   "error": null
   },
   {
    "source": "PubMed – AI diagnostics and imaging",
    "type": "pubmed",
    "ok": true,
    "items": 40,
-   "new": 2,
+   "new": 1,
    "error": null
   },
   {
    "source": "PubMed – surgical robotics and devices",
    "type": "pubmed",
-   "ok": true,
-   "items": 40,
-   "new": 2,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "new": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "bioRxiv – bioengineering and synthetic biology",
    "type": "rxiv",
    "ok": true,
-   "items": 3,
-   "new": 3,
+   "items": 9,
+   "new": 9,
    "error": null
   },
   {
    "source": "medRxiv – health informatics",
    "type": "rxiv",
    "ok": true,
-   "items": 1,
-   "new": 1,
+   "items": 3,
+   "new": 3,
    "error": null
   },
   {
@@ -150,7 +150,7 @@
    "type": "rss",
    "ok": true,
    "items": 30,
-   "new": 7,
+   "new": 2,
    "error": null
   },
   {
@@ -162,8 +162,8 @@
    "error": null
   }
  ],
- "ok": 15,
- "failed": 5,
- "new_items": 282,
- "kept": 254
+ "ok": 19,
+ "failed": 1,
+ "new_items": 378,
+ "kept": 266
 }

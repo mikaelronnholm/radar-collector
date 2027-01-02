@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T12:44+00:00",
- "count": 266,
+ "generated": "2027-01-02T11:24+00:00",
+ "count": 263,
  "items": [
   {
    "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
@@ -53,6 +53,40 @@
     ],
     "novelty": [
      "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "Intrinsic Cramér-Rao Bound based 6D Localization and Tracking for 5G/6G Systems",
+   "summary": "Localization and tracking are critical components of integrated sensing and communication (ISAC) systems, supporting advanced resource management, robust beamforming, and reliable operation through precise sensing. Precise tracking of the six-dimensional (6D) state, namely, 3D position and 3D orientation, is essential to mitigate beam misalignment. However, the unit-norm channel direction vectors and the orthogonality-constrained UE rotation matrix lie in non-Euclidean spaces, where a conventional CRB does not directly yield physically consistent uncertainty bounds. We therefore derive an intr",
+   "url": "https://doi.org/10.1109/tmc.2026.3769739",
+   "date": "2026-12-31",
+   "source": "IEEE Transactions on Mobile Computing",
+   "institutions": [
+    "Chalmers University of Technology",
+    "China University of Mining and Technology",
+    "Chungnam National University",
+    "Dalian University of Technology",
+    "Peng Cheng Laboratory",
+    "Xiamen University"
+   ],
+   "id": "25ba5397811c077a",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2027-01-02",
+   "score": 8,
+   "hits": {
+    "tech": [
+     "5g",
+     "6g"
+    ],
+    "industry": [
+     "bus",
+     "port"
+    ],
+    "companies": [
+     "Intrinsic"
     ]
    }
   },
@@ -413,58 +447,28 @@
    }
   },
   {
-   "title": "Numerical Investigation of a Vanadium Nitride-Based Polarization-Insensitive Broadband Absorber for Solar Energy Harvesting",
-   "summary": "The rapid growth of global energy consumption, fueled by data centers and rising sustainability requirements, has intensified the need for efficient solar energy harvesting systems that convert abundant solar light into clean, renewable energy. To maximize the utilization of the solar spectrum and improve energy conversion efficiency, broadband optical absorbers that maintain high absorption across a wide wavelength range are essential. In this work, finite-difference time-domain (FDTD) simulations were used to systematically investigate and optimize a vanadium nitride (VN)-based broadband abs",
-   "url": "https://doi.org/10.1007/s11468-026-03578-8",
-   "date": "2026-12-17",
-   "source": "Plasmonics",
+   "title": "Circulation power versus direct heat recovery in CO2 and brine geothermal district heating: A coupled reservoir–plant comparison",
+   "summary": "Lower return temperatures allow district heating networks to recover more heat directly from geothermal brine. Using CO 2 in place of brine in deep saline aquifers could couple geothermal heat extraction with carbon storage. Thermosiphon circulation can reduce CO 2 pumping, while low wellhead temperatures limit direct heat recovery. As the reservoir cools, higher heat pump demand may offset these pumping savings. A coupled two-dimensional reservoir, real-fluid well and surface-plant model compares four configurations at equal hourly district-heating demand. At the Gassum-informed reference (2.",
+   "url": "https://doi.org/10.1016/j.energy.2026.143810",
+   "date": "2027-01-01",
+   "source": "Energy",
    "institutions": [
-    "Tampere University"
+    "Aalto University",
+    "Jilin University",
+    "University of Vaasa"
    ],
-   "id": "a8e90c1fc9e5cca4",
+   "id": "452682617ae4ab88",
    "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
    "kind": "research",
    "domain_hint": "Energy",
-   "collected": "2026-12-18",
-   "score": 7,
+   "collected": "2027-01-02",
+   "score": 6,
    "hits": {
     "event": [
-     "ban"
+     "plant"
     ],
     "tech": [
-     "data center"
-    ],
-    "novelty": [
-     "efficiency"
-    ]
-   }
-  },
-  {
-   "title": "Single-Call versus Multi-Agent Large Language Models for Differential Diagnosis Across Clinical Input Types: An Offline Diagnostic Evaluation",
-   "summary": "ObjectiveMulti-agent large language model (LLM) systems are increasingly proposed for diagnostic support. We asked whether multi-agent prompting improves differential-diagnosis recall over a single model call, which components explain any gain, and whether gains transfer from curated cases to uncurated first-contact clinical text.\n\nMaterials and MethodsThree prompting architectures--a single direct call (Ax1), five personas in one shared context (P), and five isolated roles with moderator synthesis (MDT)-- were compared across 1,649 cases spanning three curated corpora and two disjoint emergen",
-   "url": "https://doi.org/10.64898/2026.09.24.26363897",
-   "date": "2026-12-04",
-   "source": "medrxiv",
-   "id": "f0cded865b143ec2",
-   "feed": "medRxiv – health informatics",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-18",
-   "score": 7,
-   "hits": {
-    "event": [
-     "recall"
-    ],
-    "tech": [
-     "large language model",
-     "llm",
-     "diagnostic"
-    ],
-    "industry": [
-     "port"
-    ],
-    "novelty": [
-     "first"
+     "district heating"
     ]
    }
   },
@@ -619,6 +623,33 @@
     ],
     "novelty": [
      "demonstrat"
+    ]
+   }
+  },
+  {
+   "title": "Beyond Legacy OFDM: A Mobility-Adaptive Multi-Gear Framework for 6G",
+   "summary": "While Third Generation Partnership Project (3GPP) has confirmed orthogonal frequency division multiplexing (OFDM) as the baseline waveform for sixth-generation (6G), its performance is severely compromised in the high-mobility scenarios envisioned for 6G. Building upon the GEARBOX-PHY vision, we present gear-switching OFDM (GS-OFDM): a unified framework in which the base station (BS) adaptively selects among three gears, ranging from legacy OFDM to delay-Doppler domain processing based on the channel mobility conditions experienced by the user equipments (UEs). We illustrate the benefit of ada",
+   "url": "https://doi.org/10.1109/mwc.2026.3766651",
+   "date": "2026-12-31",
+   "source": "IEEE Wireless Communications",
+   "institutions": [
+    "Chalmers University of Technology",
+    "Monash University",
+    "Politecnico di Milano",
+    "University of Pavia"
+   ],
+   "id": "f64bfbe31228d345",
+   "feed": "OpenAlex Nordic – sensing, connectivity, space",
+   "kind": "research",
+   "domain_hint": "Sensing",
+   "collected": "2027-01-02",
+   "score": 6,
+   "hits": {
+    "event": [
+     "partnership"
+    ],
+    "tech": [
+     "6g"
     ]
    }
   },
@@ -1952,61 +1983,6 @@
    }
   },
   {
-   "title": "Breakthrough Safety Technology for Hydrogen Storage Rooms with Ventilation by Using a Perforated Shell over the High-Pressure Tanks",
-   "summary": "",
-   "url": "https://doi.org/10.1016/j.ijhydene.2026.159269",
-   "date": "2026-12-17",
-   "source": "International Journal of Hydrogen Energy",
-   "institutions": [
-    "LMG Marin (Norway)",
-    "University of Ulster"
-   ],
-   "id": "c89670d0873f3130",
-   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
-   "kind": "research",
-   "domain_hint": "Energy",
-   "collected": "2026-12-18",
-   "score": 6,
-   "hits": {
-    "event": [
-     "breakthrough"
-    ],
-    "tech": [
-     "hydrogen"
-    ],
-    "novelty": [
-     "breakthrough"
-    ]
-   }
-  },
-  {
-   "title": "Adaptive and Trustworthy Machine Learning for Urban Water Systems",
-   "summary": "Machine learning (ML) is increasingly applied in drinking-water treatment, distribution, urban drainage, wastewater treatment, and water reuse. Yet models that perform well retrospectively may become unreliable when sensors degrade, operating conditions shift, or predictions influence physical decisions. This review critically synthesizes adaptation and trustworthiness across urban-water systems, considering data-centric robustness, transfer, online and federated learning, physics-informed and graph-based models, uncertainty, and adaptive control. We propose a failure–adaptation–trust framewor",
-   "url": "https://doi.org/10.3390/w18243187",
-   "date": "2026-12-17",
-   "source": "Water",
-   "institutions": [
-    "Henan University",
-    "Huazhong University of Science and Technology",
-    "KTH Royal Institute of Technology",
-    "Sohar University"
-   ],
-   "id": "ae2fce9d4bf58a50",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-18",
-   "score": 6,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "machine learning"
-    ]
-   }
-  },
-  {
    "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.29461v1",
@@ -2192,6 +2168,32 @@
     ],
     "geo": [
      "denmark"
+    ]
+   }
+  },
+  {
+   "title": "Adaptive Fault-Tolerant Control of Underwater Vehicles With Multithruster Failures",
+   "summary": "This paper presents a fault-tolerant control for the trajectory tracking of autonomous underwater vehicles (AUVs) against thruster failures. We formulate faults in AUV thrusters as discrete switching events during a UAV mission, and develop a soft-switching approach in facilitating shift of control strategies across fault scenarios. We mathematically define AUV thruster fault scenarios, and develop the fault-tolerant control that captures the fault scenario via Bayesian approach. Particularly, when the AUV fault type switches from one to another, the developed control captures the fault states",
+   "url": "https://doi.org/10.1109/tsmc.2026.3768066",
+   "date": "2026-12-31",
+   "source": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+   "institutions": [
+    "Concordia University",
+    "University of Oslo",
+    "Xi'an University of Technology"
+   ],
+   "id": "f244bb4e0a31e735",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2027-01-02",
+   "score": 5,
+   "hits": {
+    "tech": [
+     "autonomous"
+    ],
+    "industry": [
+     "vehicle"
     ]
    }
   },
@@ -3265,6 +3267,30 @@
    }
   },
   {
+   "title": "De novo designed protein binders for programmable control of biomolecular condensates",
+   "summary": "Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization. Here, we demonstrate how de novo designed protein binders can regulate the assembly and composition of synthetic biomolecular condensates in mammalian cells. Using AI-guided protein design and in silico affinity maturation, we generated binders targeting the interaction module of the phase-separating scaffold and experimentally screened 60 candidates. Designed binders were recruited to condensates and suppressed their formation in a concentration- and affinity-d",
+   "url": "https://doi.org/10.64898/2026.12.18.775121",
+   "date": "2026-12-19",
+   "source": "biorxiv",
+   "id": "cc2f421fa67e5a93",
+   "feed": "bioRxiv – bioengineering and synthetic biology",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2027-01-02",
+   "score": 5,
+   "hits": {
+    "event": [
+     "demonstrat"
+    ],
+    "industry": [
+     "port"
+    ],
+    "novelty": [
+     "demonstrat"
+    ]
+   }
+  },
+  {
    "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
    "summary": "",
    "url": "https://arxiv.org/abs/2612.30989v1",
@@ -3355,48 +3381,6 @@
    }
   },
   {
-   "title": "Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.29082v1",
-   "date": "2026-12-17",
-   "source": "",
-   "id": "4ff41bb080162a36",
-   "feed": "arXiv AI",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2026-12-18",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "llm"
-    ]
-   }
-  },
-  {
-   "title": "Waveform Selection for Terahertz-Band UAV-to-UAV Integrated Sensing and Communications: A Comparative Study",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.28256v1",
-   "date": "2026-12-17",
-   "source": "",
-   "id": "9694c63bfd88a55f",
-   "feed": "arXiv Signal Processing (radar, 6G)",
-   "kind": "research",
-   "domain_hint": "Connectivity",
-   "collected": "2026-12-18",
-   "score": 5,
-   "hits": {
-    "event": [
-     "ban"
-    ],
-    "tech": [
-     "uav"
-    ]
-   }
-  },
-  {
    "title": "Spring divergence and autumn synchrony in nocturnal bird migration timing at three radar sites in southern Norway",
    "summary": "Southern Norway forms an important part of the East Atlantic Flyway, connecting Fennoscandian breeding areas with migration routes across the North Sea. However, regional variation in nocturnal migration phenology remains insufficiently documented. Contrasts in climate, migration routes and species composition may produce different seasonal patterns among sites. Using weather radar data from 2020 to 2024, we quantified nocturnal bird migration phenology at three sites in southwestern, south‐central and southeastern Norway. The sites are positioned along major migration corridors and gateways f",
    "url": "https://doi.org/10.1111/ibi.70161",
@@ -3472,27 +3456,6 @@
     ],
     "tech": [
      "fusion"
-    ]
-   }
-  },
-  {
-   "title": "Disorder-induced altermagnetism in quantum paramagnets",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.27353v1",
-   "date": "2026-12-16",
-   "source": "",
-   "id": "1fced126043a78c3",
-   "feed": "arXiv Materials (batteries, magnets, catalysts)",
-   "kind": "research",
-   "domain_hint": "Materials",
-   "collected": "2026-12-18",
-   "score": 5,
-   "hits": {
-    "event": [
-     "order"
-    ],
-    "tech": [
-     "quantum"
     ]
    }
   },
@@ -3633,28 +3596,6 @@
    }
   },
   {
-   "title": "Feasibility of Longitudinal Home Monitoring of Nocturnal Transcutaneous CO(2) and Relationship to Standard Respiratory Measures in Patients With ALS: A Pilot Cohort Study.",
-   "summary": "",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42954000/",
-   "date": "2027-01-01",
-   "source": "Muscle & nerve",
-   "id": "5e207524e4542de8",
-   "feed": "PubMed – surgical robotics and devices",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-18",
-   "score": 4,
-   "hits": {
-    "event": [
-     "pilot",
-     "standard"
-    ],
-    "novelty": [
-     "pilot"
-    ]
-   }
-  },
-  {
    "title": "Monthly record-level identification of running-related injuries in recreational runners using multimodal features and machine learning: A prospective cohort study.",
    "summary": "",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43225566/",
@@ -3672,6 +3613,51 @@
     ],
     "novelty": [
      "record"
+    ]
+   }
+  },
+  {
+   "title": "Coupling Biomass Upgrading with Hydrogen Production via Nanostructured NiMo Alloys as Bifunctional Electrocatalysts",
+   "summary": "Electrocatalytic oxidation of biomass derivatives coupled with hydrogen evolution reaction (HER) enables the simultaneous production of value-added chemicals and clean hydrogen fuel. Herein, nanostructured NiMo alloys were built on nickel foam by electrochemical deposition to catalyze the electrochemical oxidation of 5-hydroxymethylfurfural (HMF) into 2,5-furandicarboxylic acid (FDCA) coupled with the HER. The electrochemical surface areas and HMF adsorption behaviors on the catalysts were promoted by Mo introduction. Under an applied potential of 1.4 V (vs. RHE), FDCA was obtained in a yield ",
+   "url": "https://doi.org/10.1021/acsanm.6c04829",
+   "date": "2027-01-01",
+   "source": "ACS Applied Nano Materials",
+   "institutions": [
+    "Harbin Institute of Technology",
+    "Uppsala University"
+   ],
+   "id": "871e8aacdb51e790",
+   "feed": "OpenAlex Nordic – batteries, hydrogen, grid",
+   "kind": "research",
+   "domain_hint": "Energy",
+   "collected": "2027-01-02",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "hydrogen"
+    ]
+   }
+  },
+  {
+   "title": "Guiding Vector Field for 3-D Path Following of Robotic Manipulator",
+   "summary": "",
+   "url": "https://doi.org/10.1109/tie.2026.3767229",
+   "date": "2027-01-01",
+   "source": "IEEE Transactions on Industrial Electronics",
+   "institutions": [
+    "Hunan University",
+    "Inner Mongolia University",
+    "University of Oulu"
+   ],
+   "id": "f44ad7217e1c0802",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2027-01-02",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "robot"
     ]
    }
   },
@@ -3798,6 +3784,28 @@
    "hits": {
     "companies": [
      "Anthropic"
+    ]
+   }
+  },
+  {
+   "title": "Solving the Self-Stirring Air Inside a Moving Soft Robot with Experiment-Driven OpenFOAM and AI",
+   "summary": "",
+   "url": "https://doi.org/10.5281/zenodo.25850724",
+   "date": "2026-12-31",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "institutions": [
+    "Ecole Nationale Polytechnique de Constantine",
+    "Luleå University of Technology"
+   ],
+   "id": "5ea3337887244276",
+   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
+   "kind": "research",
+   "domain_hint": "AI",
+   "collected": "2027-01-02",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "robot"
     ]
    }
   },
@@ -4195,52 +4203,6 @@
     ],
     "novelty": [
      "record"
-    ]
-   }
-  },
-  {
-   "title": "Contribution to the Knowledge of Moths and Butterflies (Lepidoptera) of Novyi Urengoi (Yamalo-Nenets Autonomous Okrug, Russia)",
-   "summary": "The Yamalo-Nenets Autonomous Okrug in northern Western Siberia, Russia, covers approximately 770,000 km2 and remains one of the subarctic regions whose insect fauna is insufficiently explored. Collections made at 12 localities within 80 km of Novyi Urengoi, covering taiga forests, bogs, grasslands and ruderal habitats, revealed 82 species of moths and butterflies, 45 of which had not previously been recorded from the region. Most of the newly recorded species are common moths and butterflies widely distributed across boreal Eurasia. Two leafroller species, Epinotia immundana and Ancylis unguic",
-   "url": "https://doi.org/10.3390/insects0004803397",
-   "date": "2026-12-30",
-   "source": "Insects",
-   "institutions": [
-    "University of Turku"
-   ],
-   "id": "832e1b4833221330",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2027-01-01",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "autonomous"
-    ],
-    "novelty": [
-     "record"
-    ]
-   }
-  },
-  {
-   "title": "A systematic mechanistic interrogation of machine learning-inferred biological associations",
-   "summary": "Understanding complex biological systems requires computational models that are both data-driven and mechanistically interpretable. While artificial intelligence (AI) and machine learning (ML) tools effectively uncover patterns in large datasets, they often lack causal grounding, whereas mechanistic models enable causal reasoning but are limited by scalability and parameterization. Here, we present a proof-of-concept framework that bridges these approaches to support causality exploration. We combine MOBILE, which identifies context-specific gene and pathway associations from multi-omics data,",
-   "url": "https://doi.org/10.64898/2026.12.26.776381",
-   "date": "2026-12-30",
-   "source": "bioRxiv (Cold Spring Harbor Laboratory)",
-   "institutions": [
-    "Umeå University"
-   ],
-   "id": "6acad6edc597cc5e",
-   "feed": "OpenAlex Nordic – AI, robotics, autonomy",
-   "kind": "research",
-   "domain_hint": "AI",
-   "collected": "2027-01-01",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "artificial intelligence",
-     "machine learning"
     ]
    }
   },
@@ -5765,6 +5727,27 @@
    }
   },
   {
+   "title": "Multi-model LLM assessment of Quality Control Circle methodological quality: a designed-anchor reliability study",
+   "summary": "BackgroundQuality Control Circle (QCC) reports are often reviewed qualitatively, but reviewer workload and inter-rater variability make large-scale assessment difficult. We evaluated whether multiple large language models (LLMs) could score QCC methodological quality reliably on a designed-anchor benchmark.\n\nObjectiveTo estimate inter-model reliability for QCC quality scoring and to assess alignment with designed anchors and descriptive comparability to a small set of public PMC QCC reports.\n\nMethodsThirty synthetic QCC reports and eight public PMC QCC reports were evaluated across four primar",
+   "url": "https://doi.org/10.64898/2026.08.12.26360276",
+   "date": "2026-12-19",
+   "source": "medrxiv",
+   "id": "8586c0ef577df58f",
+   "feed": "medRxiv – health informatics",
+   "kind": "research",
+   "domain_hint": "Life Sciences & Medtech",
+   "collected": "2027-01-02",
+   "score": 4,
+   "hits": {
+    "tech": [
+     "llm"
+    ],
+    "industry": [
+     "port"
+    ]
+   }
+  },
+  {
    "title": "Cardiovascular safety of combined androgen blockade vs. androgen deprivation therapy alone in Japanese acute-care hospitals: a multicentre cohort study",
    "summary": "Background Combined androgen blockade (CAB), the addition of a first-generation antiandrogen to androgen deprivation therapy (ADT), remains widely used in Japan, but its cardiovascular safety at the population level is poorly documented. Methods We conducted a retrospective cohort study using the Medical Data Vision hospital-based administrative database (2010–2024). Men with prostate cancer who started castration were classified into four groups: ADT alone, ADT plus antiandrogen, surgical castration, or medical plus surgical castration. The primary outcome was a four-point major adverse cardi",
    "url": "https://doi.org/10.3389/fcvm.2026.2010533",
@@ -5956,24 +5939,6 @@
    }
   },
   {
-   "title": "Intrinsic Error Suppression of Two-Qubit Gates between Mobile Spins",
-   "summary": "",
-   "url": "https://arxiv.org/abs/2612.28659v1",
-   "date": "2026-12-17",
-   "source": "",
-   "id": "d675d8657096d179",
-   "feed": "arXiv Quantum hardware",
-   "kind": "research",
-   "domain_hint": "Compute",
-   "collected": "2026-12-18",
-   "score": 4,
-   "hits": {
-    "companies": [
-     "Intrinsic"
-    ]
-   }
-  },
-  {
    "title": "Dolphins Over the West Florida Shelf: Ranging, Habitat Use, and Dive Patterns",
    "summary": "To address data gaps for dolphin ranging, diving, and habitat use over the West Florida Shelf, we deployed satellite‐linked tags on 23 dolphins. Fifteen were tagged during catch‐and‐release health assessments: five common bottlenose (Tursiops truncatus), nine Atlantic spotted (Stenella frontalis), and one rough‐toothed (Steno bredanensis). Eight more spotted dolphins were tagged remotely via a pole‐mounted tag attachment device. Ranges of spotted and bottlenose dolphins overlapped and were concentrated largely offshore of Tampa Bay—Charlotte Harbor. Spotted dolphins used habitats 25–146 km off",
    "url": "https://doi.org/10.1111/mms.70304",
@@ -6040,27 +6005,6 @@
     ],
     "novelty": [
      "record"
-    ]
-   }
-  },
-  {
-   "title": "Concurrent agreement between a smartphone-based and a wearable sensor system for postural sway analysis in the assessment of individuals with acute vertigo",
-   "summary": "Background: Quantitative assessment of postural sway may facilitate balance evaluation in persons with acute vestibular syndrome (AVS), but established motion-analysis systems can be difficult to implement in clinical practice. This study assessed agreement between a smartphone-based system compared to a wearable sensor system across a broad range of balance performance, for potential use in the rehabilitation of AVS. Methods: Fifty-four healthy participants and 28 participants with AVS performed standing balance tasks on a foam pad, combining open/closed eyes and head still/turning. Pelvic mo",
-   "url": "https://doi.org/10.64898/2026.12.15.26370394",
-   "date": "2026-12-16",
-   "source": "medRxiv",
-   "institutions": [
-    "Umeå University"
-   ],
-   "id": "d0a9c655f0698785",
-   "feed": "OpenAlex Nordic – health technology",
-   "kind": "research",
-   "domain_hint": "Life Sciences & Medtech",
-   "collected": "2026-12-18",
-   "score": 4,
-   "hits": {
-    "tech": [
-     "sensor"
     ]
    }
   },
